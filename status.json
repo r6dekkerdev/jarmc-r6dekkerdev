@@ -3,9 +3,11 @@
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
- "players": [],
+ "players": [
+  "dekkerdev"
+ ],
  "startedAt": "2026-12-08T18:28:21.055Z",
- "uptimeSeconds": 16,
+ "uptimeSeconds": 320,
  "runId": "48130500472",
  "runner": "GitHub Actions 1000000053",
  "log": [
@@ -26,7 +28,10 @@
   "[18:28:34] [Server thread/INFO]: Loading 0 persistent chunks...",
   "[18:28:34] [Server thread/INFO]: Preparing spawn area: 100%",
   "[18:28:34] [Server thread/INFO]: Time elapsed: 16 ms",
-  "[18:28:34] [Server thread/INFO]: Done (0.283s)! For help, type \"help\""
+  "[18:28:34] [Server thread/INFO]: Done (0.283s)! For help, type \"help\"",
+  "[18:29:34] [Server thread/INFO]: Server empty for 60 seconds, pausing",
+  "[18:31:07] [Server thread/INFO]: dekkerdev[/127.176.146.107:57759] logged in with entity id 47 at (-5.162365930161019, 78.49314759913001, 5.372861613136698)",
+  "[18:31:07] [Server thread/INFO]: dekkerdev joined the game"
  ],
- "updatedAt": "2026-12-08T18:28:37.068Z"
+ "updatedAt": "2026-12-08T18:33:41.527Z"
 }
