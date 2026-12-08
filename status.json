@@ -1,31 +1,13 @@
 {
- "state": "offline",
+ "state": "starting",
  "version": "latest",
  "resolvedVersion": "26.4",
  "address": "jogar.redenewo.com",
  "players": [],
- "startedAt": "2026-12-08T16:51:41.515Z",
- "uptimeSeconds": 796,
- "runId": "48111133834",
- "runner": "GitHub Actions 1000000045",
- "log": [
-  "[16:51:55] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]",
-  "[16:51:56] [Worker-Main-3/INFO]: No existing world data, creating new world",
-  "[16:51:57] [Worker-Main-1/INFO]: Loaded 1919 advancements",
-  "[16:51:57] [Server thread/INFO]: Starting minecraft server version 26.4",
-  "[16:51:57] [Server thread/INFO]: Loading properties",
-  "[16:51:57] [Server thread/INFO]: Default game type: SURVIVAL",
-  "[16:51:57] [Server thread/INFO]: Starting Minecraft server on *:25565",
-  "[16:51:57] [Server thread/INFO]: Preparing level \"world\"",
-  "[16:51:57] [Server thread/INFO]: Selecting global world spawn...",
-  "[16:52:00] [Server thread/INFO]: Loading 0 persistent chunks...",
-  "[16:52:00] [Server thread/INFO]: Preparing spawn area: 100%",
-  "[16:52:00] [Server thread/INFO]: Time elapsed: 2598 ms",
-  "[16:52:00] [Server thread/INFO]: Done (2.933s)! For help, type \"help\"",
-  "[16:52:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld",
-  "[16:52:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether",
-  "[16:52:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end",
-  "[16:53:00] [Server thread/INFO]: Server empty for 60 seconds, pausing"
- ],
- "updatedAt": "2026-12-08T17:04:57.499Z"
+ "startedAt": "2026-12-08T17:05:23.677Z",
+ "uptimeSeconds": 0,
+ "runId": "48113920701",
+ "runner": "GitHub Actions 1000000047",
+ "log": [],
+ "updatedAt": "2026-12-08T17:05:23.685Z"
 }
