@@ -7,18 +7,10 @@
   "dekkerdev"
  ],
  "startedAt": "2026-12-08T22:07:03.867Z",
- "uptimeSeconds": 656,
+ "uptimeSeconds": 961,
  "runId": "48172645360",
  "runner": "GitHub Actions 1000000068",
  "log": [
-  "[22:07:52] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 34.223.158.89:8580, a different port than udp/19132",
-  "[22:07:52] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 34.223.158.89:13076, a different port than udp/19132",
-  "[22:07:56] [Craft Scheduler Thread - 10 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
-  "[22:09:58] [User Authenticator #0/INFO]: UUID of player dekkerdev is 94abe9a5-1af0-3845-9aa8-e5fa72a505aa",
-  "[22:09:58] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [Essentials, GriefPrevention]",
-  "[22:10:00] [TAB Processing Thread/INFO]: [TAB] [WARN] Player dekkerdev's group (none) is not in sorting list! Sorting list: owner,admin,mod,helper,builder,vip,default. Player will be sorted on the bottom.",
-  "[22:10:00] [Server thread/INFO]: dekkerdev joined the game",
-  "[22:10:00] [Server thread/INFO]: dekkerdev[/127.176.146.107:38475] logged in with entity id 1 at ([world]55.792767878074535, 71.0, -44.52497190911123)",
   "[22:10:00] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you.",
   "[22:10:00] [Server thread/INFO]: [voicechat] Received secret request of dekkerdev (20)",
   "[22:10:00] [Server thread/INFO]: [voicechat] Sent secret to dekkerdev",
@@ -35,7 +27,15 @@
   "[22:13:11] [Server thread/WARN]: [QuickShop-Hikari] Invalid display provider! No compatible display backend found. This may occur if ProtocolLib or PacketEvents is missing, outdated, or incompatible with your Minecraft version, or if this QuickShop-Hikari build does not yet support the current server version. Shops will function normally, but displays above containers are disabled.",
   "[22:15:11] [Server thread/INFO]: [dekkerdev: Set own game mode to Creative Mode]",
   "[22:15:19] [Server thread/INFO]: dekkerdev issued server command: /qs silentremove dadd1266-64ef-4cdc-b12a-09945408300b",
-  "[22:15:23] [Server thread/INFO]: dekkerdev issued server command: /qs silentremove dadd1266-64ef-4cdc-b12a-09945408300b"
+  "[22:15:23] [Server thread/INFO]: dekkerdev issued server command: /qs silentremove dadd1266-64ef-4cdc-b12a-09945408300b",
+  "[22:18:31] [Server thread/INFO]: [dekkerdev: Set own game mode to Survival Mode]",
+  "[22:18:37] [Server thread/WARN]: [QuickShop-Hikari] Invalid display provider! No compatible display backend found. This may occur if ProtocolLib or PacketEvents is missing, outdated, or incompatible with your Minecraft version, or if this QuickShop-Hikari build does not yet support the current server version. Shops will function normally, but displays above containers are disabled.",
+  "[22:18:44] [Server thread/INFO]: dekkerdev issued server command: /qs silentremove bc0f6533-f9ce-4802-8600-e59450107863",
+  "[22:18:47] [Server thread/INFO]: dekkerdev issued server command: /qs silentremove bc0f6533-f9ce-4802-8600-e59450107863",
+  "[22:19:29] [Server thread/WARN]: [QuickShop-Hikari] Invalid display provider! No compatible display backend found. This may occur if ProtocolLib or PacketEvents is missing, outdated, or incompatible with your Minecraft version, or if this QuickShop-Hikari build does not yet support the current server version. Shops will function normally, but displays above containers are disabled.",
+  "[22:19:38] [Server thread/INFO]: [dekkerdev: Set own game mode to Creative Mode]",
+  "[22:19:46] [Server thread/INFO]: dekkerdev issued server command: /qs silentremove f29403a0-b288-478a-b041-85f8faf2106f",
+  "[22:19:48] [Server thread/INFO]: dekkerdev issued server command: /qs silentremove f29403a0-b288-478a-b041-85f8faf2106f"
  ],
- "updatedAt": "2026-12-08T22:18:00.296Z"
+ "updatedAt": "2026-12-08T22:23:04.402Z"
 }
