@@ -1,5 +1,1 @@
-{
-  "id": 1796763431814,
-  "action": "none",
-  "acknowledgedAt": "2026-12-08T20:57:20.878Z"
-}
+{"id":1796763465363,"action":"command","command":"say TESTE_MAXPLAYERS"}
