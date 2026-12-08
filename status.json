@@ -5,12 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-08T20:37:17.129Z",
- "uptimeSeconds": 56,
+ "uptimeSeconds": 376,
  "runId": "48155729167",
  "runner": "GitHub Actions 1000000060",
  "log": [
-  "[20:38:07] [Server thread/INFO]: [Multiverse-Inventories] Created a default group for you containing all of your default worlds: world, world_nether, world_the_end",
-  "[20:38:07] [Server thread/INFO]: [QuickShop-Hikari] Using economy system: EssentialsX Economy",
   "[20:38:07] [Server thread/WARN]: [QuickShop-Hikari] QuickShop detected that no tax account exists and will try to create one. If you see any errors, please change the shop-tax.account value in the config.yml to that of the Server owner.",
   "[20:38:07] [Server thread/INFO]: [QuickShop-Hikari] Tax account created.",
   "[20:38:07] [Server thread/INFO]: [QuickShop-Hikari] Selected economy bridge: BuiltIn-Vault",
@@ -33,7 +31,9 @@
   "[20:38:08] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 cannot reach [2001:4860:4864:5:8000::1]:19302 from here, asking 74.125.250.129:19302 only",
   "[20:38:08] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 20.120.183.178:1026, a different port than udp/19132",
   "[20:38:08] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 20.120.183.178:1026, a different port than udp/19132",
-  "[20:38:12] [Craft Scheduler Thread - 7 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
+  "[20:38:12] [Craft Scheduler Thread - 7 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
+  "[20:43:27] [Server thread/INFO]: Unknown or incomplete command. See below for error",
+  "maxplayers<--[HERE]"
  ],
- "updatedAt": "2026-12-08T20:38:13.167Z"
+ "updatedAt": "2026-12-08T20:43:33.484Z"
 }
