@@ -345,27 +345,35 @@ async function run() {
     fs.writeFileSync(path.join(SERVER, 'server.properties'), sp);
     log('Forced max-players=500 in server.properties');
   } catch(e) { log('Could not force max-players: ' + e.message) }
-  // Force MiniMOTD to not override max-players (default is 69)
+  // Pre-create MiniMOTD config to disable max-players override (default 69)
   try {
-    const minimotdDirs = ['MiniMOTD', 'minimotd'];
-    const minimotdFiles = ['main.conf', 'config.conf', 'config.yml', 'config.yaml'];
-    for (const dir of minimotdDirs) {
-      for (const file of minimotdFiles) {
-        const cfgPath = path.join(SERVER, 'plugins', dir, file);
-        if (fs.existsSync(cfgPath)) {
-          let cfg = fs.readFileSync(cfgPath, 'utf8');
-          // Disable max-players override
-          if (/max-players-enableds*[=:]s*true/i.test(cfg)) {
-            cfg = cfg.replace(/max-players-enableds*[=:]s*true/gi, 'max-players-enabled = false');
-          }
-          // Also set max-players to 500 in case it's enabled
-          if (/max-playerss*[=:]s*d+/i.test(cfg)) {
-            cfg = cfg.replace(/max-playerss*[=:]s*d+/gi, 'max-players = 500');
-          }
-          fs.writeFileSync(cfgPath, cfg);
-          log('Fixed MiniMOTD max-players config in ' + cfgPath);
-        }
-      }
+    const mmDir = path.join(SERVER, 'plugins', 'MiniMOTD');
+    fs.mkdirSync(mmDir, { recursive: true });
+    const mmConf = path.join(mmDir, 'main.conf');
+    if (!fs.existsSync(mmConf)) {
+      const defaultConf = 'icon-enabled = true
+motd-enabled = true
+motds = [
+  {
+    icon = random
+    line1 = \"Another MOTD\"
+    line2 = \"much wow\"
+  }
+]
+player-count-settings {
+  max-players = 500
+  max-players-enabled = false
+}
+';
+      fs.writeFileSync(mmConf, defaultConf);
+      log('Created MiniMOTD config with max-players disabled');
+    } else {
+      // Config exists - modify it
+      let cfg = fs.readFileSync(mmConf, 'utf8');
+      cfg = cfg.replace(/max-playerss*=s*d+/g, 'max-players = 500');
+      cfg = cfg.replace(/max-players-enableds*=s*true/g, 'max-players-enabled = false');
+      fs.writeFileSync(mmConf, cfg);
+      log('Updated MiniMOTD config: max-players=500, enabled=false');
     }
   } catch(e) { log('Could not fix MiniMOTD config: ' + e.message) }
 
