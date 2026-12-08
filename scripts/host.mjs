@@ -345,6 +345,29 @@ async function run() {
     fs.writeFileSync(path.join(SERVER, 'server.properties'), sp);
     log('Forced max-players=500 in server.properties');
   } catch(e) { log('Could not force max-players: ' + e.message) }
+  // Force MiniMOTD to not override max-players (default is 69)
+  try {
+    const minimotdDirs = ['MiniMOTD', 'minimotd'];
+    const minimotdFiles = ['main.conf', 'config.conf', 'config.yml', 'config.yaml'];
+    for (const dir of minimotdDirs) {
+      for (const file of minimotdFiles) {
+        const cfgPath = path.join(SERVER, 'plugins', dir, file);
+        if (fs.existsSync(cfgPath)) {
+          let cfg = fs.readFileSync(cfgPath, 'utf8');
+          // Disable max-players override
+          if (/max-players-enableds*[=:]s*true/i.test(cfg)) {
+            cfg = cfg.replace(/max-players-enableds*[=:]s*true/gi, 'max-players-enabled = false');
+          }
+          // Also set max-players to 500 in case it's enabled
+          if (/max-playerss*[=:]s*d+/i.test(cfg)) {
+            cfg = cfg.replace(/max-playerss*[=:]s*d+/gi, 'max-players = 500');
+          }
+          fs.writeFileSync(cfgPath, cfg);
+          log('Fixed MiniMOTD max-players config in ' + cfgPath);
+        }
+      }
+    }
+  } catch(e) { log('Could not fix MiniMOTD config: ' + e.message) }
 
   const startedAt = Date.now()
   const reader = new LogReader(path.join(SERVER, 'logs', 'latest.log'))
