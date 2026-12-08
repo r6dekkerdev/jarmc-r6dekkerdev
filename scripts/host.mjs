@@ -351,21 +351,20 @@ async function run() {
     fs.mkdirSync(mmDir, { recursive: true });
     const mmConf = path.join(mmDir, 'main.conf');
     if (!fs.existsSync(mmConf)) {
-      const defaultConf = 'icon-enabled = true
+      const defaultConf = `icon-enabled = true
 motd-enabled = true
 motds = [
   {
     icon = random
-    line1 = \"Another MOTD\"
-    line2 = \"much wow\"
+    line1 = "Another MOTD"
+    line2 = "much wow"
   }
 ]
 player-count-settings {
   max-players = 500
   max-players-enabled = false
 }
-';
-      fs.writeFileSync(mmConf, defaultConf);
+`;      fs.writeFileSync(mmConf, defaultConf);
       log('Created MiniMOTD config with max-players disabled');
     } else {
       // Config exists - modify it
