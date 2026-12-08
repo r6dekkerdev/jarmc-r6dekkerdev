@@ -347,18 +347,6 @@ max-players=500
     fs.writeFileSync(path.join(SERVER, 'server.properties'), sp);
     log('Forced max-players=500 in server.properties');
   } catch(e) { log('Could not force max-players: ' + e.message) }
-  // Also force EssentialsX max-players to 0 (use server.properties value)
-  try {
-    const essConfig = path.join(SERVER, 'plugins', 'Essentials', 'config.yml');
-    if (fs.existsSync(essConfig)) {
-      let ec = fs.readFileSync(essConfig, 'utf8');
-      if (/^max-players:/m.test(ec)) {
-        ec = ec.replace(/^max-players:.*/m, 'max-players: 0');
-      }
-      fs.writeFileSync(essConfig, ec);
-      log('Forced EssentialsX max-players=0');
-    }
-  } catch(e) { log('Could not force EssentialsX max-players: ' + e.message) }
 
   const startedAt = Date.now()
   const reader = new LogReader(path.join(SERVER, 'logs', 'latest.log'))
