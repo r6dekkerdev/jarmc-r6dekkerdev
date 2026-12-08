@@ -24,6 +24,7 @@ const TOKEN = process.env.GITHUB_TOKEN || ''
 const MAIN = process.env.MC_MAIN_BRANCH || 'main'
 const STATUS_BRANCH = 'mc-status'
 const MANIFEST_URL = 'https://piston-meta.mojang.com/mc/game/version_manifest_v2.json'
+const PAPER_API = 'https://fill.papermc.io/v3/projects/paper'
 const MAX_MINUTES = Number(process.env.MC_MAX_MINUTES || 330)
 const TICK_MS = 8000
 // o status só vira commit a cada 5 min (ou 15 min se nada mudou) para não inflar o repositório
@@ -137,18 +138,55 @@ async function resolveVersion(requested) {
   }
 }
 
+async function resolvePaper(requested) {
+  const mcId = !requested || requested === 'latest' ? '1.21.9' : requested
+  // tenta stable primeiro, depois alpha
+  let builds = await getJsonUrl(`${PAPER_API}/versions/${mcId}/builds?channel=STABLE`)
+  if (!Array.isArray(builds) || builds.length === 0) {
+    builds = await getJsonUrl(`${PAPER_API}/versions/${mcId}/builds`)
+  }
+  if (!Array.isArray(builds) || builds.length === 0) {
+    throw new Error(`Paper não tem build para ${mcId}`)
+  }
+  const build = builds[0]
+  const dl = build.downloads && build.downloads['server:default']
+  if (!dl || !dl.url) throw new Error(`Paper build ${build.id} sem download`)
+  // java version: 1.21.9+ precisa de java 21
+  const major = Number(mcId.split('.')[1]) >= 21 ? 21 : 17
+  return {
+    id: mcId,
+    url: dl.url,
+    sha1: null,
+    sha256: dl.checksums && dl.checksums.sha256,
+    size: dl.size,
+    java: mapJava(major),
+    loader: 'paper',
+    build: build.id,
+    channel: build.channel
+  }
+}
+
 const sha1Of = (file) => crypto.createHash('sha1').update(fs.readFileSync(file)).digest('hex')
 
 async function ensureJar(info) {
   const dest = path.join(RT, 'server.jar')
-  if (fs.existsSync(dest) && info.sha1 && sha1Of(dest) === info.sha1) {
+  const checkHash = () => {
+    if (!fs.existsSync(dest)) return false
+    if (info.sha256) return crypto.createHash('sha256').update(fs.readFileSync(dest)).digest('hex') === info.sha256
+    if (info.sha1) return sha1Of(dest) === info.sha1
+    return true
+  }
+  if (checkHash()) {
     log(`server.jar ${info.id} já está em cache`)
     return
   }
   log(`baixando server.jar ${info.id} (${Math.round((info.size || 0) / 1048576)} MB)`)
-  const res = await fetch(info.url)
+  const res = await fetch(info.url, { headers: { 'User-Agent': 'mc-host/1.0 (dekkerdev)' } })
   if (!res.ok) throw new Error(`falha ao baixar server.jar: HTTP ${res.status}`)
   const buf = Buffer.from(await res.arrayBuffer())
+  if (info.sha256 && crypto.createHash('sha256').update(buf).digest('hex') !== info.sha256) {
+    throw new Error('SHA256 do server.jar não confere')
+  }
   if (info.sha1 && crypto.createHash('sha1').update(buf).digest('hex') !== info.sha1) {
     throw new Error('SHA1 do server.jar não confere com o manifesto da Mojang')
   }
@@ -171,19 +209,16 @@ async function prepare() {
     out('java_version', '21')
     return
   }
-  const settings = readSettings()
-  const info = await resolveVersion(settings.version)
+    const settings = readSettings()
+  const loader = settings.loader || 'paper'
+  const info = loader === 'paper' ? await resolvePaper(settings.version) : await resolveVersion(settings.version)
   out('mc_version', info.id)
   out('java_version', info.java)
-  log(`versão ${info.id} · java ${info.java}`)
+  log(`versão ${info.id} · java ${info.java} · ${loader}${info.build ? ` build ${info.build} (${info.channel})` : ''}`)
   await ensureJar(info)
   fs.writeFileSync(
     path.join(SERVER, 'settings.json'),
-    JSON.stringify(
-      { ...settings, resolvedVersion: info.id, javaVersion: info.java },
-      null,
-      2
-    ) + '\n'
+    JSON.stringify({ ...settings, loader, resolvedVersion: info.id, javaVersion: info.java }, null, 2) + '\n'
   )
 }
 
