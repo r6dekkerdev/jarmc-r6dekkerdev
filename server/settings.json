@@ -1,8 +1,10 @@
 {
   "name": "JarMc r6dekkerdev",
   "version": "latest",
-  "memory": "3G",
-  "publicAddress": "",
-  "addresses": [],
+  "memory": "6G",
+  "publicAddress": "jogar.redenewo.com",
+  "addresses": [
+    "jogar.redenewo.com"
+  ],
   "notes": "Edite pelo painel (aba Configurar). 'version' aceita 'latest' ou um id exato, ex: 1.21.11"
 }
