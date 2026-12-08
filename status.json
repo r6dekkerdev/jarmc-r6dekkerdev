@@ -5,7 +5,7 @@
  "address": "jogar.redenewo.com",
  "players": [],
  "startedAt": "2026-12-08T17:06:07.783Z",
- "uptimeSeconds": 16,
+ "uptimeSeconds": 320,
  "runId": "48114069006",
  "runner": "GitHub Actions 1000000048",
  "log": [
@@ -22,7 +22,8 @@
   "[17:06:17] [Server thread/INFO]: Done (0.172s)! For help, type \"help\"",
   "[17:06:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld",
   "[17:06:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end",
-  "[17:06:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether"
+  "[17:06:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether",
+  "[17:07:17] [Server thread/INFO]: Server empty for 60 seconds, pausing"
  ],
- "updatedAt": "2026-12-08T17:06:23.792Z"
+ "updatedAt": "2026-12-08T17:11:28.233Z"
 }
