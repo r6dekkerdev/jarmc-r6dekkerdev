@@ -340,9 +340,7 @@ async function run() {
     if (/^max-players=/m.test(sp)) {
       sp = sp.replace(/^max-players=.*/m, 'max-players=500');
     } else {
-      sp += '
-max-players=500
-';
+      sp += String.fromCharCode(10) + 'max-players=500' + String.fromCharCode(10);
     }
     fs.writeFileSync(path.join(SERVER, 'server.properties'), sp);
     log('Forced max-players=500 in server.properties');
