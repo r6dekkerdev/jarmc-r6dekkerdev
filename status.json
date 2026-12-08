@@ -5,7 +5,7 @@
  "address": "jogar.redenewo.com",
  "players": [],
  "startedAt": "2026-12-08T17:16:14.956Z",
- "uptimeSeconds": 1241,
+ "uptimeSeconds": 2145,
  "runId": "48116167590",
  "runner": "GitHub Actions 1000000050",
  "log": [
@@ -35,5 +35,5 @@
   "[17:35:54] [Server thread/INFO]: dekkerdev left the game",
   "[17:36:54] [Server thread/INFO]: Server empty for 60 seconds, pausing"
  ],
- "updatedAt": "2026-12-08T17:36:55.650Z"
+ "updatedAt": "2026-12-08T17:52:00.093Z"
 }
