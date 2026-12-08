@@ -1,0 +1,107 @@
+name: Minecraft Server
+
+on:
+  workflow_dispatch:
+  schedule:
+    # vigia: se a execução anterior cair, esta assume (a cada 2h)
+    - cron: "0 */2 * * *"
+
+permissions:
+  contents: write
+  actions: write
+
+# só uma execução por vez: a próxima fica na fila e assume assim que a atual sai
+concurrency:
+  group: minecraft-server
+  cancel-in-progress: false
+
+env:
+  PLAYIT_SECRET: ${{ secrets.PLAYIT_SECRET }}
+  MC_MAX_MINUTES: "330"
+
+jobs:
+  host:
+    name: Servidor Minecraft
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Cache do server.jar
+        uses: actions/cache@v4
+        with:
+          path: server/.runtime
+          key: runtime-${{ hashFiles('server/settings.json') }}-${{ runner.os }}
+
+      - name: Preparar (estado, versão, server.jar)
+        id: prep
+        run: node scripts/host.mjs prepare
+
+      - name: Instalar Java
+        if: steps.prep.outputs.should_run == 'true'
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ steps.prep.outputs.java_version }}
+
+      - name: Restaurar mundo
+        if: steps.prep.outputs.should_run == 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            server/world
+            server/world_nether
+            server/world_the_end
+          key: world-${{ github.run_id }}
+          restore-keys: |
+            world-
+
+      - name: Túnel playit.gg
+        if: steps.prep.outputs.should_run == 'true' && env.PLAYIT_SECRET != ''
+        run: |
+          docker run -d --name playit --network host \
+            -e SECRET_KEY="$PLAYIT_SECRET" \
+            ghcr.io/playit-cloud/playit-agent:latest
+          sleep 6
+          docker logs playit 2>&1 | tail -30 || true
+
+      - name: Hospedar
+        if: steps.prep.outputs.should_run == 'true'
+        timeout-minutes: 340
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          RUNNER_NAME: ${{ runner.name }}
+        run: node scripts/host.mjs run
+
+      - name: Salvar mundo (cache)
+        if: always() && steps.prep.outputs.should_run == 'true' && hashFiles('server/world/level.dat') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            server/world
+            server/world_nether
+            server/world_the_end
+          key: world-${{ github.run_id }}-${{ github.run_attempt }}
+
+      # cópia baixável do mundo, sem criar commits no repositório
+      - name: Publicar cópia do mundo (artifact)
+        if: always() && steps.prep.outputs.should_run == 'true' && hashFiles('server/world/level.dat') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: mundo-${{ github.run_id }}
+          retention-days: 3
+          compression-level: 1
+          path: |
+            server/world
+            server/world_nether
+            server/world_the_end
+
+      - name: Agendar próxima execução
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node scripts/host.mjs requeue

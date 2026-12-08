@@ -1,0 +1,73 @@
+name: Publicar painel (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "panel/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  # repositório recém-criado ainda não tem Pages: publicar daria run vermelho.
+  # esta checagem termina verde e só libera o deploy se o Pages estiver ativo.
+  check:
+    name: Pages está ativo?
+    runs-on: ubuntu-latest
+    outputs:
+      on: ${{ steps.pages.outputs.on }}
+    steps:
+      - name: Consultar Pages
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/${{ github.repository }}/pages" >/dev/null 2>&1; then
+            echo "on=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "on=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=GitHub Pages desligado::Ative em Settings → Pages → Source: GitHub Actions e rode este workflow de novo. Nada foi publicado."
+          fi
+
+  deploy:
+    needs: check
+    if: needs.check.outputs.on == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # o painel cria repositórios novos a partir destes arquivos
+      # no projeto de origem o script copia scripts/ e workflows para panel/template/.
+      # num repositório criado pelo painel esse script não existe e a pasta já vem no
+      # commit — rodar `node` nele dava "Cannot find module" e o deploy morria aqui.
+      - name: Preparar template
+        run: |
+          if [ -f scripts/stage-template.mjs ]; then
+            node scripts/stage-template.mjs
+          else
+            echo "panel/template já versionado neste repositório — nada a preparar"
+          fi
+
+      - name: Configurar Pages
+        uses: actions/configure-pages@v5
+
+      - name: Empacotar painel
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: panel
+
+      - name: Publicar
+        id: deployment
+        uses: actions/deploy-pages@v4
