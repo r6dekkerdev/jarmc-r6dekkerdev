@@ -5,11 +5,10 @@
  "address": "jogar.redenewo.com",
  "players": [],
  "startedAt": "2026-12-08T17:16:14.956Z",
- "uptimeSeconds": 24,
+ "uptimeSeconds": 328,
  "runId": "48116167590",
  "runner": "GitHub Actions 1000000050",
  "log": [
-  "[17:16:25] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]",
   "[17:16:26] [ServerMain/INFO]: No existing world data, creating new world",
   "[17:16:27] [ServerMain/INFO]: Loaded 1461 recipes",
   "[17:16:27] [ServerMain/INFO]: Loaded 1574 advancements",
@@ -28,7 +27,13 @@
   "[17:16:34] [Server thread/INFO]: Loading 0 persistent chunks...",
   "[17:16:34] [Server thread/INFO]: Preparing spawn area: 100%",
   "[17:16:34] [Server thread/INFO]: Time elapsed: 6485 ms",
-  "[17:16:34] [Server thread/INFO]: Done (6.722s)! For help, type \"help\""
+  "[17:16:34] [Server thread/INFO]: Done (6.722s)! For help, type \"help\"",
+  "[17:17:34] [Server thread/INFO]: Server empty for 60 seconds, pausing",
+  "[17:18:01] [Server thread/INFO]: dekkerdev[/127.176.146.107:42635] logged in with entity id 25 at (-1.5, 47.0, 2.5)",
+  "[17:18:01] [Server thread/INFO]: dekkerdev joined the game",
+  "[17:18:50] [Server thread/INFO]: dekkerdev lost connection: Disconnected",
+  "[17:18:50] [Server thread/INFO]: dekkerdev left the game",
+  "[17:19:50] [Server thread/INFO]: Server empty for 60 seconds, pausing"
  ],
- "updatedAt": "2026-12-08T17:16:38.973Z"
+ "updatedAt": "2026-12-08T17:21:43.318Z"
 }
