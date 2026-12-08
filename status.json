@@ -3,14 +3,14 @@
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "jogar.redenewo.com",
- "players": [],
+ "players": [
+  "BlackXZin244"
+ ],
  "startedAt": "2026-12-08T17:16:14.956Z",
- "uptimeSeconds": 328,
+ "uptimeSeconds": 632,
  "runId": "48116167590",
  "runner": "GitHub Actions 1000000050",
  "log": [
-  "[17:16:26] [ServerMain/INFO]: No existing world data, creating new world",
-  "[17:16:27] [ServerMain/INFO]: Loaded 1461 recipes",
   "[17:16:27] [ServerMain/INFO]: Loaded 1574 advancements",
   "[17:16:27] [Server thread/INFO]: Starting minecraft server version 1.21.9",
   "[17:16:27] [Server thread/INFO]: Loading properties",
@@ -33,7 +33,9 @@
   "[17:18:01] [Server thread/INFO]: dekkerdev joined the game",
   "[17:18:50] [Server thread/INFO]: dekkerdev lost connection: Disconnected",
   "[17:18:50] [Server thread/INFO]: dekkerdev left the game",
-  "[17:19:50] [Server thread/INFO]: Server empty for 60 seconds, pausing"
+  "[17:19:50] [Server thread/INFO]: Server empty for 60 seconds, pausing",
+  "[17:26:47] [Server thread/INFO]: BlackXZin244[/127.193.141.126:49037] logged in with entity id 595 at (4.5, 47.0, -1.5)",
+  "[17:26:47] [Server thread/INFO]: BlackXZin244 joined the game"
  ],
- "updatedAt": "2026-12-08T17:21:43.318Z"
+ "updatedAt": "2026-12-08T17:26:47.391Z"
 }
