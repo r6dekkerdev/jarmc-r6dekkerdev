@@ -334,6 +334,20 @@ async function run() {
   fs.mkdirSync(TMP, { recursive: true })
   fs.writeFileSync(path.join(SERVER, 'eula.txt'), 'eula=true\n')
 
+  // Force max-players=500 in server.properties
+  try {
+    let sp = fs.readFileSync(path.join(SERVER, 'server.properties'), 'utf8');
+    if (/^max-players=/m.test(sp)) {
+      sp = sp.replace(/^max-players=.*/m, 'max-players=500');
+    } else {
+      sp += '
+max-players=500
+';
+    }
+    fs.writeFileSync(path.join(SERVER, 'server.properties'), sp);
+    log('Forced max-players=500 in server.properties');
+  } catch(e) { log('Could not force max-players: ' + e.message) }
+
   const startedAt = Date.now()
   const reader = new LogReader(path.join(SERVER, 'logs', 'latest.log'))
   const fifo = path.join(TMP, 'stdin.fifo')
