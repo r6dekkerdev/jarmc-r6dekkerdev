@@ -4,8 +4,7 @@
   "memory": "6G",
   "publicAddress": "lr-yodel.tun.ply.gg",
   "addresses": [
-    "lr-yodel.tun.ply.gg",
-    "jogar.redenewo.com"
+    "lr-yodel.tun.ply.gg"
   ],
   "notes": "Edite pelo painel (aba Configurar). 'version' aceita 'latest' ou um id exato, ex: 1.21.11"
 }
