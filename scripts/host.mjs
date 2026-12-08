@@ -180,52 +180,11 @@ async function prepare() {
   fs.writeFileSync(
     path.join(SERVER, 'settings.json'),
     JSON.stringify(
-      { ...settings, loader: settings.loader || 'fabric', resolvedVersion: info.id, javaVersion: info.java },
+      { ...settings, resolvedVersion: info.id, javaVersion: info.java },
       null,
       2
     ) + '\n'
   )
-}
-
-const FABRIC_INSTALLER = '1.1.2'
-const FABRIC_META = 'https://meta.fabricmc.net/v2/versions/loader'
-
-/**
- * Instala o Fabric (loader + launcher) na pasta .runtime. Precisa de Java e roda
- * depois do passo "Instalar Java" do workflow; o jar da Mojang já veio do prepare.
- * Com settings.loader = "vanilla" não faz nada.
- */
-async function fabric() {
-  const settings = readSettings()
-  if ((settings.loader || 'fabric') !== 'fabric') return log(`loader "${settings.loader}" — nada a instalar`)
-  fs.mkdirSync(RT, { recursive: true })
-  const base = await resolveVersion(settings.version)
-  const list = await getJsonUrl(`${FABRIC_META}/${base.id}`)
-  const pick = (Array.isArray(list) ? list : []).find((v) => v.loader && v.loader.stable) || (list || [])[0]
-  if (!pick || !pick.loader) throw new Error(`Fabric não tem loader para ${base.id}`)
-  const loaderVersion = pick.loader.version
-  const launch = path.join(RT, 'fabric-server-launch.jar')
-  const marker = path.join(RT, 'fabric.json')
-  const want = { mc: base.id, loader: loaderVersion, installer: FABRIC_INSTALLER }
-  if (fs.existsSync(launch) && JSON.stringify(readJson(marker)) === JSON.stringify(want)) {
-    log(`Fabric ${loaderVersion} para ${base.id} já está instalado`)
-    return
-  }
-  const installer = path.join(RT, 'fabric-installer.jar')
-  if (!fs.existsSync(installer)) {
-    const url = `https://maven.fabricmc.net/net/fabricmc/fabric-installer/${FABRIC_INSTALLER}/fabric-installer-${FABRIC_INSTALLER}.jar`
-    log(`baixando fabric-installer ${FABRIC_INSTALLER}`)
-    const res = await fetch(url)
-    if (!res.ok) throw new Error(`falha ao baixar fabric-installer: HTTP ${res.status}`)
-    fs.writeFileSync(installer, Buffer.from(await res.arrayBuffer()))
-  }
-  log(`instalando Fabric ${loaderVersion} para ${base.id}`)
-  execFileSync('java', [
-    '-jar', installer, 'server', '-mcversion', base.id, '-loader', loaderVersion, '-dir', RT, '-downloadMinecraft'
-  ], { stdio: 'inherit' })
-  if (!fs.existsSync(launch)) throw new Error('o instalador do Fabric não gerou fabric-server-launch.jar')
-  fs.writeFileSync(marker, JSON.stringify(want, null, 2) + '\n')
-  log('Fabric pronto')
 }
 
 async function pollCommand() {
@@ -334,8 +293,7 @@ async function run() {
 
   const settings = readSettings()
   // com Fabric o que se lança é o launcher gerado pelo instalador, não o jar da Mojang
-  const fabricJar = path.join(RT, 'fabric-server-launch.jar')
-  const jar = fs.existsSync(fabricJar) ? fabricJar : path.join(RT, 'server.jar')
+  const jar = path.join(RT, 'server.jar')
   if (!fs.existsSync(jar)) throw new Error('server.jar ausente: rode "prepare" antes')
   fs.mkdirSync(RT, { recursive: true })
   fs.mkdirSync(TMP, { recursive: true })
@@ -623,9 +581,9 @@ async function requeue() {
 
 /* ----------------------------------------------------------------- main */
 
-const commands = { prepare, fabric, run, requeue }
+const commands = { prepare, run, requeue }
 if (!commands[process.argv[2]]) {
-  console.error('uso: node scripts/host.mjs <prepare|fabric|run|requeue>')
+  console.error('uso: node scripts/host.mjs <prepare|run|requeue>')
   process.exit(1)
 }
 commands[process.argv[2]]().catch((e) => {
