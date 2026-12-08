@@ -3,16 +3,14 @@
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
- "players": [],
+ "players": [
+  "PlayitProbe"
+ ],
  "startedAt": "2026-12-08T22:07:03.867Z",
- "uptimeSeconds": 3978,
+ "uptimeSeconds": 4458,
  "runId": "48172645360",
  "runner": "GitHub Actions 1000000068",
  "log": [
-  "[22:10:18] [Server thread/INFO]: [dekkerdev: Set own game mode to Creative Mode]",
-  "[22:11:46] [Server thread/INFO]: dekkerdev issued server command: /pl",
-  "[22:11:52] [Server thread/INFO]: [dekkerdev: Set own game mode to Survival Mode]",
-  "[22:11:56] [Server thread/INFO]: [dekkerdev: Set own game mode to Creative Mode]",
   "[22:12:00] [Server thread/INFO]: dekkerdev issued server command: /time set day",
   "[22:12:04] [Server thread/INFO]: [dekkerdev: Set own game mode to Survival Mode]",
   "[22:12:06] [Server thread/INFO]: [dekkerdev: Set own game mode to Creative Mode]",
@@ -33,7 +31,11 @@
   "[22:19:48] [Server thread/INFO]: dekkerdev issued server command: /qs silentremove f29403a0-b288-478a-b041-85f8faf2106f",
   "[22:23:31] [Server thread/INFO]: dekkerdev lost connection: Disconnected",
   "[22:23:31] [Server thread/INFO]: [voicechat] Disconnecting client dekkerdev",
-  "[22:23:31] [Server thread/INFO]: dekkerdev left the game"
+  "[22:23:31] [Server thread/INFO]: dekkerdev left the game",
+  "[23:21:19] [User Authenticator #1/INFO]: UUID of player PlayitProbe is 1d651340-3f9a-3ce8-b055-56be6a133443",
+  "[23:21:20] [TAB Processing Thread/INFO]: [TAB] [WARN] Player PlayitProbe's group (none) is not in sorting list! Sorting list: owner,admin,mod,helper,builder,vip,default. Player will be sorted on the bottom.",
+  "[23:21:20] [Server thread/INFO]: PlayitProbe joined the game",
+  "[23:21:20] [Server thread/INFO]: PlayitProbe[/127.43.136.195:56831] logged in with entity id 4406 at ([world]10.5, 68.0, -0.5)"
  ],
- "updatedAt": "2026-12-08T23:13:21.751Z"
+ "updatedAt": "2026-12-08T23:21:21.957Z"
 }
