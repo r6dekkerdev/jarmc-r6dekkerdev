@@ -1,11 +1,11 @@
 {
- "state": "online",
+ "state": "offline",
  "version": "latest",
  "resolvedVersion": "26.4",
  "address": "jogar.redenewo.com",
  "players": [],
  "startedAt": "2026-12-08T16:51:41.515Z",
- "uptimeSeconds": 328,
+ "uptimeSeconds": 796,
  "runId": "48111133834",
  "runner": "GitHub Actions 1000000045",
  "log": [
@@ -27,5 +27,5 @@
   "[16:52:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end",
   "[16:53:00] [Server thread/INFO]: Server empty for 60 seconds, pausing"
  ],
- "updatedAt": "2026-12-08T16:57:09.956Z"
+ "updatedAt": "2026-12-08T17:04:57.499Z"
 }
