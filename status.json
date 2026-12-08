@@ -1,13 +1,13 @@
 {
- "state": "offline",
+ "state": "starting",
  "version": "latest",
  "resolvedVersion": "26.4",
  "address": "jogar.redenewo.com",
  "players": [],
- "startedAt": "2026-12-08T17:05:23.677Z",
- "uptimeSeconds": 18,
- "runId": "48113920701",
- "runner": "GitHub Actions 1000000047",
+ "startedAt": "2026-12-08T17:06:07.783Z",
+ "uptimeSeconds": 0,
+ "runId": "48114069006",
+ "runner": "GitHub Actions 1000000048",
  "log": [],
- "updatedAt": "2026-12-08T17:05:41.545Z"
+ "updatedAt": "2026-12-08T17:06:07.789Z"
 }
