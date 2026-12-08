@@ -1,13 +1,13 @@
 {
- "state": "starting",
+ "state": "crashed",
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-08T18:15:24.617Z",
- "uptimeSeconds": 0,
+ "uptimeSeconds": 38,
  "runId": "48127908548",
  "runner": "GitHub Actions 1000000051",
  "log": [],
- "updatedAt": "2026-12-08T18:15:24.625Z"
+ "updatedAt": "2026-12-08T18:16:02.698Z"
 }
