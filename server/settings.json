@@ -2,10 +2,10 @@
   "name": "Rede Newo",
   "version": "1.21.9",
   "memory": "6G",
-  "publicAddress": "jogar.redenewo.com",
+  "publicAddress": "lr-yodel.tun.ply.gg",
   "addresses": [
-    "jogar.redenewo.com",
-    "lr-yodel.tun.ply.gg"
+    "lr-yodel.tun.ply.gg",
+    "jogar.redenewo.com"
   ],
   "notes": "Edite pelo painel (aba Configurar). 'version' aceita 'latest' ou um id exato, ex: 1.21.11"
 }
