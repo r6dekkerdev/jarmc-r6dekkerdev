@@ -7,18 +7,10 @@
   "dekkerdev"
  ],
  "startedAt": "2026-12-08T21:00:21.671Z",
- "uptimeSeconds": 1481,
+ "uptimeSeconds": 1785,
  "runId": "48160024153",
  "runner": "GitHub Actions 1000000064",
  "log": [
-  "[21:01:20] [Server thread/INFO]: This is the first time you're starting this server.",
-  "[21:01:20] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.",
-  "[21:01:20] [Server thread/INFO]: View this and more helpful information here: https://docs.papermc.io/paper/next-steps",
-  "[21:01:20] [Server thread/INFO]: *************************************************************************************",
-  "[21:01:20] [Server thread/INFO]: [voicechat] Loading plugins",
-  "[21:01:20] [Server thread/INFO]: [voicechat] Loaded 0 plugin(s)",
-  "[21:01:20] [Server thread/INFO]: [voicechat] Initializing plugins",
-  "[21:01:20] [Server thread/INFO]: [voicechat] Initialized 0 plugin(s)",
   "[21:01:20] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!",
   "[21:01:20] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454",
   "[21:01:20] [Craft Scheduler Thread - 1 - Essentials/WARN]: [Essentials] There is a new EssentialsX version available for download: 2.22.0.",
@@ -35,7 +27,15 @@
   "[21:25:01] [Server thread/INFO]: dekkerdev[/127.176.146.107:47699] logged in with entity id 1 at ([world]51.41041072963928, 76.0, -38.951580914694205)",
   "[21:25:01] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you.",
   "[21:25:01] [Server thread/INFO]: [voicechat] Received secret request of dekkerdev (20)",
-  "[21:25:01] [Server thread/INFO]: [voicechat] Sent secret to dekkerdev"
+  "[21:25:01] [Server thread/INFO]: [voicechat] Sent secret to dekkerdev",
+  "[21:25:22] [Server thread/INFO]: dekkerdev issued server command: /skin set bluez0r",
+  "[21:25:26] [Server thread/INFO]: dekkerdev issued server command: /pl",
+  "[21:25:35] [Server thread/INFO]: [dekkerdev: Set own game mode to Creative Mode]",
+  "[21:26:15] [Server thread/INFO]: dekkerdev has made the advancement [Diamonds!]",
+  "[21:26:32] [Server thread/INFO]: [dekkerdev: Set own game mode to Survival Mode]",
+  "[21:26:45] [Server thread/INFO]: dekkerdev issued server command: /pl",
+  "[21:26:53] [Server thread/INFO]: [dekkerdev: Set own game mode to Creative Mode]",
+  "[21:27:05] [Server thread/INFO]: dekkerdev issued server command: /axiompaper:axiompaperdebug"
  ],
- "updatedAt": "2026-12-08T21:25:02.401Z"
+ "updatedAt": "2026-12-08T21:30:06.552Z"
 }
