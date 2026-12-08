@@ -5,7 +5,7 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-08T18:56:25.091Z",
- "uptimeSeconds": 16,
+ "uptimeSeconds": 320,
  "runId": "48135110867",
  "runner": "GitHub Actions 1000000055",
  "log": [
@@ -25,7 +25,8 @@
   "[18:56:35] [Server thread/INFO]: Preparing level \"world\"",
   "[18:56:35] [Server thread/INFO]: Loading 0 persistent chunks...",
   "[18:56:35] [Server thread/INFO]: Time elapsed: 11 ms",
-  "[18:56:35] [Server thread/INFO]: Done (0.252s)! For help, type \"help\""
+  "[18:56:35] [Server thread/INFO]: Done (0.252s)! For help, type \"help\"",
+  "[18:57:35] [Server thread/INFO]: Server empty for 60 seconds, pausing"
  ],
- "updatedAt": "2026-12-08T18:56:41.104Z"
+ "updatedAt": "2026-12-08T19:01:45.507Z"
 }
