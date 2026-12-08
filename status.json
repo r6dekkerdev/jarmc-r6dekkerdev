@@ -1,0 +1,13 @@
+{
+ "state": "starting",
+ "version": "latest",
+ "resolvedVersion": "26.4",
+ "address": "jogar.redenewo.com",
+ "players": [],
+ "startedAt": "2026-12-08T16:51:41.515Z",
+ "uptimeSeconds": 0,
+ "runId": "48111133834",
+ "runner": "GitHub Actions 1000000045",
+ "log": [],
+ "updatedAt": "2026-12-08T16:51:41.523Z"
+}
