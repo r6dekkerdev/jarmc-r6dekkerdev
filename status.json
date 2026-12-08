@@ -1,13 +1,31 @@
 {
- "state": "starting",
+ "state": "online",
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-08T18:56:25.091Z",
- "uptimeSeconds": 0,
+ "uptimeSeconds": 16,
  "runId": "48135110867",
  "runner": "GitHub Actions 1000000055",
- "log": [],
- "updatedAt": "2026-12-08T18:56:25.097Z"
+ "log": [
+  "[18:56:33] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]",
+  "[18:56:34] [ServerMain/INFO]: Loaded 1461 recipes",
+  "[18:56:34] [ServerMain/INFO]: Loaded 1574 advancements",
+  "[18:56:34] [Server thread/INFO]: Starting minecraft server version 1.21.9",
+  "[18:56:34] [Server thread/INFO]: Loading properties",
+  "[18:56:34] [Server thread/INFO]: Default game type: SURVIVAL",
+  "[18:56:34] [Server thread/INFO]: Generating keypair",
+  "[18:56:35] [Server thread/INFO]: Starting Minecraft server on *:25565",
+  "[18:56:35] [Server thread/INFO]: Using epoll channel type",
+  "[18:56:35] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!",
+  "[18:56:35] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.",
+  "[18:56:35] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.",
+  "[18:56:35] [Server thread/WARN]: To change this, set \"online-mode\" to \"true\" in the server.properties file.",
+  "[18:56:35] [Server thread/INFO]: Preparing level \"world\"",
+  "[18:56:35] [Server thread/INFO]: Loading 0 persistent chunks...",
+  "[18:56:35] [Server thread/INFO]: Time elapsed: 11 ms",
+  "[18:56:35] [Server thread/INFO]: Done (0.252s)! For help, type \"help\""
+ ],
+ "updatedAt": "2026-12-08T18:56:41.104Z"
 }
