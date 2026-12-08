@@ -1,5 +1,5 @@
 {
-  "desired": "stopped",
-  "updatedAt": null,
-  "updatedBy": "repo"
+  "desired": "running",
+  "updatedAt": "2026-12-08T16:51:27.534Z",
+  "updatedBy": "painel"
 }
