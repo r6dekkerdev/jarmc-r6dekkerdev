@@ -3,21 +3,14 @@
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
- "players": [],
+ "players": [
+  "dekkerdev"
+ ],
  "startedAt": "2026-12-08T20:16:54.423Z",
- "uptimeSeconds": 368,
+ "uptimeSeconds": 672,
  "runId": "48151838024",
  "runner": "GitHub Actions 1000000059",
  "log": [
-  "[20:17:57] [Craft Scheduler Thread - 4 - QuickShop-Hikari/INFO]: [QuickShop-Hikari] Start to caching usernames (async)...",
-  "[20:17:57] [Craft Scheduler Thread - 1 - Essentials/WARN]: [Essentials] There is a new EssentialsX version available for download: 2.22.0.",
-  "[20:17:57] [Craft Scheduler Thread - 1 - Essentials/WARN]: [Essentials] Download it here: https://essentialsx.net/downloads.html?branch=stable",
-  "[20:17:57] [Server thread/INFO]: [Multiverse-Inventories] First run!",
-  "[20:17:57] [Server thread/INFO]: [Multiverse-Inventories] Created a default group for you containing all of your default worlds: world, world_nether, world_the_end",
-  "[20:17:57] [Server thread/ERROR]: [QuickShop-Hikari] Vault is not installed or loaded!",
-  "[20:17:57] [Server thread/ERROR]: [QuickShop-Hikari] Please make sure Vault is installed.",
-  "[20:17:57] [Server thread/INFO]: Done (55.387s)! For help, type \"help\"",
-  "[20:17:57] [Server thread/INFO]: *************************************************************************************",
   "[20:17:57] [Server thread/INFO]: This is the first time you're starting this server.",
   "[20:17:57] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.",
   "[20:17:57] [Server thread/INFO]: View this and more helpful information here: https://docs.papermc.io/paper/next-steps",
@@ -33,7 +26,16 @@
   "[20:17:57] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 cannot reach [2001:4860:4864:5:8000::1]:19302 from here, asking 74.125.250.129:19302 only",
   "[20:17:57] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 20.97.196.164:33922, a different port than udp/19132",
   "[20:17:57] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 20.97.196.164:33922, a different port than udp/19132",
-  "[20:18:01] [Craft Scheduler Thread - 3 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
+  "[20:18:01] [Craft Scheduler Thread - 3 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
+  "[20:25:03] [User Authenticator #0/INFO]: UUID of player dekkerdev is 94abe9a5-1af0-3845-9aa8-e5fa72a505aa",
+  "[20:25:03] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [Essentials, GriefPrevention]",
+  "[20:25:05] [TAB Processing Thread/INFO]: [TAB] [WARN] Player dekkerdev's group (none) is not in sorting list! Sorting list: owner,admin,mod,helper,builder,vip,default. Player will be sorted on the bottom.",
+  "[20:25:05] [Server thread/INFO]: dekkerdev joined the game",
+  "[20:25:05] [Server thread/INFO]: dekkerdev[/127.176.146.107:52805] logged in with entity id 1 at ([world]-273.02130168004436, 68.0, -102.64686021248403)",
+  "[20:25:05] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you.",
+  "[20:25:05] [Server thread/INFO]: [voicechat] Received secret request of dekkerdev (20)",
+  "[20:25:05] [Server thread/INFO]: [voicechat] Sent secret to dekkerdev",
+  "[20:25:35] [Server thread/INFO]: dekkerdev issued server command: /plugins"
  ],
- "updatedAt": "2026-12-08T20:23:02.761Z"
+ "updatedAt": "2026-12-08T20:28:06.804Z"
 }
