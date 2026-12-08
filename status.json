@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-08T20:16:54.423Z",
- "uptimeSeconds": 64,
+ "uptimeSeconds": 368,
  "runId": "48151838024",
  "runner": "GitHub Actions 1000000059",
  "log": [
-  "[20:17:57] [Craft Scheduler Thread - 1 - Essentials/INFO]: [Essentials] Fetching version information...",
   "[20:17:57] [Craft Scheduler Thread - 4 - QuickShop-Hikari/INFO]: [QuickShop-Hikari] Start to caching usernames (async)...",
   "[20:17:57] [Craft Scheduler Thread - 1 - Essentials/WARN]: [Essentials] There is a new EssentialsX version available for download: 2.22.0.",
   "[20:17:57] [Craft Scheduler Thread - 1 - Essentials/WARN]: [Essentials] Download it here: https://essentialsx.net/downloads.html?branch=stable",
@@ -33,7 +32,8 @@
   "[20:17:57] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 cannot reach [2606:4700:49::]:3478 from here, asking 162.159.207.0:3478 only",
   "[20:17:57] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 cannot reach [2001:4860:4864:5:8000::1]:19302 from here, asking 74.125.250.129:19302 only",
   "[20:17:57] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 20.97.196.164:33922, a different port than udp/19132",
-  "[20:17:57] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 20.97.196.164:33922, a different port than udp/19132"
+  "[20:17:57] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 20.97.196.164:33922, a different port than udp/19132",
+  "[20:18:01] [Craft Scheduler Thread - 3 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
  ],
- "updatedAt": "2026-12-08T20:17:58.464Z"
+ "updatedAt": "2026-12-08T20:23:02.761Z"
 }
