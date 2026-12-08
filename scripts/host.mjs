@@ -327,6 +327,7 @@ async function run() {
   if (state.desired !== 'running') return log('estado não é "running" — encerrando')
 
   const settings = readSettings()
+  try { const sp = fs.readFileSync(path.join(SERVER, 'server.properties'), 'utf8'); const mp = sp.match(/max-players=(d+)/); log(`server.properties max-players: ${mp ? mp[1] : 'NOT FOUND'}`) } catch(e) { log('erro lendo server.properties: ' + e.message) }
   // com Fabric o que se lança é o launcher gerado pelo instalador, não o jar da Mojang
   const jar = path.join(RT, 'server.jar')
   if (!fs.existsSync(jar)) throw new Error('server.jar ausente: rode "prepare" antes')
