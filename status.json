@@ -3,17 +3,12 @@
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
- "players": [
-  "dekkerdev"
- ],
+ "players": [],
  "startedAt": "2026-12-08T22:07:03.867Z",
- "uptimeSeconds": 961,
+ "uptimeSeconds": 1265,
  "runId": "48172645360",
  "runner": "GitHub Actions 1000000068",
  "log": [
-  "[22:10:00] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you.",
-  "[22:10:00] [Server thread/INFO]: [voicechat] Received secret request of dekkerdev (20)",
-  "[22:10:00] [Server thread/INFO]: [voicechat] Sent secret to dekkerdev",
   "[22:10:18] [Server thread/INFO]: [dekkerdev: Set own game mode to Creative Mode]",
   "[22:11:46] [Server thread/INFO]: dekkerdev issued server command: /pl",
   "[22:11:52] [Server thread/INFO]: [dekkerdev: Set own game mode to Survival Mode]",
@@ -35,7 +30,10 @@
   "[22:19:29] [Server thread/WARN]: [QuickShop-Hikari] Invalid display provider! No compatible display backend found. This may occur if ProtocolLib or PacketEvents is missing, outdated, or incompatible with your Minecraft version, or if this QuickShop-Hikari build does not yet support the current server version. Shops will function normally, but displays above containers are disabled.",
   "[22:19:38] [Server thread/INFO]: [dekkerdev: Set own game mode to Creative Mode]",
   "[22:19:46] [Server thread/INFO]: dekkerdev issued server command: /qs silentremove f29403a0-b288-478a-b041-85f8faf2106f",
-  "[22:19:48] [Server thread/INFO]: dekkerdev issued server command: /qs silentremove f29403a0-b288-478a-b041-85f8faf2106f"
+  "[22:19:48] [Server thread/INFO]: dekkerdev issued server command: /qs silentremove f29403a0-b288-478a-b041-85f8faf2106f",
+  "[22:23:31] [Server thread/INFO]: dekkerdev lost connection: Disconnected",
+  "[22:23:31] [Server thread/INFO]: [voicechat] Disconnecting client dekkerdev",
+  "[22:23:31] [Server thread/INFO]: dekkerdev left the game"
  ],
- "updatedAt": "2026-12-08T22:23:04.402Z"
+ "updatedAt": "2026-12-08T22:28:08.528Z"
 }
