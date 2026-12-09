@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-09T14:39:19.894Z",
- "uptimeSeconds": 48,
+ "uptimeSeconds": 352,
  "runId": "48326327280",
  "runner": "GitHub Actions 1000000079",
  "log": [
-  "[14:40:05] [Server thread/INFO]: [Multiverse-Inventories] First run!",
   "[14:40:05] [Server thread/INFO]: [Multiverse-Inventories] Created a default group for you containing all of your default worlds: world, world_nether, world_the_end",
   "[14:40:05] [Server thread/INFO]: [QuickShop-Hikari] Using economy system: EssentialsX Economy",
   "[14:40:05] [Server thread/WARN]: [QuickShop-Hikari] QuickShop detected that no tax account exists and will try to create one. If you see any errors, please change the shop-tax.account value in the config.yml to that of the Server owner.",
@@ -33,7 +32,8 @@
   "[14:40:06] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 cannot reach [2606:4700:49::]:3478 from here, asking 162.159.207.0:3478 only",
   "[14:40:06] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 cannot reach [2001:4860:4864:5:8000::1]:19302 from here, asking 74.125.250.129:19302 only",
   "[14:40:06] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 3.42.157.132:42413, a different port than udp/19132",
-  "[14:40:06] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 3.42.157.132:42028, a different port than udp/19132"
+  "[14:40:06] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 3.42.157.132:42028, a different port than udp/19132",
+  "[14:40:10] [Craft Scheduler Thread - 8 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
  ],
- "updatedAt": "2026-12-09T14:40:07.922Z"
+ "updatedAt": "2026-12-09T14:45:12.250Z"
 }
