@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-09T14:39:19.894Z",
- "uptimeSeconds": 6531,
+ "uptimeSeconds": 7251,
  "runId": "48326327280",
  "runner": "GitHub Actions 1000000079",
  "log": [
-  "[14:40:05] [Server thread/WARN]: [QuickShop-Hikari] QuickShop detected that no tax account exists and will try to create one. If you see any errors, please change the shop-tax.account value in the config.yml to that of the Server owner.",
   "[14:40:05] [Craft Scheduler Thread - 4 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
   "[14:40:05] [Server thread/INFO]: [QuickShop-Hikari] Tax account created.",
   "[14:40:05] [Server thread/INFO]: [QuickShop-Hikari] Selected economy bridge: BuiltIn-Vault",
@@ -33,7 +32,8 @@
   "[14:40:06] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 3.42.157.132:42028, a different port than udp/19132",
   "[14:40:10] [Craft Scheduler Thread - 8 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
   "[15:42:55] [Folia Async Scheduler Thread #3/WARN]: [SkinsRestorer] Failed to get release info from api.github.com.",
-  " If this message is repeated a lot, please see https://skinsrestorer.net/firewall"
+  " If this message is repeated a lot, please see https://skinsrestorer.net/firewall",
+  "[16:40:06] [Craft Scheduler Thread - 232 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-09T16:28:10.978Z"
+ "updatedAt": "2026-12-09T16:40:11.323Z"
 }
