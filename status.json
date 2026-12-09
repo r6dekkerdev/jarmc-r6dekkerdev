@@ -5,14 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-09T14:39:19.894Z",
- "uptimeSeconds": 14447,
+ "uptimeSeconds": 14751,
  "runId": "48326327280",
  "runner": "GitHub Actions 1000000079",
  "log": [
-  "[14:40:06] [Server thread/INFO]: [voicechat] Initialized 0 plugin(s)",
-  "[14:40:06] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!",
-  "[14:40:06] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454",
-  "[14:40:06] [ForkJoinPool.commonPool-worker-2/INFO]: [Geyser-Spigot] Minecraft JAR has been successfully downloaded and loaded!",
   "[14:40:06] [Craft Scheduler Thread - 1 - Essentials/WARN]: [Essentials] Unable to check your version! Self-built? Build information: id:'2.21.2' branch:'2.x' isDev:false.",
   "[14:40:06] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 cannot reach [2606:4700:49::]:3478 from here, asking 162.159.207.0:3478 only",
   "[14:40:06] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 cannot reach [2001:4860:4864:5:8000::1]:19302 from here, asking 74.125.250.129:19302 only",
@@ -33,7 +29,11 @@
   "[17:38:18] [Server thread/INFO]: PlayitProbe lost connection: Disconnected",
   "[17:38:18] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
   "[17:38:18] [Server thread/INFO]: PlayitProbe left the game",
-  "[18:40:06] [Craft Scheduler Thread - 470 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
+  "[18:40:06] [Craft Scheduler Thread - 470 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
+  "[18:40:14] [Thread-20/INFO]: --------------------",
+  "[18:40:14] [Thread-20/INFO]: [CoreProtect] Version 25.0 is now available.",
+  "[18:40:14] [Thread-20/INFO]: [CoreProtect] Download: www.coreprotect.net/download/",
+  "[18:40:14] [Thread-20/INFO]: --------------------"
  ],
- "updatedAt": "2026-12-09T18:40:06.556Z"
+ "updatedAt": "2026-12-09T18:45:10.663Z"
 }
