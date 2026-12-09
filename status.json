@@ -5,12 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-09T14:39:19.894Z",
- "uptimeSeconds": 7251,
+ "uptimeSeconds": 7596,
  "runId": "48326327280",
  "runner": "GitHub Actions 1000000079",
  "log": [
-  "[14:40:05] [Craft Scheduler Thread - 4 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
-  "[14:40:05] [Server thread/INFO]: [QuickShop-Hikari] Tax account created.",
   "[14:40:05] [Server thread/INFO]: [QuickShop-Hikari] Selected economy bridge: BuiltIn-Vault",
   "[14:40:06] [Server thread/INFO]: Done (36.751s)! For help, type \"help\"",
   "[14:40:06] [Server thread/INFO]: *************************************************************************************",
@@ -33,7 +31,9 @@
   "[14:40:10] [Craft Scheduler Thread - 8 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
   "[15:42:55] [Folia Async Scheduler Thread #3/WARN]: [SkinsRestorer] Failed to get release info from api.github.com.",
   " If this message is repeated a lot, please see https://skinsrestorer.net/firewall",
-  "[16:40:06] [Craft Scheduler Thread - 232 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
+  "[16:40:06] [Craft Scheduler Thread - 232 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
+  "[16:45:55] [Folia Async Scheduler Thread #3/WARN]: [SkinsRestorer] Failed to get release info from api.github.com.",
+  " If this message is repeated a lot, please see https://skinsrestorer.net/firewall"
  ],
- "updatedAt": "2026-12-09T16:40:11.323Z"
+ "updatedAt": "2026-12-09T16:45:55.484Z"
 }
