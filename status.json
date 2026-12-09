@@ -5,7 +5,7 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-09T03:37:45.905Z",
- "uptimeSeconds": 2177,
+ "uptimeSeconds": 3081,
  "runId": "48222264594",
  "runner": "GitHub Actions 1000000072",
  "log": [
@@ -35,5 +35,5 @@
   "[03:38:50] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 20.97.189.96:58370, a different port than udp/19132",
   "[03:38:54] [Craft Scheduler Thread - 6 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
  ],
- "updatedAt": "2026-12-09T04:14:02.873Z"
+ "updatedAt": "2026-12-09T04:29:07.260Z"
 }
