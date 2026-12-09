@@ -5,19 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-09T20:10:04.623Z",
- "uptimeSeconds": 48,
+ "uptimeSeconds": 352,
  "runId": "48394367186",
  "runner": "GitHub Actions 1000000083",
  "log": [
-  "[20:10:51] [Craft Scheduler Thread - 2 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.",
-  "[20:10:51] [Craft Scheduler Thread - 0 - QuickShop-Hikari/INFO]: [QuickShop-Hikari] Start to caching usernames (async)...",
-  "[20:10:51] [Craft Scheduler Thread - 2 - Essentials/INFO]: [Essentials] Fetching version information...",
-  "[20:10:51] [Server thread/INFO]: [Multiverse-Inventories] First run!",
-  "[20:10:51] [Server thread/INFO]: [Multiverse-Inventories] Created a default group for you containing all of your default worlds: world, world_nether, world_the_end",
-  "[20:10:51] [Server thread/INFO]: [QuickShop-Hikari] Using economy system: EssentialsX Economy",
-  "[20:10:51] [Server thread/WARN]: [QuickShop-Hikari] QuickShop detected that no tax account exists and will try to create one. If you see any errors, please change the shop-tax.account value in the config.yml to that of the Server owner.",
-  "[20:10:51] [Server thread/INFO]: [QuickShop-Hikari] Tax account created.",
-  "[20:10:51] [Server thread/INFO]: [QuickShop-Hikari] Selected economy bridge: BuiltIn-Vault",
   "[20:10:51] [Server thread/INFO]: Done (39.250s)! For help, type \"help\"",
   "[20:10:51] [Server thread/INFO]: *************************************************************************************",
   "[20:10:51] [Server thread/INFO]: This is the first time you're starting this server.",
@@ -33,7 +24,16 @@
   "[20:10:51] [Craft Scheduler Thread - 1 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
   "[20:10:52] [ForkJoinPool.commonPool-worker-3/INFO]: [Geyser-Spigot] Minecraft JAR has been successfully downloaded and loaded!",
   "[20:10:52] [Craft Scheduler Thread - 2 - Essentials/WARN]: [Essentials] There is a new EssentialsX version available for download: 2.22.0.",
-  "[20:10:52] [Craft Scheduler Thread - 2 - Essentials/WARN]: [Essentials] Download it here: https://essentialsx.net/downloads.html?branch=stable"
+  "[20:10:52] [Craft Scheduler Thread - 2 - Essentials/WARN]: [Essentials] Download it here: https://essentialsx.net/downloads.html?branch=stable",
+  "[20:10:52] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 cannot reach [2606:4700:49::]:3478 from here, asking 162.159.207.0:3478 only",
+  "[20:10:52] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 cannot reach [2001:4860:4864:5:8000::1]:19302 from here, asking 74.125.250.129:19302 only",
+  "[20:10:52] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 172.212.205.238:35902, a different port than udp/19132",
+  "[20:10:52] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 172.212.205.238:35902, a different port than udp/19132",
+  "[20:10:55] [Thread-20/INFO]: --------------------",
+  "[20:10:55] [Thread-20/INFO]: [CoreProtect] Version 25.0 is now available.",
+  "[20:10:55] [Thread-20/INFO]: [CoreProtect] Download: www.coreprotect.net/download/",
+  "[20:10:55] [Thread-20/INFO]: --------------------",
+  "[20:10:56] [Craft Scheduler Thread - 1 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
  ],
- "updatedAt": "2026-12-09T20:10:52.654Z"
+ "updatedAt": "2026-12-09T20:15:56.958Z"
 }
