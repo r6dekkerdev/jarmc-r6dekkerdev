@@ -1,11 +1,11 @@
 {
- "state": "online",
+ "state": "offline",
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-08T22:07:03.867Z",
- "uptimeSeconds": 19585,
+ "uptimeSeconds": 19804,
  "runId": "48172645360",
  "runner": "GitHub Actions 1000000068",
  "log": [
@@ -35,5 +35,5 @@
   "[03:32:41] [Folia Async Scheduler Thread #3/WARN]: [SkinsRestorer] Failed to get release info from api.github.com.",
   " If this message is repeated a lot, please see https://skinsrestorer.net/firewall"
  ],
- "updatedAt": "2026-12-09T03:33:28.842Z"
+ "updatedAt": "2026-12-09T03:37:08.157Z"
 }
