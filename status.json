@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-09T20:10:04.623Z",
- "uptimeSeconds": 6683,
+ "uptimeSeconds": 7251,
  "runId": "48394367186",
  "runner": "GitHub Actions 1000000083",
  "log": [
-  "[20:10:51] [Server thread/INFO]: Done (39.250s)! For help, type \"help\"",
   "[20:10:51] [Server thread/INFO]: *************************************************************************************",
   "[20:10:51] [Server thread/INFO]: This is the first time you're starting this server.",
   "[20:10:51] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.",
@@ -33,7 +32,8 @@
   "[20:10:55] [Thread-20/INFO]: [CoreProtect] Version 25.0 is now available.",
   "[20:10:55] [Thread-20/INFO]: [CoreProtect] Download: www.coreprotect.net/download/",
   "[20:10:55] [Thread-20/INFO]: --------------------",
-  "[20:10:56] [Craft Scheduler Thread - 1 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
+  "[20:10:56] [Craft Scheduler Thread - 1 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
+  "[22:10:51] [Craft Scheduler Thread - 224 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-09T22:01:27.507Z"
+ "updatedAt": "2026-12-09T22:10:55.753Z"
 }
