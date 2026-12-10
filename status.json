@@ -5,7 +5,7 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-10T12:41:58.942Z",
- "uptimeSeconds": 3065,
+ "uptimeSeconds": 3970,
  "runId": "48548210664",
  "runner": "GitHub Actions 1000000094",
  "log": [
@@ -35,5 +35,5 @@
   "[12:42:46] [Thread-20/INFO]: --------------------",
   "[12:42:49] [Craft Scheduler Thread - 0 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
  ],
- "updatedAt": "2026-12-10T13:33:04.433Z"
+ "updatedAt": "2026-12-10T13:48:08.809Z"
 }
