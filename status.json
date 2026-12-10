@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-10T18:12:52.992Z",
- "uptimeSeconds": 13902,
+ "uptimeSeconds": 14455,
  "runId": "48613364697",
  "runner": "GitHub Actions 1000000098",
  "log": [
-  "[18:13:42] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 3.42.157.121:7046, a different port than udp/19132",
   "[18:13:42] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 3.42.157.121:31346, a different port than udp/19132",
   "[18:13:42] [Thread-20/INFO]: --------------------",
   "[18:13:42] [Thread-20/INFO]: [CoreProtect] Version 25.0 is now available.",
@@ -33,7 +32,8 @@
   "[22:04:30] [Folia Async Scheduler Thread #3/INFO]: [SkinsRestorer] [GitHubUpdate] Downloading update...",
   "[22:04:31] [Folia Async Scheduler Thread #3/INFO]: [SkinsRestorer] [GitHubUpdate] Downloaded update in 257ms",
   "[22:04:31] [Folia Async Scheduler Thread #3/INFO]: [SkinsRestorer] [GitHubUpdate] Update saved as SkinsRestorer.jar",
-  "[22:04:31] [Folia Async Scheduler Thread #3/INFO]: [SkinsRestorer] [GitHubUpdate] The update will be loaded on the next server restart"
+  "[22:04:31] [Folia Async Scheduler Thread #3/INFO]: [SkinsRestorer] [GitHubUpdate] The update will be loaded on the next server restart",
+  "[22:13:41] [Craft Scheduler Thread - 451 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-10T22:04:35.475Z"
+ "updatedAt": "2026-12-10T22:13:47.726Z"
 }
