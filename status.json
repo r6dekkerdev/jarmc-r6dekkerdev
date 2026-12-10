@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-09T20:10:04.623Z",
- "uptimeSeconds": 13886,
+ "uptimeSeconds": 14454,
  "runId": "48394367186",
  "runner": "GitHub Actions 1000000083",
  "log": [
-  "[20:10:51] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!",
   "[20:10:51] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454",
   "[20:10:51] [Craft Scheduler Thread - 1 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
   "[20:10:52] [ForkJoinPool.commonPool-worker-3/INFO]: [Geyser-Spigot] Minecraft JAR has been successfully downloaded and loaded!",
@@ -33,7 +32,8 @@
   "[23:44:17] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you.",
   "[23:44:36] [Server thread/INFO]: PlayitProbe lost connection: Disconnected",
   "[23:44:36] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
-  "[23:44:36] [Server thread/INFO]: PlayitProbe left the game"
+  "[23:44:36] [Server thread/INFO]: PlayitProbe left the game",
+  "[00:10:51] [Craft Scheduler Thread - 443 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-10T00:01:30.521Z"
+ "updatedAt": "2026-12-10T00:10:58.740Z"
 }
