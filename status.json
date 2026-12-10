@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-10T07:11:21.554Z",
- "uptimeSeconds": 6683,
+ "uptimeSeconds": 7251,
  "runId": "48493446901",
  "runner": "GitHub Actions 1000000090",
  "log": [
-  "[07:12:07] [Server thread/INFO]: [QuickShop-Hikari] Selected economy bridge: BuiltIn-Vault",
   "[07:12:07] [Server thread/INFO]: Done (38.365s)! For help, type \"help\"",
   "[07:12:07] [Server thread/INFO]: *************************************************************************************",
   "[07:12:07] [Server thread/INFO]: This is the first time you're starting this server.",
@@ -33,7 +32,8 @@
   "[07:12:08] [Thread-20/INFO]: [CoreProtect] Version 25.0 is now available.",
   "[07:12:08] [Thread-20/INFO]: [CoreProtect] Download: www.coreprotect.net/download/",
   "[07:12:08] [Thread-20/INFO]: --------------------",
-  "[07:12:12] [Craft Scheduler Thread - 7 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
+  "[07:12:12] [Craft Scheduler Thread - 7 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
+  "[09:12:07] [Craft Scheduler Thread - 225 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-10T09:02:44.449Z"
+ "updatedAt": "2026-12-10T09:12:12.668Z"
 }
