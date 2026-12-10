@@ -3,17 +3,12 @@
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
- "players": [
-  "PlayitProbe"
- ],
+ "players": [],
  "startedAt": "2026-12-10T12:41:58.942Z",
- "uptimeSeconds": 19000,
+ "uptimeSeconds": 19304,
  "runId": "48548210664",
  "runner": "GitHub Actions 1000000094",
  "log": [
-  "[12:42:44] [Server thread/INFO]: [voicechat] Loaded 0 plugin(s)",
-  "[12:42:44] [Server thread/INFO]: [voicechat] Initializing plugins",
-  "[12:42:44] [Server thread/INFO]: [voicechat] Initialized 0 plugin(s)",
   "[12:42:44] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!",
   "[12:42:44] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454",
   "[12:42:45] [ForkJoinPool.commonPool-worker-1/INFO]: [Geyser-Spigot] Minecraft JAR has been successfully downloaded and loaded!",
@@ -35,7 +30,10 @@
   "[17:58:32] [Server thread/INFO]: PlayitProbe joined the game",
   "[17:58:32] [TAB Processing Thread/INFO]: [TAB] [WARN] Player PlayitProbe's group (none) is not in sorting list! Sorting list: owner,admin,mod,helper,builder,vip,default. Player will be sorted on the bottom.",
   "[17:58:32] [Server thread/INFO]: PlayitProbe[/127.43.136.195:40301] logged in with entity id 1 at ([world]10.5, 68.0, -0.5)",
-  "[17:58:32] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you."
+  "[17:58:32] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you.",
+  "[17:58:52] [Server thread/INFO]: PlayitProbe lost connection: Disconnected",
+  "[17:58:52] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
+  "[17:58:52] [Server thread/INFO]: PlayitProbe left the game"
  ],
- "updatedAt": "2026-12-10T17:58:39.015Z"
+ "updatedAt": "2026-12-10T18:03:43.192Z"
 }
