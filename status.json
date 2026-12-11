@@ -3,17 +3,12 @@
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
- "players": [
-  "PlayitProbe"
- ],
+ "players": [],
  "startedAt": "2026-12-10T23:43:35.244Z",
- "uptimeSeconds": 1153,
+ "uptimeSeconds": 1457,
  "runId": "48675036084",
  "runner": "GitHub Actions 1000000102",
  "log": [
-  "[23:44:22] [Server thread/INFO]: View this and more helpful information here: https://docs.papermc.io/paper/next-steps",
-  "[23:44:22] [Server thread/INFO]: *************************************************************************************",
-  "[23:44:22] [Server thread/INFO]: [voicechat] Loading plugins",
   "[23:44:22] [Server thread/INFO]: [voicechat] Loaded 0 plugin(s)",
   "[23:44:22] [Server thread/INFO]: [voicechat] Initializing plugins",
   "[23:44:22] [Server thread/INFO]: [voicechat] Initialized 0 plugin(s)",
@@ -35,7 +30,10 @@
   "[00:02:46] [TAB Processing Thread/INFO]: [TAB] [WARN] Player PlayitProbe's group (none) is not in sorting list! Sorting list: owner,admin,mod,helper,builder,vip,default. Player will be sorted on the bottom.",
   "[00:02:46] [Server thread/INFO]: PlayitProbe joined the game",
   "[00:02:46] [Server thread/INFO]: PlayitProbe[/127.43.136.195:56309] logged in with entity id 1 at ([world]10.5, 68.0, -0.5)",
-  "[00:02:46] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you."
+  "[00:02:46] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you.",
+  "[00:03:06] [Server thread/INFO]: PlayitProbe lost connection: Disconnected",
+  "[00:03:06] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
+  "[00:03:06] [Server thread/INFO]: PlayitProbe left the game"
  ],
- "updatedAt": "2026-12-11T00:02:48.008Z"
+ "updatedAt": "2026-12-11T00:07:52.130Z"
 }
