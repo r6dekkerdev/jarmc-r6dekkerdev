@@ -5,21 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-11T05:14:16.624Z",
- "uptimeSeconds": 64,
+ "uptimeSeconds": 368,
  "runId": "48719078917",
  "runner": "GitHub Actions 1000000105",
  "log": [
-  "[05:15:20] [Server thread/INFO]: [Geyser-Spigot] Done (4.602s)! Run /geyser help for help!",
-  "[05:15:20] [Server thread/INFO]: Running delayed init tasks",
-  "[05:15:20] [Server thread/INFO]: [Essentials] Essentials found a compatible payment resolution method: Vault Compatibility Layer (v2.20.3)!",
-  "[05:15:20] [Craft Scheduler Thread - 5 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.",
-  "[05:15:20] [Craft Scheduler Thread - 8 - QuickShop-Hikari/INFO]: [QuickShop-Hikari] Start to caching usernames (async)...",
-  "[05:15:20] [Craft Scheduler Thread - 6 - Essentials/INFO]: [Essentials] Fetching version information...",
-  "[05:15:20] [Server thread/INFO]: [Multiverse-Inventories] First run!",
-  "[05:15:20] [Server thread/INFO]: [Multiverse-Inventories] Created a default group for you containing all of your default worlds: world, world_nether, world_the_end",
-  "[05:15:20] [Server thread/INFO]: [QuickShop-Hikari] Using economy system: EssentialsX Economy",
-  "[05:15:20] [Server thread/WARN]: [QuickShop-Hikari] QuickShop detected that no tax account exists and will try to create one. If you see any errors, please change the shop-tax.account value in the config.yml to that of the Server owner.",
-  "[05:15:20] [Craft Scheduler Thread - 10 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
   "[05:15:20] [Server thread/INFO]: [QuickShop-Hikari] Tax account created.",
   "[05:15:20] [Server thread/INFO]: [QuickShop-Hikari] Selected economy bridge: BuiltIn-Vault",
   "[05:15:20] [Server thread/INFO]: Done (56.398s)! For help, type \"help\"",
@@ -33,7 +22,18 @@
   "[05:15:20] [Server thread/INFO]: [voicechat] Initializing plugins",
   "[05:15:20] [Server thread/INFO]: [voicechat] Initialized 0 plugin(s)",
   "[05:15:20] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!",
-  "[05:15:20] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454"
+  "[05:15:20] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454",
+  "[05:15:20] [Craft Scheduler Thread - 6 - Essentials/WARN]: [Essentials] There is a new EssentialsX version available for download: 2.22.0.",
+  "[05:15:20] [Craft Scheduler Thread - 6 - Essentials/WARN]: [Essentials] Download it here: https://essentialsx.net/downloads.html?branch=stable",
+  "[05:15:21] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 cannot reach [2001:4860:4864:5:8000::1]:19302 from here, asking 74.125.250.129:19302 only",
+  "[05:15:21] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 128.85.37.86:17410, a different port than udp/19132",
+  "[05:15:21] [Thread-20/INFO]: --------------------",
+  "[05:15:21] [Thread-20/INFO]: [CoreProtect] Version 25.0 is now available.",
+  "[05:15:21] [Thread-20/INFO]: [CoreProtect] Download: www.coreprotect.net/download/",
+  "[05:15:21] [Thread-20/INFO]: --------------------",
+  "[05:15:25] [Craft Scheduler Thread - 12 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
+  "[05:20:21] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 cannot reach [2606:4700:49::]:3478 from here, asking 162.159.207.0:3478 only",
+  "[05:20:21] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 128.85.37.86:17410, a different port than udp/19132"
  ],
- "updatedAt": "2026-12-11T05:15:20.664Z"
+ "updatedAt": "2026-12-11T05:20:24.913Z"
 }
