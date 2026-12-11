@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-11T16:15:34.178Z",
- "uptimeSeconds": 13758,
+ "uptimeSeconds": 14462,
  "runId": "48822795866",
  "runner": "GitHub Actions 1000000113",
  "log": [
-  "[16:16:32] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 cannot reach [2001:4860:4864:5:8000::1]:19302 from here, asking 74.125.250.129:19302 only",
   "[16:16:32] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 20.62.254.167:58370, a different port than udp/19132",
   "[16:16:32] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 20.62.254.167:58370, a different port than udp/19132",
   "[16:16:36] [Craft Scheduler Thread - 3 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
@@ -33,7 +32,8 @@
   "[17:24:16] [Server thread/INFO]: PlayitProbe lost connection: Disconnected",
   "[17:24:16] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
   "[17:24:16] [Server thread/INFO]: PlayitProbe left the game",
-  "[18:16:31] [Craft Scheduler Thread - 226 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
+  "[18:16:31] [Craft Scheduler Thread - 226 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
+  "[20:16:31] [Craft Scheduler Thread - 443 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-11T20:04:51.911Z"
+ "updatedAt": "2026-12-11T20:16:36.222Z"
 }
