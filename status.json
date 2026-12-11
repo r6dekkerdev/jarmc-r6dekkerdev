@@ -3,16 +3,14 @@
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
- "players": [],
+ "players": [
+  "PlayitProbe"
+ ],
  "startedAt": "2026-12-11T16:15:34.178Z",
- "uptimeSeconds": 3754,
+ "uptimeSeconds": 4106,
  "runId": "48822795866",
  "runner": "GitHub Actions 1000000113",
  "log": [
-  "[16:16:31] [Server thread/INFO]: [voicechat] Loaded 0 plugin(s)",
-  "[16:16:31] [Server thread/INFO]: [voicechat] Initializing plugins",
-  "[16:16:31] [Server thread/INFO]: [voicechat] Initialized 0 plugin(s)",
-  "[16:16:31] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!",
   "[16:16:31] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454",
   "[16:16:31] [Craft Scheduler Thread - 1 - Essentials/WARN]: [Essentials] There is a new EssentialsX version available for download: 2.22.0.",
   "[16:16:31] [Craft Scheduler Thread - 1 - Essentials/WARN]: [Essentials] Download it here: https://essentialsx.net/downloads.html?branch=stable",
@@ -33,7 +31,11 @@
   "[17:18:03] [Thread-20/INFO]: --------------------",
   "[17:18:03] [Thread-20/INFO]: [CoreProtect] Version 25.0 is now available.",
   "[17:18:03] [Thread-20/INFO]: [CoreProtect] Download: www.coreprotect.net/download/",
-  "[17:18:03] [Thread-20/INFO]: --------------------"
+  "[17:18:03] [Thread-20/INFO]: --------------------",
+  "[17:23:56] [User Authenticator #1/INFO]: UUID of player PlayitProbe is 1d651340-3f9a-3ce8-b055-56be6a133443",
+  "[17:23:56] [Server thread/INFO]: PlayitProbe joined the game",
+  "[17:23:56] [TAB Processing Thread/INFO]: [TAB] [WARN] Player PlayitProbe's group (none) is not in sorting list! Sorting list: owner,admin,mod,helper,builder,vip,default. Player will be sorted on the bottom.",
+  "[17:23:56] [Server thread/INFO]: PlayitProbe[/127.43.136.195:44131] logged in with entity id 203 at ([world]10.5, 68.0, -0.5)"
  ],
- "updatedAt": "2026-12-11T17:18:07.772Z"
+ "updatedAt": "2026-12-11T17:23:59.929Z"
 }
