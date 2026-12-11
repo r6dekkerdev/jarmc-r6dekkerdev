@@ -3,17 +3,12 @@
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
- "players": [
-  "PlayitProbe"
- ],
+ "players": [],
  "startedAt": "2026-12-11T16:15:34.178Z",
- "uptimeSeconds": 1801,
+ "uptimeSeconds": 2105,
  "runId": "48822795866",
  "runner": "GitHub Actions 1000000113",
  "log": [
-  "[16:16:31] [Server thread/INFO]: Done (48.436s)! For help, type \"help\"",
-  "[16:16:31] [Server thread/INFO]: *************************************************************************************",
-  "[16:16:31] [Server thread/INFO]: This is the first time you're starting this server.",
   "[16:16:31] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.",
   "[16:16:31] [Server thread/INFO]: View this and more helpful information here: https://docs.papermc.io/paper/next-steps",
   "[16:16:31] [Server thread/INFO]: *************************************************************************************",
@@ -35,7 +30,10 @@
   "[16:45:34] [TAB Processing Thread/INFO]: [TAB] [WARN] Player PlayitProbe's group (none) is not in sorting list! Sorting list: owner,admin,mod,helper,builder,vip,default. Player will be sorted on the bottom.",
   "[16:45:34] [Server thread/INFO]: PlayitProbe joined the game",
   "[16:45:34] [Server thread/INFO]: PlayitProbe[/127.43.136.195:60313] logged in with entity id 1 at ([world]10.5, 68.0, -0.5)",
-  "[16:45:34] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you."
+  "[16:45:34] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you.",
+  "[16:45:54] [Server thread/INFO]: PlayitProbe lost connection: Disconnected",
+  "[16:45:54] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
+  "[16:45:54] [Server thread/INFO]: PlayitProbe left the game"
  ],
- "updatedAt": "2026-12-11T16:45:34.972Z"
+ "updatedAt": "2026-12-11T16:50:39.101Z"
 }
