@@ -5,7 +5,7 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-11T05:14:16.624Z",
- "uptimeSeconds": 1273,
+ "uptimeSeconds": 2177,
  "runId": "48719078917",
  "runner": "GitHub Actions 1000000105",
  "log": [
@@ -35,5 +35,5 @@
   "[05:20:21] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 cannot reach [2606:4700:49::]:3478 from here, asking 162.159.207.0:3478 only",
   "[05:20:21] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 128.85.37.86:17410, a different port than udp/19132"
  ],
- "updatedAt": "2026-12-11T05:35:29.203Z"
+ "updatedAt": "2026-12-11T05:50:33.611Z"
 }
