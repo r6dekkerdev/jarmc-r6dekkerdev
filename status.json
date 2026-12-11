@@ -5,19 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-11T05:14:16.624Z",
- "uptimeSeconds": 3081,
+ "uptimeSeconds": 3385,
  "runId": "48719078917",
  "runner": "GitHub Actions 1000000105",
  "log": [
-  "[05:15:20] [Server thread/INFO]: [QuickShop-Hikari] Tax account created.",
-  "[05:15:20] [Server thread/INFO]: [QuickShop-Hikari] Selected economy bridge: BuiltIn-Vault",
-  "[05:15:20] [Server thread/INFO]: Done (56.398s)! For help, type \"help\"",
-  "[05:15:20] [Server thread/INFO]: *************************************************************************************",
-  "[05:15:20] [Server thread/INFO]: This is the first time you're starting this server.",
-  "[05:15:20] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.",
-  "[05:15:20] [Server thread/INFO]: View this and more helpful information here: https://docs.papermc.io/paper/next-steps",
-  "[05:15:20] [Server thread/INFO]: *************************************************************************************",
-  "[05:15:20] [Server thread/INFO]: [voicechat] Loading plugins",
   "[05:15:20] [Server thread/INFO]: [voicechat] Loaded 0 plugin(s)",
   "[05:15:20] [Server thread/INFO]: [voicechat] Initializing plugins",
   "[05:15:20] [Server thread/INFO]: [voicechat] Initialized 0 plugin(s)",
@@ -33,7 +24,16 @@
   "[05:15:21] [Thread-20/INFO]: --------------------",
   "[05:15:25] [Craft Scheduler Thread - 12 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
   "[05:20:21] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 cannot reach [2606:4700:49::]:3478 from here, asking 162.159.207.0:3478 only",
-  "[05:20:21] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 128.85.37.86:17410, a different port than udp/19132"
+  "[05:20:21] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 128.85.37.86:17410, a different port than udp/19132",
+  "[06:06:03] [User Authenticator #0/INFO]: UUID of player PlayitProbe is 1d651340-3f9a-3ce8-b055-56be6a133443",
+  "[06:06:03] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [Essentials, GriefPrevention]",
+  "[06:06:05] [TAB Processing Thread/INFO]: [TAB] [WARN] Player PlayitProbe's group (none) is not in sorting list! Sorting list: owner,admin,mod,helper,builder,vip,default. Player will be sorted on the bottom.",
+  "[06:06:05] [Server thread/INFO]: PlayitProbe joined the game",
+  "[06:06:05] [Server thread/INFO]: PlayitProbe[/127.43.136.195:54355] logged in with entity id 1 at ([world]10.5, 68.0, -0.5)",
+  "[06:06:05] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you.",
+  "[06:06:24] [Server thread/INFO]: PlayitProbe lost connection: Disconnected",
+  "[06:06:24] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
+  "[06:06:25] [Server thread/INFO]: PlayitProbe left the game"
  ],
- "updatedAt": "2026-12-11T06:05:38.000Z"
+ "updatedAt": "2026-12-11T06:10:42.118Z"
 }
