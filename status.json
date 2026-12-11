@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-11T16:15:34.178Z",
- "uptimeSeconds": 7123,
+ "uptimeSeconds": 7427,
  "runId": "48822795866",
  "runner": "GitHub Actions 1000000113",
  "log": [
-  "[16:16:32] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 cannot reach [2606:4700:49::]:3478 from here, asking 162.159.207.0:3478 only",
   "[16:16:32] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 cannot reach [2001:4860:4864:5:8000::1]:19302 from here, asking 74.125.250.129:19302 only",
   "[16:16:32] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 20.62.254.167:58370, a different port than udp/19132",
   "[16:16:32] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 20.62.254.167:58370, a different port than udp/19132",
@@ -33,7 +32,8 @@
   "[17:23:56] [Server thread/INFO]: PlayitProbe[/127.43.136.195:44131] logged in with entity id 203 at ([world]10.5, 68.0, -0.5)",
   "[17:24:16] [Server thread/INFO]: PlayitProbe lost connection: Disconnected",
   "[17:24:16] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
-  "[17:24:16] [Server thread/INFO]: PlayitProbe left the game"
+  "[17:24:16] [Server thread/INFO]: PlayitProbe left the game",
+  "[18:16:31] [Craft Scheduler Thread - 226 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-11T18:14:17.170Z"
+ "updatedAt": "2026-12-11T18:19:21.286Z"
 }
