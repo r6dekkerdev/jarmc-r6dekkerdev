@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-11T21:46:11.782Z",
- "uptimeSeconds": 64,
+ "uptimeSeconds": 368,
  "runId": "48882432738",
  "runner": "GitHub Actions 1000000117",
  "log": [
-  "[21:47:11] [Server thread/INFO]: [QuickShop-Hikari] Tax account created.",
   "[21:47:11] [Server thread/INFO]: [QuickShop-Hikari] Selected economy bridge: BuiltIn-Vault",
   "[21:47:11] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.13.0, you're on: 5.12.3",
   "[21:47:11] [Server thread/INFO]: Done (50.925s)! For help, type \"help\"",
@@ -33,7 +32,8 @@
   "[21:47:12] [Thread-20/INFO]: --------------------",
   "[21:47:12] [Thread-20/INFO]: [CoreProtect] Version 25.0 is now available.",
   "[21:47:12] [Thread-20/INFO]: [CoreProtect] Download: www.coreprotect.net/download/",
-  "[21:47:12] [Thread-20/INFO]: --------------------"
+  "[21:47:12] [Thread-20/INFO]: --------------------",
+  "[21:47:16] [Craft Scheduler Thread - 6 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
  ],
- "updatedAt": "2026-12-11T21:47:15.817Z"
+ "updatedAt": "2026-12-11T21:52:20.077Z"
 }
