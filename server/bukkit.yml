@@ -1,0 +1,15 @@
+settings:
+  connection-throttle: 4000
+  query-plugins: false
+spawn-limits:
+  monsters: 40
+  animals: 8
+  water-animals: 3
+  water-ambient: 5
+  ambient: 1
+chunk-gc:
+  period-in-ticks: 600
+ticks-per:
+  animal-spawns: 400
+  monster-spawns: 10
+  autosave: 6000
