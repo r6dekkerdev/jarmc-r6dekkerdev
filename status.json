@@ -5,12 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-12T08:47:25.960Z",
- "uptimeSeconds": 9972,
+ "uptimeSeconds": 10324,
  "runId": "48954105850",
  "runner": "GitHub Actions 1000000124",
  "log": [
-  "[08:48:24] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.13.0, you're on: 5.12.3",
-  "[08:48:24] [Server thread/INFO]: Done (50.474s)! For help, type \"help\"",
   "[08:48:24] [Server thread/INFO]: *************************************************************************************",
   "[08:48:24] [Server thread/INFO]: This is the first time you're starting this server.",
   "[08:48:24] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.",
@@ -33,7 +31,9 @@
   "[08:48:25] [Thread-20/INFO]: [CoreProtect] Download: www.coreprotect.net/download/",
   "[08:48:25] [Thread-20/INFO]: --------------------",
   "[08:48:29] [Craft Scheduler Thread - 3 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
-  "[10:48:24] [Craft Scheduler Thread - 224 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
+  "[10:48:24] [Craft Scheduler Thread - 224 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
+  "[11:39:29] [User Authenticator #0/INFO]: UUID of player PlayitProbe is 1d651340-3f9a-3ce8-b055-56be6a133443",
+  "[11:39:29] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [Essentials, GriefPrevention]"
  ],
- "updatedAt": "2026-12-12T11:33:38.260Z"
+ "updatedAt": "2026-12-12T11:39:30.388Z"
 }
