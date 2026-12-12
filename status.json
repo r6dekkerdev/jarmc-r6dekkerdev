@@ -1,11 +1,11 @@
 {
- "state": "online",
+ "state": "offline",
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-12T03:16:54.711Z",
- "uptimeSeconds": 18969,
+ "uptimeSeconds": 19804,
  "runId": "48924123673",
  "runner": "GitHub Actions 1000000120",
  "log": [
@@ -35,5 +35,5 @@
   "[05:34:04] [Server thread/INFO]: PlayitProbe left the game",
   "[07:17:40] [Craft Scheduler Thread - 465 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-12T08:33:03.377Z"
+ "updatedAt": "2026-12-12T08:46:58.455Z"
 }
