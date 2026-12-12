@@ -5,7 +5,7 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-12T14:18:02.562Z",
- "uptimeSeconds": 12998,
+ "uptimeSeconds": 13902,
  "runId": "48984544053",
  "runner": "GitHub Actions 1000000128",
  "log": [
@@ -35,5 +35,5 @@
   "[17:50:11] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
   "[17:50:11] [Server thread/INFO]: PlayitProbe left the game"
  ],
- "updatedAt": "2026-12-12T17:54:40.093Z"
+ "updatedAt": "2026-12-12T18:09:44.491Z"
 }
