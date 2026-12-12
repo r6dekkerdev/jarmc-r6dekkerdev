@@ -1,0 +1,37 @@
+settings:
+  bungeecord: false
+  save-user-cache-on-stop-only: false
+  timeout-time: 60
+  restart-on-crash: false
+  netty-threads: 4
+  debug: false
+world-settings:
+  default:
+    view-distance: default
+    simulation-distance: default
+    mob-spawn-range: 4
+    item-despawn-rate: 4000
+    merge-radius:
+      item: 4.0
+      exp: 4.0
+    arrow-despawn-rate: 300
+    trident-despawn-rate: 1200
+    nerf-spawner-mobs: false
+    entity-activation-range:
+      animals: 16
+      monsters: 24
+      raiders: 32
+      misc: 8
+      water: 8
+      villagers: 16
+      flying-monsters: 24
+    entity-tracking-range:
+      players: 48
+      animals: 48
+      monsters: 48
+      misc: 32
+      other: 64
+    max-entity-collisions: 2
+    ticks-per:
+      hopper-transfer: 8
+      hopper-check: 8
