@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-12T14:18:02.562Z",
- "uptimeSeconds": 13902,
+ "uptimeSeconds": 14470,
  "runId": "48984544053",
  "runner": "GitHub Actions 1000000128",
  "log": [
-  "[14:19:07] [Server thread/INFO]: [voicechat] Initializing plugins",
   "[14:19:07] [Server thread/INFO]: [voicechat] Initialized 0 plugin(s)",
   "[14:19:07] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!",
   "[14:19:07] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454",
@@ -33,7 +32,8 @@
   "[17:49:52] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you.",
   "[17:50:11] [Server thread/INFO]: PlayitProbe lost connection: Disconnected",
   "[17:50:11] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
-  "[17:50:11] [Server thread/INFO]: PlayitProbe left the game"
+  "[17:50:11] [Server thread/INFO]: PlayitProbe left the game",
+  "[18:19:07] [Craft Scheduler Thread - 507 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-12T18:09:44.491Z"
+ "updatedAt": "2026-12-12T18:19:12.730Z"
 }
