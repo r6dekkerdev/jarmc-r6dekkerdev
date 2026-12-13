@@ -5,7 +5,7 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-13T01:27:44.310Z",
- "uptimeSeconds": 12685,
+ "uptimeSeconds": 13590,
  "runId": "49051154812",
  "runner": "GitHub Actions 1000000136",
  "log": [
@@ -35,5 +35,5 @@
   "[01:28:47] [Craft Scheduler Thread - 3 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
   "[03:28:42] [Craft Scheduler Thread - 223 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-13T04:59:09.711Z"
+ "updatedAt": "2026-12-13T05:14:14.072Z"
 }
