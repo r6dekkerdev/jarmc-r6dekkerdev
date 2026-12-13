@@ -5,12 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-13T06:58:26.130Z",
- "uptimeSeconds": 11781,
+ "uptimeSeconds": 12285,
  "runId": "49079316074",
  "runner": "GitHub Actions 1000000140",
  "log": [
-  "[06:59:19] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.13.0, you're on: 5.12.3",
-  "[06:59:19] [Server thread/INFO]: Done (46.953s)! For help, type \"help\"",
   "[06:59:19] [Server thread/INFO]: *************************************************************************************",
   "[06:59:19] [Server thread/INFO]: This is the first time you're starting this server.",
   "[06:59:19] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.",
@@ -33,7 +31,9 @@
   "[06:59:20] [Thread-20/INFO]: [CoreProtect] Download: www.coreprotect.net/download/",
   "[06:59:20] [Thread-20/INFO]: --------------------",
   "[06:59:24] [Craft Scheduler Thread - 6 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
-  "[08:59:19] [Craft Scheduler Thread - 229 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
+  "[08:59:19] [Craft Scheduler Thread - 229 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
+  "[10:23:06] [Folia Async Scheduler Thread #3/WARN]: [SkinsRestorer] Failed to get release info from api.github.com.",
+  " If this message is repeated a lot, please see https://skinsrestorer.net/firewall"
  ],
- "updatedAt": "2026-12-13T10:14:47.192Z"
+ "updatedAt": "2026-12-13T10:23:11.424Z"
 }
