@@ -5,19 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-13T06:58:26.130Z",
- "uptimeSeconds": 18976,
+ "uptimeSeconds": 19280,
  "runId": "49079316074",
  "runner": "GitHub Actions 1000000140",
  "log": [
-  "[06:59:19] [Server thread/INFO]: This is the first time you're starting this server.",
-  "[06:59:19] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.",
-  "[06:59:19] [Server thread/INFO]: View this and more helpful information here: https://docs.papermc.io/paper/next-steps",
-  "[06:59:19] [Server thread/INFO]: *************************************************************************************",
-  "[06:59:19] [Server thread/INFO]: [voicechat] Loading plugins",
-  "[06:59:19] [Server thread/INFO]: [voicechat] Loaded 0 plugin(s)",
-  "[06:59:19] [Server thread/INFO]: [voicechat] Initializing plugins",
-  "[06:59:19] [Server thread/INFO]: [voicechat] Initialized 0 plugin(s)",
-  "[06:59:19] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!",
   "[06:59:20] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454",
   "[06:59:20] [Craft Scheduler Thread - 1 - Essentials/WARN]: [Essentials] There is a new EssentialsX version available for download: 2.22.0.",
   "[06:59:20] [Craft Scheduler Thread - 1 - Essentials/WARN]: [Essentials] Download it here: https://essentialsx.net/downloads.html?branch=stable",
@@ -33,7 +24,16 @@
   "[08:59:19] [Craft Scheduler Thread - 229 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
   "[10:23:06] [Folia Async Scheduler Thread #3/WARN]: [SkinsRestorer] Failed to get release info from api.github.com.",
   " If this message is repeated a lot, please see https://skinsrestorer.net/firewall",
-  "[10:59:19] [Craft Scheduler Thread - 451 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
+  "[10:59:19] [Craft Scheduler Thread - 451 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
+  "[12:14:57] [User Authenticator #0/INFO]: UUID of player PlayitProbe is 1d651340-3f9a-3ce8-b055-56be6a133443",
+  "[12:14:57] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [Essentials, GriefPrevention]",
+  "[12:14:59] [TAB Processing Thread/INFO]: [TAB] [WARN] Player PlayitProbe's group (none) is not in sorting list! Sorting list: owner,admin,mod,helper,builder,vip,default. Player will be sorted on the bottom.",
+  "[12:14:59] [Server thread/INFO]: PlayitProbe joined the game",
+  "[12:14:59] [Server thread/INFO]: PlayitProbe[/127.43.136.195:41205] logged in with entity id 3 at ([world]10.5, 68.0, -0.5)",
+  "[12:14:59] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you.",
+  "[12:15:18] [Server thread/INFO]: PlayitProbe lost connection: Disconnected",
+  "[12:15:18] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
+  "[12:15:18] [Server thread/INFO]: PlayitProbe left the game"
  ],
- "updatedAt": "2026-12-13T12:14:42.271Z"
+ "updatedAt": "2026-12-13T12:19:46.402Z"
 }
