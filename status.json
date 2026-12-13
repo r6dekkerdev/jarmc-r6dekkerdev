@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-13T17:59:47.159Z",
- "uptimeSeconds": 14391,
+ "uptimeSeconds": 14695,
  "runId": "49143871070",
  "runner": "GitHub Actions 1000000148",
  "log": [
-  "[18:00:29] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454",
   "[18:00:29] [Craft Scheduler Thread - 1 - Essentials/WARN]: [Essentials] There is a new EssentialsX version available for download: 2.22.0.",
   "[18:00:29] [Craft Scheduler Thread - 1 - Essentials/WARN]: [Essentials] Download it here: https://essentialsx.net/downloads.html?branch=stable",
   "[18:00:29] [ForkJoinPool.commonPool-worker-2/INFO]: [Geyser-Spigot] Minecraft JAR has been successfully downloaded and loaded!",
@@ -33,7 +32,8 @@
   "[18:25:12] [Server thread/INFO]: PlayitProbe left the game",
   "[20:00:29] [Craft Scheduler Thread - 233 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
   "[20:59:18] [Folia Async Scheduler Thread #3/WARN]: [SkinsRestorer] Failed to get release info from api.github.com.",
-  " If this message is repeated a lot, please see https://skinsrestorer.net/firewall"
+  " If this message is repeated a lot, please see https://skinsrestorer.net/firewall",
+  "[22:00:29] [Craft Scheduler Thread - 468 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-13T21:59:37.818Z"
+ "updatedAt": "2026-12-13T22:04:41.966Z"
 }
