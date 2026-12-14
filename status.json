@@ -5,7 +5,7 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-14T13:27:18.456Z",
- "uptimeSeconds": 4010,
+ "uptimeSeconds": 4914,
  "runId": "49297004020",
  "runner": "GitHub Actions 1000000160",
  "log": [
@@ -35,5 +35,5 @@
   "[13:47:57] [Server thread/INFO]: [voicechat] Disconnecting client dekkerdev",
   "[13:47:57] [Server thread/INFO]: dekkerdev left the game"
  ],
- "updatedAt": "2026-12-14T14:34:08.250Z"
+ "updatedAt": "2026-12-14T14:49:12.608Z"
 }
