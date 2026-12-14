@@ -5,13 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-14T13:27:18.456Z",
- "uptimeSeconds": 80,
+ "uptimeSeconds": 384,
  "runId": "49297004020",
  "runner": "GitHub Actions 1000000160",
  "log": [
-  "[13:28:36] [Server thread/INFO]: [QuickShop-Hikari] Selected economy bridge: BuiltIn-VaultUnlocked",
-  "[13:28:36] [Server thread/INFO]: Done (68.973s)! For help, type \"help\"",
-  "[13:28:36] [Server thread/INFO]: *************************************************************************************",
   "[13:28:36] [Server thread/INFO]: This is the first time you're starting this server.",
   "[13:28:36] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.",
   "[13:28:36] [Server thread/INFO]: View this and more helpful information here: https://docs.papermc.io/paper/next-steps",
@@ -33,7 +30,10 @@
   "[13:28:37] [Thread-23/INFO]: [CoreProtect] Version 25.0 is now available.",
   "[13:28:37] [Thread-23/INFO]: [CoreProtect] Download: www.coreprotect.net/download/",
   "[13:28:37] [Thread-23/INFO]: --------------------",
-  "[13:28:38] [Oraxen-PackWorker/INFO]: Oraxen | No broken models or textures were found in the resourcepack"
+  "[13:28:38] [Oraxen-PackWorker/INFO]: Oraxen | No broken models or textures were found in the resourcepack",
+  "[13:28:38] [Folia Async Scheduler Thread #2/INFO]: Oraxen | Automatic upload of the resource pack is enabled, uploading...",
+  "[13:28:40] [Folia Async Scheduler Thread #2/INFO]: Oraxen | Resourcepack uploaded to https://atlas.oraxen.com/pack.zip?id=895b558ce18fc0b3102e1eb9055435ea25c5ba3e in 1745ms.",
+  "[13:28:41] [Craft Scheduler Thread - 1 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
  ],
- "updatedAt": "2026-12-14T13:28:38.495Z"
+ "updatedAt": "2026-12-14T13:33:42.845Z"
 }
