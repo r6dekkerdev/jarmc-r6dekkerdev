@@ -3,18 +3,14 @@
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
- "players": [],
+ "players": [
+  "PlayitProbe"
+ ],
  "startedAt": "2026-12-14T05:01:10.352Z",
- "uptimeSeconds": 5779,
+ "uptimeSeconds": 6307,
  "runId": "49216249714",
  "runner": "GitHub Actions 1000000155",
  "log": [
-  "[05:01:58] [Server thread/INFO]: [QuickShop-Hikari] Selected economy bridge: BuiltIn-Vault",
-  "[05:01:58] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.13.0, you're on: 5.12.3",
-  "[05:01:58] [Server thread/INFO]: Done (42.859s)! For help, type \"help\"",
-  "[05:01:58] [Server thread/INFO]: *************************************************************************************",
-  "[05:01:58] [Server thread/INFO]: This is the first time you're starting this server.",
-  "[05:01:58] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.",
   "[05:01:58] [Server thread/INFO]: View this and more helpful information here: https://docs.papermc.io/paper/next-steps",
   "[05:01:58] [Server thread/INFO]: *************************************************************************************",
   "[05:01:58] [Server thread/INFO]: [voicechat] Loading plugins",
@@ -33,7 +29,13 @@
   "[05:01:59] [Thread-20/INFO]: [CoreProtect] Version 25.0 is now available.",
   "[05:01:59] [Thread-20/INFO]: [CoreProtect] Download: www.coreprotect.net/download/",
   "[05:01:59] [Thread-20/INFO]: --------------------",
-  "[05:02:03] [Craft Scheduler Thread - 6 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
+  "[05:02:03] [Craft Scheduler Thread - 6 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
+  "[06:46:09] [User Authenticator #0/INFO]: UUID of player PlayitProbe is 1d651340-3f9a-3ce8-b055-56be6a133443",
+  "[06:46:09] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [Essentials, GriefPrevention]",
+  "[06:46:10] [TAB Processing Thread/INFO]: [TAB] [WARN] Player PlayitProbe's group (none) is not in sorting list! Sorting list: owner,admin,mod,helper,builder,vip,default. Player will be sorted on the bottom.",
+  "[06:46:11] [Server thread/INFO]: PlayitProbe joined the game",
+  "[06:46:11] [Server thread/INFO]: PlayitProbe[/127.43.136.195:47795] logged in with entity id 1 at ([world]10.5, 68.0, -0.5)",
+  "[06:46:11] [Server thread/WARN]: [Essentials] File motd.txt does not exist. Creating one for you."
  ],
- "updatedAt": "2026-12-14T06:37:28.961Z"
+ "updatedAt": "2026-12-14T06:46:17.189Z"
 }
