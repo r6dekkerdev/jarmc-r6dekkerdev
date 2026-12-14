@@ -1,0 +1,2346 @@
+{
+  "format_version": 2,
+  "_comment": "Register this file in Geyser (custom item mappings). bedrock_options.icon must match texture_data keys in textures/item_texture.json (namespace.stem shorthand, e.g. squidserversitems.squiddy_iron_sword_squid).",
+  "items": {
+    "minecraft:chainmail_boots": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190745,
+        "bedrock_identifier": "squidserversitems:squiddy_chainmail_boots_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_chainmail_boots_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "squidserversitems:squiddy_chainmail_boots_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Chainmail Boots"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190744,
+        "bedrock_identifier": "squidserversitems:squiddy_chainmail_boots_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_chainmail_boots_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "squidserversitems:squiddy_chainmail_boots_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Chainmail Boots"
+      }
+    ],
+    "minecraft:chainmail_chestplate": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190717,
+        "bedrock_identifier": "squidserversitems:squiddy_chainmail_chestplate_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_chainmail_chestplate_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "squidserversitems:squiddy_chainmail_chestplate_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Chainmail Chestplate"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190716,
+        "bedrock_identifier": "squidserversitems:squiddy_chainmail_chestplate_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_chainmail_chestplate_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "squidserversitems:squiddy_chainmail_chestplate_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Chainmail Chestplate"
+      }
+    ],
+    "minecraft:chainmail_helmet": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190703,
+        "bedrock_identifier": "squidserversitems:squiddy_chainmail_helmet_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_chainmail_helmet_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "squidserversitems:squiddy_chainmail_helmet_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Chainmail Helmet"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190702,
+        "bedrock_identifier": "squidserversitems:squiddy_chainmail_helmet_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_chainmail_helmet_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "squidserversitems:squiddy_chainmail_helmet_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Chainmail Helmet"
+      }
+    ],
+    "minecraft:chainmail_leggings": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190731,
+        "bedrock_identifier": "squidserversitems:squiddy_chainmail_leggings_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_chainmail_leggings_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "squidserversitems:squiddy_chainmail_leggings_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Chainmail Leggings"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190730,
+        "bedrock_identifier": "squidserversitems:squiddy_chainmail_leggings_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_chainmail_leggings_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "squidserversitems:squiddy_chainmail_leggings_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Chainmail Leggings"
+      }
+    ],
+    "minecraft:copper_boots": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190755,
+        "bedrock_identifier": "squidserversitems:squiddy_copper_boots_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_copper_boots_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "squidserversitems:squiddy_copper_boots_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Copper Boots"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190754,
+        "bedrock_identifier": "squidserversitems:squiddy_copper_boots_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_copper_boots_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "squidserversitems:squiddy_copper_boots_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Copper Boots"
+      }
+    ],
+    "minecraft:copper_chestplate": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190727,
+        "bedrock_identifier": "squidserversitems:squiddy_copper_chestplate_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_copper_chestplate_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "squidserversitems:squiddy_copper_chestplate_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Copper Chestplate"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190726,
+        "bedrock_identifier": "squidserversitems:squiddy_copper_chestplate_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_copper_chestplate_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "squidserversitems:squiddy_copper_chestplate_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Copper Chestplate"
+      }
+    ],
+    "minecraft:copper_helmet": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190713,
+        "bedrock_identifier": "squidserversitems:squiddy_copper_helmet_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_copper_helmet_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "squidserversitems:squiddy_copper_helmet_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Copper Helmet"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190712,
+        "bedrock_identifier": "squidserversitems:squiddy_copper_helmet_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_copper_helmet_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "squidserversitems:squiddy_copper_helmet_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Copper Helmet"
+      }
+    ],
+    "minecraft:copper_leggings": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190741,
+        "bedrock_identifier": "squidserversitems:squiddy_copper_leggings_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_copper_leggings_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "squidserversitems:squiddy_copper_leggings_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Copper Leggings"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190740,
+        "bedrock_identifier": "squidserversitems:squiddy_copper_leggings_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_copper_leggings_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "squidserversitems:squiddy_copper_leggings_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Copper Leggings"
+      }
+    ],
+    "minecraft:iron_pickaxe": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_copper_pickaxe_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_copper_pickaxe_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_copper_pickaxe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Copper Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190420,
+        "bedrock_identifier": "squidserversitems:squiddy_copper_pickaxe_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_copper_pickaxe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Copper Pickaxe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_copper_pickaxe_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_copper_pickaxe_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_copper_pickaxe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Copper Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190419,
+        "bedrock_identifier": "squidserversitems:squiddy_copper_pickaxe_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_copper_pickaxe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Copper Pickaxe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_copper_pickaxe_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_copper_pickaxe_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_copper_pickaxe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Copper Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190418,
+        "bedrock_identifier": "squidserversitems:squiddy_copper_pickaxe_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_copper_pickaxe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Copper Pickaxe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_iron_pickaxe_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_iron_pickaxe_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_pickaxe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Iron Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190408,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_pickaxe_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_pickaxe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Iron Pickaxe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_iron_pickaxe_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_iron_pickaxe_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_pickaxe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Iron Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190407,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_pickaxe_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_pickaxe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Iron Pickaxe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_iron_pickaxe_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_iron_pickaxe_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_pickaxe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Iron Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190406,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_pickaxe_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_pickaxe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Iron Pickaxe"
+      }
+    ],
+    "minecraft:diamond_axe": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_diamond_axe_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_axe_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_axe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Diamond Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190314,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_axe_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_axe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Diamond Axe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_diamond_axe_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_axe_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_axe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Diamond Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190313,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_axe_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_axe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Diamond Axe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_diamond_axe_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_axe_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_axe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Diamond Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190312,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_axe_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_axe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Diamond Axe"
+      }
+    ],
+    "minecraft:diamond_boots": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190751,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_boots_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_boots_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "squidserversitems:squiddy_diamond_boots_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Diamond Boots"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190750,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_boots_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_boots_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "squidserversitems:squiddy_diamond_boots_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Diamond Boots"
+      }
+    ],
+    "minecraft:diamond_chestplate": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190723,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_chestplate_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_chestplate_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "squidserversitems:squiddy_diamond_chestplate_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Diamond Chestplate"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190722,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_chestplate_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_chestplate_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "squidserversitems:squiddy_diamond_chestplate_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Diamond Chestplate"
+      }
+    ],
+    "minecraft:diamond_helmet": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190709,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_helmet_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_helmet_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "squidserversitems:squiddy_diamond_helmet_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Diamond Helmet"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190708,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_helmet_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_helmet_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "squidserversitems:squiddy_diamond_helmet_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Diamond Helmet"
+      }
+    ],
+    "minecraft:diamond_leggings": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190737,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_leggings_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_leggings_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "squidserversitems:squiddy_diamond_leggings_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Diamond Leggings"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190736,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_leggings_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_leggings_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "squidserversitems:squiddy_diamond_leggings_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Diamond Leggings"
+      }
+    ],
+    "minecraft:diamond_pickaxe": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_diamond_pickaxe_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_pickaxe_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_pickaxe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Diamond Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190414,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_pickaxe_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_pickaxe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Diamond Pickaxe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_diamond_pickaxe_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_pickaxe_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_pickaxe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Diamond Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190413,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_pickaxe_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_pickaxe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Diamond Pickaxe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_diamond_pickaxe_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_pickaxe_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_pickaxe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Diamond Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190412,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_pickaxe_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_pickaxe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Diamond Pickaxe"
+      }
+    ],
+    "minecraft:diamond_sword": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_diamond_sword_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_sword_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_sword_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Diamond Sword"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190014,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_sword_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_sword_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Diamond Sword"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_diamond_sword_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_sword_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_sword_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Diamond Sword"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190013,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_sword_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_sword_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Diamond Sword"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_diamond_sword_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_sword_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_sword_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Diamond Sword"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190012,
+        "bedrock_identifier": "squidserversitems:squiddy_diamond_sword_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_diamond_sword_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Diamond Sword"
+      }
+    ],
+    "minecraft:golden_axe": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_golden_axe_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_golden_axe_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_axe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Gold Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190311,
+        "bedrock_identifier": "squidserversitems:squiddy_golden_axe_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_axe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Gold Axe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_golden_axe_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_golden_axe_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_axe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Gold Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190310,
+        "bedrock_identifier": "squidserversitems:squiddy_golden_axe_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_axe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Gold Axe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_golden_axe_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_golden_axe_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_axe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Gold Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190309,
+        "bedrock_identifier": "squidserversitems:squiddy_golden_axe_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_axe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Gold Axe"
+      }
+    ],
+    "minecraft:golden_boots": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190749,
+        "bedrock_identifier": "squidserversitems:squiddy_golden_boots_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_boots_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "squidserversitems:squiddy_golden_boots_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Gold Boots"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190748,
+        "bedrock_identifier": "squidserversitems:squiddy_golden_boots_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_boots_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "squidserversitems:squiddy_golden_boots_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Gold Boots"
+      }
+    ],
+    "minecraft:golden_chestplate": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190721,
+        "bedrock_identifier": "squidserversitems:squiddy_golden_chestplate_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_chestplate_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "squidserversitems:squiddy_golden_chestplate_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Gold Chestplate"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190720,
+        "bedrock_identifier": "squidserversitems:squiddy_golden_chestplate_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_chestplate_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "squidserversitems:squiddy_golden_chestplate_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Gold Chestplate"
+      }
+    ],
+    "minecraft:golden_helmet": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190707,
+        "bedrock_identifier": "squidserversitems:squiddy_golden_helmet_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_helmet_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "squidserversitems:squiddy_golden_helmet_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Gold Helmet"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190706,
+        "bedrock_identifier": "squidserversitems:squiddy_golden_helmet_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_helmet_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "squidserversitems:squiddy_golden_helmet_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Gold Helmet"
+      }
+    ],
+    "minecraft:golden_leggings": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190735,
+        "bedrock_identifier": "squidserversitems:squiddy_golden_leggings_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_leggings_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "squidserversitems:squiddy_golden_leggings_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Gold Leggings"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190734,
+        "bedrock_identifier": "squidserversitems:squiddy_golden_leggings_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_leggings_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "squidserversitems:squiddy_golden_leggings_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Gold Leggings"
+      }
+    ],
+    "minecraft:golden_pickaxe": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_golden_pickaxe_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_golden_pickaxe_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_pickaxe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Gold Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190411,
+        "bedrock_identifier": "squidserversitems:squiddy_golden_pickaxe_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_pickaxe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Gold Pickaxe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_golden_pickaxe_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_golden_pickaxe_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_pickaxe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Gold Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190410,
+        "bedrock_identifier": "squidserversitems:squiddy_golden_pickaxe_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_pickaxe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Gold Pickaxe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_golden_pickaxe_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_golden_pickaxe_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_pickaxe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Gold Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190409,
+        "bedrock_identifier": "squidserversitems:squiddy_golden_pickaxe_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_golden_pickaxe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Gold Pickaxe"
+      }
+    ],
+    "minecraft:iron_axe": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_iron_axe_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_iron_axe_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_axe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Iron Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190308,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_axe_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_axe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Iron Axe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_iron_axe_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_iron_axe_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_axe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Iron Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190307,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_axe_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_axe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Iron Axe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_iron_axe_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_iron_axe_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_axe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Iron Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190306,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_axe_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_axe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Iron Axe"
+      }
+    ],
+    "minecraft:iron_boots": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190747,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_boots_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_boots_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "squidserversitems:squiddy_iron_boots_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Iron Boots"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190746,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_boots_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_boots_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "squidserversitems:squiddy_iron_boots_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Iron Boots"
+      }
+    ],
+    "minecraft:iron_chestplate": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190719,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_chestplate_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_chestplate_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "squidserversitems:squiddy_iron_chestplate_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Iron Chestplate"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190718,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_chestplate_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_chestplate_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "squidserversitems:squiddy_iron_chestplate_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Iron Chestplate"
+      }
+    ],
+    "minecraft:iron_helmet": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190705,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_helmet_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_helmet_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "squidserversitems:squiddy_iron_helmet_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Iron Helmet"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190704,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_helmet_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_helmet_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "squidserversitems:squiddy_iron_helmet_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Iron Helmet"
+      }
+    ],
+    "minecraft:iron_leggings": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190733,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_leggings_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_leggings_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "squidserversitems:squiddy_iron_leggings_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Iron Leggings"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190732,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_leggings_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_leggings_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "squidserversitems:squiddy_iron_leggings_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Iron Leggings"
+      }
+    ],
+    "minecraft:iron_sword": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_iron_sword_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_iron_sword_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_sword_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Iron Sword"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190008,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_sword_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_sword_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Iron Sword"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_iron_sword_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_iron_sword_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_sword_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Iron Sword"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190007,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_sword_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_sword_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Iron Sword"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_iron_sword_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_iron_sword_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_sword_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Iron Sword"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190006,
+        "bedrock_identifier": "squidserversitems:squiddy_iron_sword_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_iron_sword_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Iron Sword"
+      }
+    ],
+    "minecraft:netherite_axe": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_netherite_axe_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_axe_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_axe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Netherite Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190317,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_axe_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_axe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Netherite Axe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_netherite_axe_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_axe_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_axe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Netherite Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190316,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_axe_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_axe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Netherite Axe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_netherite_axe_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_axe_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_axe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Netherite Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190315,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_axe_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_axe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Netherite Axe"
+      }
+    ],
+    "minecraft:netherite_boots": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190753,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_boots_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_boots_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "squidserversitems:squiddy_netherite_boots_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Netherite Boots"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190752,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_boots_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_boots_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet",
+            "asset_id": "squidserversitems:squiddy_netherite_boots_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Netherite Boots"
+      }
+    ],
+    "minecraft:netherite_chestplate": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190725,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_chestplate_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_chestplate_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "squidserversitems:squiddy_netherite_chestplate_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Netherite Chestplate"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190724,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_chestplate_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_chestplate_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "squidserversitems:squiddy_netherite_chestplate_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Netherite Chestplate"
+      }
+    ],
+    "minecraft:netherite_helmet": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190711,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_helmet_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_helmet_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "squidserversitems:squiddy_netherite_helmet_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Netherite Helmet"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190710,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_helmet_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_helmet_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head",
+            "asset_id": "squidserversitems:squiddy_netherite_helmet_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Netherite Helmet"
+      }
+    ],
+    "minecraft:netherite_leggings": [
+      {
+        "type": "legacy",
+        "custom_model_data": 190739,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_leggings_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_leggings_ice",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "squidserversitems:squiddy_netherite_leggings_ice"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Ice Netherite Leggings"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190738,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_leggings_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_leggings_paper",
+          "display_handheld": false,
+          "creative_category": "equipment",
+          "protection_value": 3
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs",
+            "asset_id": "squidserversitems:squiddy_netherite_leggings_paper"
+          },
+          "minecraft:max_stack_size": 1
+        },
+        "display_name": "Paper Netherite Leggings"
+      }
+    ],
+    "minecraft:netherite_pickaxe": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_netherite_pickaxe_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_pickaxe_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_pickaxe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Netherite Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190417,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_pickaxe_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_pickaxe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Netherite Pickaxe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_netherite_pickaxe_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_pickaxe_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_pickaxe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Netherite Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190416,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_pickaxe_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_pickaxe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Netherite Pickaxe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_netherite_pickaxe_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_pickaxe_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_pickaxe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Netherite Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190415,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_pickaxe_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_pickaxe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Netherite Pickaxe"
+      }
+    ],
+    "minecraft:netherite_sword": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_netherite_sword_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_sword_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_sword_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Netherite Sword"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190017,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_sword_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_sword_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Netherite Sword"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_netherite_sword_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_sword_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_sword_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Netherite Sword"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190016,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_sword_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_sword_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Netherite Sword"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_netherite_sword_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_sword_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_sword_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Netherite Sword"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190015,
+        "bedrock_identifier": "squidserversitems:squiddy_netherite_sword_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_netherite_sword_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Netherite Sword"
+      }
+    ],
+    "minecraft:stone_axe": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_stone_axe_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_stone_axe_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_axe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Stone Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190305,
+        "bedrock_identifier": "squidserversitems:squiddy_stone_axe_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_axe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Stone Axe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_stone_axe_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_stone_axe_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_axe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Stone Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190304,
+        "bedrock_identifier": "squidserversitems:squiddy_stone_axe_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_axe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Stone Axe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_stone_axe_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_stone_axe_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_axe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Stone Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190303,
+        "bedrock_identifier": "squidserversitems:squiddy_stone_axe_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_axe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Stone Axe"
+      }
+    ],
+    "minecraft:stone_pickaxe": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_stone_pickaxe_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_stone_pickaxe_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_pickaxe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Stone Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190405,
+        "bedrock_identifier": "squidserversitems:squiddy_stone_pickaxe_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_pickaxe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Stone Pickaxe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_stone_pickaxe_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_stone_pickaxe_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_pickaxe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Stone Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190404,
+        "bedrock_identifier": "squidserversitems:squiddy_stone_pickaxe_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_pickaxe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Stone Pickaxe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_stone_pickaxe_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_stone_pickaxe_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_pickaxe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Stone Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190403,
+        "bedrock_identifier": "squidserversitems:squiddy_stone_pickaxe_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_pickaxe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Stone Pickaxe"
+      }
+    ],
+    "minecraft:stone_sword": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_stone_sword_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_stone_sword_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_sword_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Stone Sword"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190005,
+        "bedrock_identifier": "squidserversitems:squiddy_stone_sword_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_sword_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Stone Sword"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_stone_sword_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_stone_sword_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_sword_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Stone Sword"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190004,
+        "bedrock_identifier": "squidserversitems:squiddy_stone_sword_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_sword_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Stone Sword"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_stone_sword_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_stone_sword_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_sword_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Stone Sword"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190003,
+        "bedrock_identifier": "squidserversitems:squiddy_stone_sword_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_stone_sword_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Stone Sword"
+      }
+    ],
+    "minecraft:wooden_axe": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_wooden_axe_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_axe_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_axe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Wooden Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190302,
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_axe_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_axe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Wooden Axe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_wooden_axe_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_axe_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_axe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Wooden Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190301,
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_axe_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_axe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Wooden Axe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_wooden_axe_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_axe_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_axe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Wooden Axe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190300,
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_axe_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_axe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Wooden Axe"
+      }
+    ],
+    "minecraft:wooden_pickaxe": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_wooden_pickaxe_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_pickaxe_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_pickaxe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Wooden Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190402,
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_pickaxe_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_pickaxe_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Wooden Pickaxe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_wooden_pickaxe_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_pickaxe_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_pickaxe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Wooden Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190401,
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_pickaxe_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_pickaxe_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Wooden Pickaxe"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_wooden_pickaxe_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_pickaxe_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_pickaxe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Wooden Pickaxe"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190400,
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_pickaxe_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_pickaxe_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Wooden Pickaxe"
+      }
+    ],
+    "minecraft:wooden_sword": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_wooden_sword_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_sword_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_sword_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Wooden Sword"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190002,
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_sword_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_sword_paper",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Paper Wooden Sword"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_wooden_sword_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_sword_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_sword_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Wooden Sword"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190001,
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_sword_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_sword_royal",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Royal Wooden Sword"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_wooden_sword_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_sword_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_sword_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Wooden Sword"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190000,
+        "bedrock_identifier": "squidserversitems:squiddy_wooden_sword_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_wooden_sword_squid",
+          "display_handheld": true,
+          "creative_category": "items"
+        },
+        "display_name": "Squid Wooden Sword"
+      }
+    ],
+    "minecraft:crafting_table": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_crafting_table_item_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_crafting_table_item_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_crafting_table_item_squid",
+          "display_handheld": false,
+          "creative_category": "construction"
+        },
+        "display_name": "Squid Crafting Table"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190100,
+        "bedrock_identifier": "squidserversitems:squiddy_crafting_table_item_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_crafting_table_item_squid",
+          "display_handheld": false,
+          "creative_category": "none"
+        },
+        "display_name": "Squid Crafting Table"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_crafting_table_item_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_crafting_table_item_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_crafting_table_item_royal",
+          "display_handheld": false,
+          "creative_category": "construction"
+        },
+        "display_name": "Royal Crafting Table"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190101,
+        "bedrock_identifier": "squidserversitems:squiddy_crafting_table_item_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_crafting_table_item_royal",
+          "display_handheld": false,
+          "creative_category": "none"
+        },
+        "display_name": "Royal Crafting Table"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_crafting_table_item_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_crafting_table_item_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_crafting_table_item_paper",
+          "display_handheld": false,
+          "creative_category": "construction"
+        },
+        "display_name": "Paper Crafting Table"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190102,
+        "bedrock_identifier": "squidserversitems:squiddy_crafting_table_item_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_crafting_table_item_paper",
+          "display_handheld": false,
+          "creative_category": "none"
+        },
+        "display_name": "Paper Crafting Table"
+      }
+    ],
+    "minecraft:furnace": [
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_furnace_item_squid",
+        "bedrock_identifier": "squidserversitems:squiddy_furnace_item_squid",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_furnace_item_squid",
+          "display_handheld": false,
+          "creative_category": "construction"
+        },
+        "display_name": "Squid Furnace"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190500,
+        "bedrock_identifier": "squidserversitems:squiddy_furnace_item_squid_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_furnace_item_squid",
+          "display_handheld": false,
+          "creative_category": "construction"
+        },
+        "display_name": "Squid Furnace"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_furnace_item_royal",
+        "bedrock_identifier": "squidserversitems:squiddy_furnace_item_royal",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_furnace_item_royal",
+          "display_handheld": false,
+          "creative_category": "construction"
+        },
+        "display_name": "Royal Furnace"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190501,
+        "bedrock_identifier": "squidserversitems:squiddy_furnace_item_royal_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_furnace_item_royal",
+          "display_handheld": false,
+          "creative_category": "construction"
+        },
+        "display_name": "Royal Furnace"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_furnace_item_paper",
+        "bedrock_identifier": "squidserversitems:squiddy_furnace_item_paper",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_furnace_item_paper",
+          "display_handheld": false,
+          "creative_category": "construction"
+        },
+        "display_name": "Paper Furnace"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190502,
+        "bedrock_identifier": "squidserversitems:squiddy_furnace_item_paper_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_furnace_item_paper",
+          "display_handheld": false,
+          "creative_category": "construction"
+        },
+        "display_name": "Paper Furnace"
+      },
+      {
+        "type": "definition",
+        "model": "squidserversitems:item/squiddy_furnace_item_ice",
+        "bedrock_identifier": "squidserversitems:squiddy_furnace_item_ice",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_furnace_item_ice",
+          "display_handheld": false,
+          "creative_category": "construction"
+        },
+        "display_name": "Ice Furnace"
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 190506,
+        "bedrock_identifier": "squidserversitems:squiddy_furnace_item_ice_cmd",
+        "bedrock_options": {
+          "icon": "squidserversitems.squiddy_furnace_item_ice",
+          "display_handheld": false,
+          "creative_category": "construction"
+        },
+        "display_name": "Ice Furnace"
+      }
+    ]
+  }
+}

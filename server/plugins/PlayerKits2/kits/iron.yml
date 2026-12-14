@@ -1,0 +1,122 @@
+cooldown: 23000
+display:
+  default:
+    id: WOODEN_SWORD
+    name: '&x&6&7&d&2&0&bᴋ&x&6&8&d&4&1&4ɪ&x&6&9&d&5&1&cᴛ &x&6&b&d&9&2&dɪ&x&6&d&d&b&3&6ɴ&x&6&e&d&c&3&eɪ&x&6&f&d&e&4&7ᴄ&x&7&0&e&0&4&fɪ&x&7&1&e&1&5&8ᴀ&x&7&2&e&3&6&0ʟ'
+    amount: 1
+  cooldown:
+    id: IRON_AXE
+    name: '&c&lIron &cKit'
+    amount: 1
+    lore:
+    - '&fThis kit includes:'
+    - '&8- &7x1 Iron Axe'
+    - '&8- &7x1 Iron Pickaxe'
+    - '&8- &7x1 Iron Sword'
+    - ' '
+    - '&cYou need to wait &7%time%'
+    - '&cto claim this kit again.'
+    item_flags:
+    - HIDE_ATTRIBUTES
+one_time: false
+auto_armor: true
+permission_required: false
+clear_inventory: false
+save_original_items: false
+allow_placeholders_on_original_items: false
+items:
+  '1':
+    id: COPPER_SWORD
+    name: '&x&6&7&d&2&0&bᴇ&x&6&8&d&3&1&2ѕ&x&6&9&d&5&1&8ᴘ&x&6&a&d&6&1&fᴀ&x&6&a&d&7&2&5ᴅ&x&6&b&d&9&2&cᴀ
+      &x&6&d&d&b&3&9ɪ&x&6&e&d&c&3&fɴ&x&6&f&d&e&4&6ɪ&x&6&f&d&f&4&cᴄ&x&7&0&e&0&5&3ɪ&x&7&1&e&2&5&9ᴀ&x&7&2&e&3&6&0ʟ'
+    amount: 1
+    enchants:
+    - SHARPNESS;1
+    - SMITE;2
+    - UNBREAKING;2
+    preview_slot: 0
+  '2':
+    id: IRON_PICKAXE
+    name: '&x&6&7&d&2&0&bᴘ&x&6&8&d&3&1&1ɪ&x&6&8&d&4&1&6ᴄ&x&6&9&d&5&1&cᴀ&x&6&a&d&7&2&2ʀ&x&6&b&d&8&2&7ᴇ&x&6&b&d&9&2&dᴛ&x&6&c&d&a&3&3ᴀ
+      &x&6&e&d&c&3&eɪ&x&6&e&d&d&4&4ɴ&x&6&f&d&e&4&9ɪ&x&7&0&e&0&4&fᴄ&x&7&1&e&1&5&5ɪ&x&7&1&e&2&5&aᴀ&x&7&2&e&3&6&0ʟ'
+    amount: 1
+    enchants:
+    - EFFICIENCY;2
+    - FORTUNE;1
+    - UNBREAKING;1
+    preview_slot: 1
+  '3':
+    id: IRON_AXE
+    name: '&x&6&7&d&2&0&bᴍ&x&6&8&d&3&1&1ᴀ&x&6&9&d&4&1&7ᴄ&x&6&9&d&6&1&dʜ&x&6&a&d&7&2&3ᴀ&x&6&b&d&8&2&9ᴅ&x&6&c&d&9&2&fᴏ
+      &x&6&d&d&c&3&cɪ&x&6&e&d&d&4&2ɴ&x&6&f&d&e&4&8ɪ&x&7&0&d&f&4&eᴄ&x&7&0&e&1&5&4ɪ&x&7&1&e&2&5&aᴀ&x&7&2&e&3&6&0ʟ'
+    amount: 1
+    enchants:
+    - EFFICIENCY;1
+    - SHARPNESS;1
+    preview_slot: 2
+  '4':
+    id: STONE_SHOVEL
+    name: '&x&6&7&d&2&0&bᴘ&x&6&8&d&4&1&4ᴀ &x&6&b&d&8&2&7ɪ&x&6&c&d&a&3&1ɴ&x&6&d&d&b&3&aɪ&x&6&e&d&d&4&4ᴄ&x&7&0&d&f&4&dɪ&x&7&1&e&1&5&7ᴀ&x&7&2&e&3&6&0ʟ'
+    amount: 1
+    preview_slot: 3
+  '5':
+    id: SHIELD
+    name: '&x&6&7&d&2&0&bᴇ&x&6&8&d&3&1&2ѕ&x&6&9&d&5&1&8ᴄ&x&6&a&d&6&1&fᴜ&x&6&a&d&7&2&5ᴅ&x&6&b&d&9&2&cᴏ
+      &x&6&d&d&b&3&9ɪ&x&6&e&d&c&3&fɴ&x&6&f&d&e&4&6ɪ&x&6&f&d&f&4&cᴄ&x&7&0&e&0&5&3ɪ&x&7&1&e&2&5&9ᴀ&x&7&2&e&3&6&0ʟ'
+    amount: 1
+    enchants:
+    - PROTECTION;1
+    - UNBREAKING;1
+    preview_slot: 7
+  '6':
+    id: BREAD
+    name: '&x&6&7&d&2&0&bᴘ&x&6&8&d&4&1&4ᴀ&x&6&9&d&5&1&cᴏ &x&6&b&d&9&2&dɪ&x&6&d&d&b&3&6ɴ&x&6&e&d&c&3&eɪ&x&6&f&d&e&4&7ᴄ&x&7&0&e&0&4&fɪ&x&7&1&e&1&5&8ᴀ&x&7&2&e&3&6&0ʟ'
+    amount: 32
+    preview_slot: 8
+  '7':
+    id: IRON_HELMET
+    name: '&x&6&7&d&2&0&bᴄ&x&6&8&d&3&1&1ᴀ&x&6&8&d&4&1&6ᴘ&x&6&9&d&5&1&cᴀ&x&6&a&d&7&2&2ᴄ&x&6&b&d&8&2&7ᴇ&x&6&b&d&9&2&dᴛ&x&6&c&d&a&3&3ᴇ
+      &x&6&e&d&c&3&eɪ&x&6&e&d&d&4&4ɴ&x&6&f&d&e&4&9ɪ&x&7&0&e&0&4&fᴄ&x&7&1&e&1&5&5ɪ&x&7&1&e&2&5&aᴀ&x&7&2&e&3&6&0ʟ'
+    amount: 1
+    enchants:
+    - PROTECTION;1
+    - UNBREAKING;2
+    preview_slot: 9
+  '8':
+    id: IRON_CHESTPLATE
+    name: '&x&6&7&d&2&0&bᴘ&x&6&8&d&3&1&1ᴇ&x&6&8&d&4&1&6ɪ&x&6&9&d&5&1&cᴛ&x&6&a&d&7&2&2ᴏ&x&6&b&d&8&2&7ʀ&x&6&b&d&9&2&dᴀ&x&6&c&d&a&3&3ʟ
+      &x&6&e&d&c&3&eɪ&x&6&e&d&d&4&4ɴ&x&6&f&d&e&4&9ɪ&x&7&0&e&0&4&fᴄ&x&7&1&e&1&5&5ɪ&x&7&1&e&2&5&aᴀ&x&7&2&e&3&6&0ʟ'
+    amount: 1
+    enchants:
+    - PROTECTION;2
+    - UNBREAKING;1
+    preview_slot: 18
+  '9':
+    id: COPPER_LEGGINGS
+    name: '&x&6&7&d&2&0&bᴄ&x&6&8&d&3&1&2ᴀ&x&6&9&d&5&1&8ʟ&x&6&a&d&6&1&fᴄ&x&6&a&d&7&2&5ᴀ&x&6&b&d&9&2&cѕ
+      &x&6&d&d&b&3&9ɪ&x&6&e&d&c&3&fɴ&x&6&f&d&e&4&6ɪ&x&6&f&d&f&4&cᴄ&x&7&0&e&0&5&3ɪ&x&7&1&e&2&5&9ᴀ&x&7&2&e&3&6&0ʟ'
+    amount: 1
+    enchants:
+    - PROTECTION;1
+    - UNBREAKING;1
+    preview_slot: 27
+  '10':
+    id: COPPER_BOOTS
+    name: '&x&6&7&d&2&0&bʙ&x&6&8&d&3&1&2ᴏ&x&6&9&d&5&1&9ᴛ&x&6&a&d&6&2&0ᴀ&x&6&b&d&8&2&7ѕ
+      &x&6&d&d&b&3&6ɪ&x&6&d&d&c&3&dɴ&x&6&e&d&d&4&4ɪ&x&6&f&d&f&4&bᴄ&x&7&0&e&0&5&2ɪ&x&7&1&e&2&5&9ᴀ&x&7&2&e&3&6&0ʟ'
+    amount: 1
+    enchants:
+    - PROTECTION;2
+    - UNBREAKING;2
+    preview_slot: 36
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false

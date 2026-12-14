@@ -1,0 +1,21 @@
+# Multiverse-Inventories Groups
+# Alterado para a Rede Newo: lobby e eventos tem inventarios proprios.
+# O Survival continua no grupo default, com world + nether + end.
+groups:
+  default:
+    worlds:
+    - world
+    - world_nether
+    - world_the_end
+    shares:
+    - all
+  lobby:
+    worlds:
+    - lobby
+    shares:
+    - all
+  eventos:
+    worlds:
+    - eventos
+    shares:
+    - all

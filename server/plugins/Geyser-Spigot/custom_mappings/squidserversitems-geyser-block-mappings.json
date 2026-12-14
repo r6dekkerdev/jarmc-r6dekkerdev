@@ -1,0 +1,1610 @@
+{
+  "format_version": 1,
+  "_comment": "Place in Geyser custom_mappings. Requires gameplay.enable-custom-content: true in Geyser config.yml (otherwise Geyser will not load custom block mappings). Texture keys are namespace.stem (e.g. squidserversitems.squiddy_furnace_squid_top); the Bedrock pack includes textures/terrain_texture.json (vanilla merge) so those keys resolve.",
+  "blocks": {
+    "minecraft:note_block": {
+      "name": "squidserversitems_squiddy_note_multiplex",
+      "destructible_by_mining": 6,
+      "only_override_states": true,
+      "included_in_creative_inventory": false,
+      "state_overrides": {
+        "instrument=chime,note=1,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 4,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_bottom",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_side_2",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_side_2",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_side_1",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=0,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 4,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_crafting_table_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_crafting_table_royal_bottom",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_crafting_table_royal_side_1",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_crafting_table_royal_side_2",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_crafting_table_royal_side_2",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_crafting_table_royal_side_1",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=0,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 4,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_crafting_table_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_crafting_table_paper_bottom",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_crafting_table_paper_side_1",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_crafting_table_paper_side_2",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_crafting_table_paper_side_2",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_crafting_table_paper_side_1",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=1,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 4,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_bottom",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_side_2",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_side_2",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_side_1",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=2,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 4,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_bottom",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_side_2",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_side_2",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_side_1",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=2,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 4,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_bottom",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_side_1",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_side_2",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_crafting_table_squid_side_2",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=3,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_squid_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=5,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_squid_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=3,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_squid_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=5,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_squid_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=4,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_squid_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=6,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_squid_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=4,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_squid_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=6,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_squid_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_squid_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_squid_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=7,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_royal_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=9,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_royal_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=7,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_royal_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=9,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_royal_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=8,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_royal_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=10,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_royal_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=8,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_royal_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=10,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_royal_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_royal_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_royal_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=11,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_paper_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=13,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_paper_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=11,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_paper_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=13,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_paper_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=12,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_paper_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=14,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_paper_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=12,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_paper_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=14,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_paper_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_paper_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_paper_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=15,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_ice_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=17,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_ice_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=15,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_ice_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=17,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_ice_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=16,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_ice_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=18,powered=false": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_ice_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=16,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_ice_front",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        },
+        "instrument=chime,note=18,powered=true": {
+          "unit_cube": true,
+          "destructible_by_mining": 6,
+          "material_instances": {
+            "up": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "down": {
+              "texture": "squidserversitems.squiddy_furnace_ice_top",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "west": {
+              "texture": "squidserversitems.squiddy_furnace_ice_front_on",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "east": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "north": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            },
+            "south": {
+              "texture": "squidserversitems.squiddy_furnace_ice_side",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

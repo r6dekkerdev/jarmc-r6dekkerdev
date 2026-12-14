@@ -1,0 +1,50 @@
+# ItemEditor Configuration
+# By SimolZimol - https://simolzimol.eu/
+
+# Plugin Settings
+settings:
+  # Enable debug messages in console
+  debug: false
+  
+  # Maximum raycast distance for targeting players (in blocks)
+  target-distance: 10
+  
+  # Action cooldown in seconds (0 = disabled)
+  action-cooldown: 0
+
+  # Enable PvP actions (left click on players)
+  pvp-enabled: true
+
+# Permission Settings
+permissions:
+  # Require permission to use /item command
+  require-permission: false
+  
+  # Permission node: itemeditor.use
+  
+# Message Settings
+messages:
+  # Prefix for all plugin messages
+  prefix: "&6[ItemEditor]&r "
+  
+  # No permission message
+  no-permission: "&cYou don't have permission to use this!"
+  
+  # Action messages
+  action-executed: "&aAction executed!"
+  command-failed: "&cCommand failed! Check console for errors."
+  healed-self: "&aYou healed yourself for &c+{amount}❤"
+  healed-target: "&aYou healed &e{target}&a for &c+{amount}❤"
+  received-heal: "&aYou were healed by &e{healer}&a for &c+{amount}❤"
+  no-target: "&cNo player in sight!"
+  
+  # Item restriction messages
+  cannot-place: "&cYou cannot place this item!"
+  cannot-craft: "&cYou cannot craft with this item!"
+  
+  # General messages
+  must-hold-item: "&cYou must hold an item in your hand!"
+  item-renamed: "&aItem renamed successfully!"
+  lore-added: "&aLore line {line} added successfully!"
+  enchantment-added: "&aEnchantment added with level {level}!"
+  cancelled: "&cCancelled!"

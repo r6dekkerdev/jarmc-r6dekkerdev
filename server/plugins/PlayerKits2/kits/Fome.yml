@@ -1,0 +1,57 @@
+cooldown: 3600
+one_time: false
+auto_armor: false
+permission_required: false
+clear_inventory: false
+save_original_items: true
+allow_placeholders_on_original_items: false
+display:
+  default:
+    id: BAKED_POTATO
+    name: '&x&f&c&6&6&0&0ᴋ&x&f&b&6&9&0&3ɪ&x&f&a&6&c&0&7ᴛ &x&f&9&7&1&0&dꜰ&x&f&8&7&4&1&0ᴏ&x&f&7&7&7&1&4ᴍ&x&f&6&7&a&1&7ᴇ'
+    amount: 1
+  no_permission:
+    id: BARRIER
+    name: '&c&l%kit_name% &cKit'
+    amount: 1
+    lore:
+    - '&cYou don''t have permissions to claim'
+    - '&cthis kit.'
+  cooldown:
+    id: STONE_SWORD
+    name: '&c&l%kit_name% &cKit'
+    amount: 1
+    lore:
+    - '&cYou need to wait &7%time%'
+    - '&cto claim this kit again.'
+    item_flags:
+    - HIDE_ATTRIBUTES
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4554
+      id: minecraft:baked_potato
+      count: 27
+      components:
+        minecraft:lore: '[{extra:[{bold:0b,color:"#FFFFFF",italic:0b,obfuscated:0b,strikethrough:0b,text:"Receba
+          alimentos para recuperar sua fome",underlined:0b}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"e
+          se preparar para suas aventuras!",underlined:0b}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"",underlined:0b}],text:""},{extra:[{bold:0b,color:"#B7A5FF",italic:0b,obfuscated:0b,strikethrough:0b,text:"✦
+          ",underlined:0b},{bold:0b,color:"#FFFFFF",italic:0b,obfuscated:0b,strikethrough:0b,text:"Alimentos
+          para sua jornada.",underlined:0b}],text:""},{extra:[{bold:0b,color:"#B7A5FF",italic:0b,obfuscated:0b,strikethrough:0b,text:"✦
+          ",underlined:0b},{bold:0b,color:"#FFFFFF",italic:0b,obfuscated:0b,strikethrough:0b,text:"Recupere
+          sua fome e continue explorando.",underlined:0b}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"",underlined:0b}],text:""}]'
+        minecraft:custom_name: '{extra:[{bold:0b,color:"#C600FC",italic:0b,obfuscated:0b,strikethrough:0b,text:"ʙ",underlined:0b},{bold:0b,color:"#CA02F7",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴀ",underlined:0b},{bold:0b,color:"#CF04F2",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴛ",underlined:0b},{bold:0b,color:"#D306EC",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴀ",underlined:0b},{bold:0b,color:"#D708E7",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴛ",underlined:0b},{bold:0b,color:"#DC0AE2",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴀ",underlined:0b},{bold:0b,color:"#E00DDD",italic:0b,obfuscated:0b,strikethrough:0b,text:"ѕ
+          ",underlined:0b},{bold:0b,color:"#E911D3",italic:0b,obfuscated:0b,strikethrough:0b,text:"ɴ",underlined:0b},{bold:0b,color:"#ED13CD",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴇ",underlined:0b},{bold:0b,color:"#F215C8",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴡ",underlined:0b},{bold:0b,color:"#F617C3",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴏ",underlined:0b}],text:""}'
+      schema_version: 1
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false

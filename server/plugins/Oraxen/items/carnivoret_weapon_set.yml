@@ -1,0 +1,154 @@
+carnivoret_chestplate:
+  material: LEATHER_CHESTPLATE
+  color: 100,116,122
+  pack:
+    generate_model: true
+    parent_model: item/generated
+    textures:
+    - elitecreatures/carnivoret_weapon_set/carnivoret_chestplate
+    - elitecreatures/carnivoret_weapon_set/carnivoret_chestplate
+  name: <white>Carnivoret Chestplate
+carnivoret_leggings:
+  material: LEATHER_LEGGINGS
+  color: 100,116,122
+  pack:
+    generate_model: true
+    parent_model: item/generated
+    textures:
+    - elitecreatures/carnivoret_weapon_set/carnivoret_leggings
+    - elitecreatures/carnivoret_weapon_set/carnivoret_leggings
+  name: <white>Carnivoret Leggings
+carnivoret_boots:
+  material: LEATHER_BOOTS
+  color: 100,116,122
+  pack:
+    generate_model: true
+    parent_model: item/generated
+    textures:
+    - elitecreatures/carnivoret_weapon_set/carnivoret_boots
+    - elitecreatures/carnivoret_weapon_set/carnivoret_boots
+  name: <white>Carnivoret Boots
+carnivoret_weapon_set_axe:
+  material: IRON_AXE
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/axe
+  name: <white>Axe
+carnivoret_weapon_set_bow:
+  material: BOW
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/bow
+    pulling_models:
+    - elitecreatures/carnivoret_weapon_set/bow_0
+    - elitecreatures/carnivoret_weapon_set/bow_1
+    - elitecreatures/carnivoret_weapon_set/bow_2
+  name: <white>Bow
+carnivoret_weapon_set_chest:
+  material: PAPER
+  mechanics:
+    furniture:
+      limited_placing:
+        roof: false
+        floor: true
+        wall: false
+      type: ITEM_FRAME
+      drop:
+        silktouch: false
+        loots:
+        - oraxen_item: carnivoret_weapon_set_chest
+          probability: 1
+      appearance:
+        generate_model: false
+        model: elitecreatures/carnivoret_weapon_set/chest
+      barriers:
+      - 0,0,0
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/chest
+  name: <white>Chest
+carnivoret_weapon_set_fishing_rod:
+  material: FISHING_ROD
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/fishing_rod
+    cast_model: elitecreatures/carnivoret_weapon_set/fishing_rod_cast
+  name: <white>Fishing Rod
+carnivoret_weapon_set_hammer:
+  material: IRON_AXE
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/hammer
+  name: <white>Hammer
+carnivoret_weapon_set_hat:
+  material: PAPER
+  mechanics:
+    hat:
+      enabled: true
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/hat
+  name: <white>Hat
+carnivoret_weapon_set_hoe:
+  material: IRON_HOE
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/hoe
+  name: <white>Hoe
+carnivoret_weapon_set_key:
+  material: PAPER
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/key
+  name: <white>Key
+carnivoret_weapon_set_pickaxe:
+  material: IRON_PICKAXE
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/pickaxe
+  name: <white>Pickaxe
+carnivoret_weapon_set_scythe:
+  material: IRON_HOE
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/scythe
+  name: <white>Scythe
+carnivoret_weapon_set_shield:
+  material: SHIELD
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/shield
+    blocking_model: elitecreatures/carnivoret_weapon_set/shield_blocking
+  name: <white>Shield
+carnivoret_weapon_set_shovel:
+  material: IRON_SHOVEL
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/shovel
+  name: <white>Shovel
+carnivoret_weapon_set_spear:
+  material: IRON_SWORD
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/spear
+  name: <white>Spear
+carnivoret_weapon_set_staff:
+  material: IRON_SWORD
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/staff
+  name: <white>Staff
+carnivoret_weapon_set_sword:
+  material: IRON_SWORD
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/sword
+  name: <white>Sword
+carnivoret_weapon_set_wing:
+  material: PAPER
+  pack:
+    generate_model: false
+    model: elitecreatures/carnivoret_weapon_set/wing
+  name: <white>Wing
+
+# 8c06690bae70efbe86871e41cdd7ab0e

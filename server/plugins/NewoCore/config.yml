@@ -1,0 +1,16 @@
+# Rede Newo - configuracao do NewoCore
+lobby-world: lobby
+events-world: eventos
+survival-world: world
+
+# Teleporta todo jogador para o lobby ao entrar. Desligue para manter o
+# comportamento antigo (entrar no ultimo mundo).
+join-to-lobby: true
+
+# Nomes mostrados no TAB e nos menus.
+label-lobby: LOBBY
+label-survival: SURVIVAL
+label-events: EVENTOS
+
+# Tempo do contador de PvP, em segundos.
+pvp-countdown: 5

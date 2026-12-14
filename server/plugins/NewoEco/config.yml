@@ -1,0 +1,3 @@
+# NewoEco config
+auction-duration-ms: 86400000
+save-interval-ticks: 6000

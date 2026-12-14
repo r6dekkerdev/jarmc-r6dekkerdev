@@ -1,0 +1,535 @@
+# ================================================================= #
+#                   ClearLag Language File                          #
+# ================================================================= #
+# You can translate all plugin messages here.
+# You can use color codes with '&' (e.g., &f, &c, &l).
+# Hex color formats are also supported: &#RRGGBB, #RRGGBB, and <color:#RRGGBB>text</color>.
+# Placeholders like {count} or {time} must be kept.
+# Countdown placeholders: {time}, {segundos}, {formatted_time}
+# Please u can use: %prefix%
+
+# The prefix used before most messages
+prefix: '&#67D20B&l[&#5EC90C&lʟ&#55C00C&lɪ&#4CB70D&lx&#44AE0D&lᴇ&#3BA50E&lɪ&#329C0E&lʀ&#29930F&lᴏ&#208A0F&l]&r'
+
+# Words used to build {formatted_time} (used when countdown-use-formatted-time: true).
+# Translate these to your language, e.g. for French: segundo: "segundoe", segundos: "segundoes".
+time-units:
+  ano: ᴀɴᴏ
+  anos: ᴀɴᴏѕ
+  mês: ᴍêѕ
+  meses: ᴍᴇѕᴇѕ
+  dia: ᴅɪᴀ
+  dias: ᴅɪᴀѕ
+  hora: ʜᴏʀᴀ
+  horas: ʜᴏʀᴀѕ
+  minuto: ᴍɪɴᴜᴛᴏ
+  minutos: ᴍɪɴᴜᴛᴏѕ
+  segundo: ѕᴇɢᴜɴᴅᴏ
+  segundos: ѕᴇɢᴜɴᴅᴏѕ
+  year: year
+  years: years
+  month: month
+  months: months
+  day: day
+  days: days
+  hour: hour
+  hours: hours
+  minute: minute
+  minutes: minutes
+  second: second
+  seconds: seconds
+
+common:
+  reload: '&fᴄonꜰɪɢᴜʀᴀçãᴏ ᴅᴏ ClearLag ʀᴇᴄᴀʀʀᴇɢᴀᴅᴀ!'
+  player-only: '&cᴇѕᴛᴇ ᴄᴏᴍᴀɴᴅᴏ ѕó ᴘᴏᴅᴇ ѕᴇʀ ᴜѕᴀᴅᴏ ᴘᴏʀ ᴜᴍ ᴊᴏɢᴀᴅᴏʀ.'
+  'on': '&fᴏɴ'
+  def: '&cᴏꜰꜰ'
+  'off': '&cOFF'
+
+errors:
+  no-permission: '&cᴠᴏᴄê ɴãᴏ ᴛᴇᴍ ᴘᴇʀᴍɪѕѕãᴏ ᴘᴀʀᴀ ᴜѕᴀʀ ᴇѕᴛᴇ ᴄᴏᴍᴀɴᴅᴏ.'
+  feature-disabled: '&cᴇѕᴛᴇ ʀᴇᴄᴜʀѕᴏ ᴇѕᴛá ᴅᴇѕᴀᴛɪᴠᴀᴅᴏ ɴᴏ ᴍᴏᴍᴇɴᴛᴏ: &e{feature}&c.'
+  unknown-command: '&cᴇѕᴛᴇ ᴄᴏᴍᴀɴᴅᴏ ɴãᴏ ᴇxɪѕᴛᴇ. ᴜѕᴇ &e/clearlag &cꜰᴏʀ ᴀ ʟɪѕᴛ.'
+  usage: '&cᴜѕᴏ: &e{usage}'
+  must-be-positive: '&c''{value}'' ᴅᴇᴠᴇ ѕᴇʀ ᴜᴍ ɴúᴍᴇʀᴏ ᴘᴏѕɪᴛɪᴠᴏ.'
+  must-be-number: '&c''{value}'' ᴅᴇᴠᴇ ѕᴇʀ ᴜᴍ ɴúᴍᴇʀᴏ ᴠáʟɪᴅᴏ.'
+  world-not-found: '&cᴍᴜɴᴅᴏ ''{world}'' ɴãᴏ ᴇɴᴄonᴛʀᴀᴅᴏ.'
+  not-on-folia: '&cɪѕѕᴏ ɴãᴏ ᴇѕᴛá ᴅɪѕᴘoníᴠᴇʟ ɴᴏ Folia — ᴏ ᴘʀóᴘʀɪᴏ ѕᴇʀᴠɪᴅᴏʀ ᴅᴇᴄɪᴅᴇ ǫᴜᴀɴᴅᴏ
+    ᴏѕ ᴄʜᴜɴᴋѕ ѕãᴏ ᴅᴇѕᴄᴀʀʀᴇɢᴀᴅᴏѕ.'
+
+commands:
+  help-header: '&6--- ᴄᴏᴍᴀɴᴅᴏѕ ᴅᴏ ClearLag ---'
+  help-lines:
+  - '&e/clearlag ᴄʟᴇᴀʀ <ɪᴛᴇᴍѕ/entity/all> [--preview] &7- ʀᴇᴍᴏᴠᴇ ᴇɴᴛɪᴅᴀᴅᴇѕ/itens;
+    --preview ᴀᴘᴇɴᴀѕ ᴍᴏѕᴛʀᴀ ᴏ ǫᴜᴇ ѕᴇʀɪᴀ ʀᴇᴍᴏᴠɪᴅᴏ.'
+  - '&e/clearlag ɪɴꜰᴏ &7- ᴍᴏѕᴛʀᴀ ɪɴꜰᴏʀᴍᴀçõᴇѕ ᴅᴏ ᴘʟᴜɢɪɴ.'
+  - '&e/clearlag ᴋɪʟʟᴍᴏʙѕ <ᴇᴠɪʟ/good/all> &7- ʀᴇᴍᴏᴠᴇ ᴄʀɪᴀᴛᴜʀᴀѕ.'
+  - '&e/clearlag ʀᴇʟᴏᴀᴅ &7- ʀᴇᴄᴀʀʀᴇɢᴀ ᴀ ᴄonꜰɪɢᴜʀᴀçãᴏ.'
+  - '&e/clearlag ɴᴇxᴛᴄʟᴇᴀʀ &7- ᴍᴏѕᴛʀᴀ ᴏ ᴛᴇᴍᴘᴏ ᴀᴛé ᴀ ᴘʀóxɪᴍᴀ ʟɪᴍᴘᴇᴢᴀ ᴀᴜᴛᴏᴍáᴛɪᴄᴀ.'
+  - '&e/clearlag ᴛᴏᴘᴡᴏʀʟᴅ &7- ᴍᴏѕᴛʀᴀ ᴏ ʀᴀɴᴋɪɴɢ ᴅᴇ ᴍᴜɴᴅᴏѕ ᴘᴏʀ ǫᴜᴀɴᴛɪᴅᴀᴅᴇ ᴅᴇ ᴇɴᴛɪᴅᴀᴅᴇѕ.'
+  - '&e/clearlag ᴄᴘᴜ &7- ᴍᴏѕᴛʀᴀ ᴏ ᴜѕᴏ ʀᴇᴄᴇɴᴛᴇ ᴅᴀ CPU.'
+  - '&e/clearlag ʀᴀᴍ &7- ᴍᴏѕᴛʀᴀ ᴏ ᴜѕᴏ ʀᴇᴄᴇɴᴛᴇ ᴅᴀ RAM.'
+  - '&e/clearlag ѕᴘᴇᴄѕ &7- ᴍᴏѕᴛʀᴀ ᴀѕ ᴇѕᴘᴇᴄɪꜰɪᴄᴀçõᴇѕ ɢᴇʀᴀɪѕ ᴅᴏ ѕɪѕᴛᴇᴍᴀ.'
+  - '&e/clearlag ᴛᴏɢɢʟᴇᴍᴇѕѕᴀɢᴇѕ &7- ᴀᴛɪᴠᴀ ᴏᴜ ᴅᴇѕᴀᴛɪᴠᴀ ᴀѕ ᴍᴇɴѕᴀɢᴇɴѕ ᴅᴇ ᴄonᴛᴀɢᴇᴍ ʀᴇɢʀᴇѕѕɪᴠᴀ
+    ᴘᴀʀᴀ ᴠᴏᴄê.'
+  - '&e/clearlag ᴛᴏɢɢʟᴇѕᴏᴜɴᴅ &7- ᴀᴛɪᴠᴀ ᴏᴜ ᴅᴇѕᴀᴛɪᴠᴀ ᴏѕ ѕonѕ ᴅᴀ ᴄonᴛᴀɢᴇᴍ ʀᴇɢʀᴇѕѕɪᴠᴀ
+    ᴘᴀʀᴀ ᴠᴏᴄê.'
+  - '&e/clearlag ᴛᴏɢɢʟᴇᴍᴇѕѕᴀɢᴇ &7- ᴀʟᴛᴇʀɴᴀ onᴅᴇ ᴀ ᴄonᴛᴀɢᴇᴍ ʀᴇɢʀᴇѕѕɪᴠᴀ ᴀᴘᴀʀᴇᴄᴇ (ᴄʜᴀᴛ/tíᴛᴜʟᴏ/barra
+    ᴅᴇ ᴀçãᴏ).'
+  - '&e/clearlag ᴄʜᴜɴᴋꜰɪɴᴅᴇʀ <ᴄᴏᴜɴᴛ> &7- ᴇɴᴄonᴛʀᴀ ᴏѕ <ᴄᴏᴜɴᴛ> ᴄʜᴜɴᴋѕ ᴄᴏᴍ ᴍᴀɪѕ ʟᴀɢ.'
+  - '&e/clearlag ᴜɴʟᴏᴀᴅᴄʜᴜɴᴋ <ᴡᴏʀʟᴅ> <x> <ᴢ> &7- ᴅᴇѕᴄᴀʀʀᴇɢᴀ ᴜᴍ ᴄʜᴜɴᴋ.'
+  - '&e/clearlag ɴᴜᴋᴇ [ʀᴀᴅɪᴜѕ] [confirm] &7- ʀᴇᴍᴏᴠᴇ ᴇɴᴛɪᴅᴀᴅᴇѕ ᴀᴏ ѕᴇᴜ ʀᴇᴅᴏʀ (ᴘʀᴇѕᴇʀᴠᴀ
+    ᴄᴀʀʀɪɴʜᴏѕ ᴄᴏᴍ ʙᴀú, ᴍᴀѕᴄᴏᴛᴇѕ ᴇ NPCs).'
+  - '&e/clearlag ʙᴏѕѕʙᴀʀ &7- ᴀᴛɪᴠᴀ ᴏᴜ ᴅᴇѕᴀᴛɪᴠᴀ ᴀ ʙᴀʀʀᴀ ᴅᴇ ᴅᴇѕᴇᴍᴘᴇɴʜᴏ.'
+  - '&e/clearlag ѕɴᴀᴘѕʜᴏᴛ &7- ɢᴇʀᴀ ᴍᴀɴᴜᴀʟᴍᴇɴᴛᴇ ᴜᴍ ʀᴇɢɪѕᴛʀᴏ ᴅᴏ ᴅᴇѕᴇᴍᴘᴇɴʜᴏ.'
+  - '&e/clearlag ᴘʀᴅᴇɪʟᴇ &7- ᴇxᴇᴄᴜᴛᴀ ᴏ ᴘʀᴅᴇɪʟᴇʀ Spark ᴇ ᴇɴᴠɪᴀ ᴏ ʟɪɴᴋ ᴅᴏ ʀᴇѕᴜʟᴛᴀᴅᴏ.'
+  - '&e/clearlag ᴠᴀʟɪᴅᴀᴛᴇ &7- ᴠᴇʀɪꜰɪᴄᴀ ᴀ ᴇѕᴛʀᴜᴛᴜʀᴀ ᴇ ᴏѕ ᴠᴀʟᴏʀᴇѕ ᴅᴀ ᴄonꜰɪɢᴜʀᴀçãᴏ.'
+  - '&e/clearlag ᴛɪᴍᴇʀᴜʟᴇѕ <status/on/def/eventon/eventdef> &7- status ᴍᴏѕᴛʀᴀ ᴏ ᴍᴏᴅᴏ
+    ᴀᴛᴜᴀʟ; on/def ᴀᴛɪᴠᴀ ᴀѕ ʀᴇɢʀᴀѕ ᴅᴇ ᴅɪᴀ ᴇ ɴᴏɪᴛᴇ; eventon/eventdef ᴀʟᴛᴇʀɴᴀ ᴀ ѕᴜʙѕᴛɪᴛᴜɪçãᴏ
+    ᴅᴏ ᴍᴏᴅᴏ ᴅᴇ ᴇᴠᴇɴᴛᴏ.'
+  - '&e/clearlag ᴡᴏʀʟᴅᴘʀᴅᴇɪʟᴇѕ <status/on/def> &7- ᴀᴛɪᴠᴀ ᴏᴜ ᴅᴇѕᴀᴛɪᴠᴀ ɢʟᴏʙᴀʟᴍᴇɴᴛᴇ ᴀѕ
+    ᴄonꜰɪɢᴜʀᴀçõᴇѕ ᴅᴇ ʟɪᴍᴘᴇᴢᴀ ᴀᴜᴛᴏᴍáᴛɪᴄᴀ ᴇѕᴘᴇᴄíꜰɪᴄᴀѕ ᴅᴇ ᴄᴀᴅᴀ ᴍᴜɴᴅᴏ.'
+  - '&e/clearlag ᴡᴏʀʟᴅᴘʀᴅᴇɪʟᴇѕ ᴡᴏʀʟᴅ <ᴡᴏʀʟᴅ> <status/on/def> &7- ᴠᴇʀɪꜰɪᴄᴀ ᴏᴜ ᴀʟᴛᴇʀɴᴀ
+    ᴏ ᴘᴇʀꜰɪʟ ᴅᴇ ᴜᴍ ᴍᴜɴᴅᴏ ᴇѕᴘᴇᴄíꜰɪᴄᴏ.'
+  - '&e/clearlag ʜɪѕᴛᴏʀʏ <30ᴍ/24h/7d> &7- ᴍᴏѕᴛʀᴀ ᴏ ʜɪѕᴛóʀɪᴄᴏ ʀᴇɢɪѕᴛʀᴀᴅᴏ ᴅᴇ TPS/RAM/entidades
+    ᴇᴍ ᴜᴍ ᴘᴇʀíᴏᴅᴏ.'
+  - '&e/clearlag ɢᴜɪ &7- ᴀʙʀᴇ ᴏ ᴘᴀɪɴᴇʟ ᴄᴏᴍ ᴇѕᴛᴀᴛíѕᴛɪᴄᴀѕ ᴇᴍ ᴛᴇᴍᴘᴏ ʀᴇᴀʟ, ᴀçõᴇѕ ᴇ ᴏᴘçõᴇѕ
+    ᴅᴏѕ ᴍóᴅᴜʟᴏѕ.'
+  - '&e/clearlag ᴡᴇʙ [newtoken] &7- ᴍᴏѕᴛʀᴀ ᴏ ʟɪɴᴋ ᴅᴏ ᴘᴀɪɴᴇʟ ᴡᴇʙ; newtoken ɪɴᴠᴀʟɪᴅᴀ
+    ᴛᴏᴅᴏѕ ᴏѕ ʟɪɴᴋѕ ᴀɴᴛɪɢᴏѕ.'
+  - '&e/clearlag ʀᴇѕᴛᴀʀᴛ <10ᴍ/1h30m/04:30/now> [ʀᴇᴀѕon] &7- ʀᴇɪɴɪᴄɪᴀ ᴏ ѕᴇʀᴠɪᴅᴏʀ ᴀᴘóѕ
+    ᴜᴍᴀ ᴄonᴛᴀɢᴇᴍ ʀᴇɢʀᴇѕѕɪᴠᴀ.'
+  - '&e/clearlag ʀᴇѕᴛᴀʀᴛ <cancel/status> &7- ᴄᴀɴᴄᴇʟᴀ ᴏᴜ ᴍᴏѕᴛʀᴀ ᴏ ʀᴇɪɴíᴄɪᴏ ᴀɢᴇɴᴅᴀᴅᴏ.'
+  
+  clear:
+    success: '&f{count} ᴇɴᴛɪᴅᴀᴅᴇѕ ᴅᴏ ᴛɪᴘᴏ {type} ꜰᴏʀᴀᴍ ʀᴇᴍᴏᴠɪᴅᴀѕ.'
+    preview:
+      header: '&6--- ᴘʀéᴠɪᴀ ᴅᴀ ʟɪᴍᴘᴇᴢᴀ ({type}) --- &7(ɴᴀᴅᴀ ꜰᴏɪ ʀᴇᴍᴏᴠɪᴅᴏ)'
+      summary: '&eѕᴇʀɪᴀᴍ ʀᴇᴍᴏᴠɪᴅᴏѕ: &c{count} &7(ɪᴛᴇɴѕ: &f{items}&7, ᴇɴᴛɪᴅᴀᴅᴇѕ: &f{entidades}&7,
+        ѕᴛᴀᴄᴋѕ: &f{matched}&7, ѕᴄᴀɴ: &f{ms}ᴍѕ&7)'
+      line: '&e{rank}. &f{type} &7x &c{count}'
+      more: '&7... ᴇ ᴍᴀɪѕ {count} ᴛɪᴘᴏ(ѕ).'
+      worlds: '&eᴘᴏʀ ᴍᴜɴᴅᴏ: &f{worlds}'
+      nothing: '&fɴᴀᴅᴀ ѕᴇʀɪᴀ ʀᴇᴍᴏᴠɪᴅᴏ ɴᴇѕᴛᴇ ᴍᴏᴍᴇɴᴛᴏ.'
+      footer: '&7ᴇxᴇᴄᴜᴛᴇ ᴏ ᴍᴇѕᴍᴏ ᴄᴏᴍᴀɴᴅᴏ ѕᴇᴍ &f--preview&7 ᴘᴀʀᴀ ʀᴇᴀʟɪᴢᴀʀ ᴀ ʟɪᴍᴘᴇᴢᴀ.'
+  
+  web:
+    disabled: '&cᴏ ᴘᴀɪɴᴇʟ ᴡᴇʙ ɴãᴏ ᴇѕᴛá ᴇᴍ ᴇxᴇᴄᴜçãᴏ. ᴅᴇꜰɪɴᴀ &fᴡᴇʙ-ᴅᴀѕʜʙᴏᴀʀᴅ.ᴇɴᴀʙʟᴇᴅ:
+      ᴛʀᴜᴇ&c ᴇᴍ config.yml ᴇ ʀᴇᴄᴀʀʀᴇɢᴜᴇ.'
+    running: '&fᴏ ᴘᴀɪɴᴇʟ ᴡᴇʙ ᴇѕᴛá ꜰᴜɴᴄɪonᴀɴᴅᴏ ᴇᴍ &b{url}'
+    login-link: '&7ʟɪɴᴋ ᴅᴇ ᴀᴄᴇѕѕᴏ (ᴍᴀɴᴛᴇɴʜᴀ-ᴏ ᴘʀɪᴠᴀᴅᴏ): &b{link}'
+    token-hint: '&7ǫᴜᴀʟǫᴜᴇʀ ᴘᴇѕѕᴏᴀ ᴄᴏᴍ ᴇѕᴛᴇ ʟɪɴᴋ ᴘᴏᴅᴇ ᴠᴇʀ ᴀѕ ᴇѕᴛᴀᴛíѕᴛɪᴄᴀѕ ᴅᴏ ѕᴇʀᴠɪᴅᴏʀ.
+      ᴜѕᴇ &f/clearlag ᴡᴇʙ newtoken&7 ѕᴇ ᴇʟᴇ ᴠᴀᴢᴀʀ.'
+    token-regenerated: '&eɴãᴏᴠᴏ ᴛᴏᴋᴇɴ ᴅᴏ ᴘᴀɪɴᴇʟ ᴡᴇʙ ɢᴇʀᴀᴅᴏ. ᴛᴏᴅᴏѕ ᴏѕ ʟɪɴᴋѕ ᴀɴᴛᴇʀɪᴏʀᴇѕ
+      ꜰᴏʀᴀᴍ ɪɴᴠᴀʟɪᴅᴀᴅᴏѕ.'
+  
+  history:
+    querying: '&7ʟᴇɴᴅᴏ ᴏ ʜɪѕᴛóʀɪᴄᴏ ᴅᴇ ᴍéᴛʀɪᴄᴀѕ ᴅᴇ {window}...'
+    header: '&6--- ʜɪѕᴛóʀɪᴄᴏ ᴅᴇ ᴅᴇѕᴇᴍᴘᴇɴʜᴏ ({window}) ---'
+    no-data: '&7ᴀɪɴᴅᴀ ɴãᴏ ʜá ʀᴇɢɪѕᴛʀᴏѕ ᴀʀᴍᴀᴢᴇɴᴀᴅᴏѕ ᴘᴀʀᴀ ᴇѕᴛᴇ ᴘᴇʀíᴏᴅᴏ.'
+    amostras: '&e{amostras} ᴀᴍᴏѕᴛʀᴀѕ &7({from} - {to})'
+    tps: '&eTPS: &fᴀᴠɢ {avg}&7, &fᴍɪɴ {min}'
+    trend: '&eᴛᴇɴᴅêɴᴄɪᴀ: {sparkline}'
+    mspt: '&eMSPT: &fᴀᴠɢ {avg}&7, &fᴍᴀx {max}'
+    cpu: '&eCPU: &fᴀᴠɢ {avg}%&7, &fmax {max}%'
+    ram: '&eRAM: &fᴀᴠɢ {avg} ᴍʙ&7, &fᴍᴀx {max} ᴍʙ'
+    entidades: '&eᴇɴᴛɪᴅᴀᴅᴇѕ: &fᴀᴠɢ {avg}&7, &fᴍᴀx {max} &7(ɪᴛᴇɴѕ: ᴀᴠɢ {items_avg},
+      ᴍᴀx {items_max})'
+    chunks: '&eᴄʜᴜɴᴋѕ: &fᴀᴠɢ {avg}&7, &fᴍᴀx {max}'
+    players: '&eᴊᴏɢᴀᴅᴏʀᴇѕ: &fᴀᴠɢ {avg}&7, &fᴍᴀx {max}'
+    worst: '&cᴘɪᴏʀ ᴘᴇʀíᴏᴅᴏ: &f{time} &7ᴀᴛ &c{tps} TPS'
+    samples: '&e{samples} samples &7({from} - {to})'
+    entities: '&eEntities: &favg {avg}&7, &fmax {max} &7(items: avg {items_avg}, max
+      {items_max})'
+  
+  info:
+    header: '&6--- ɪɴꜰᴏʀᴍᴀçõᴇѕ ᴅᴏ ClearLag ---'
+    version: '&eᴠᴇʀѕãᴏ: &f{version}'
+    author: '&eᴀᴜᴛᴏʀ: &f{author}'
+    website: '&eѕɪᴛᴇ: &f{website}'
+    auto-clear: '&eʟɪᴍᴘᴇᴢᴀ ᴀᴜᴛᴏᴍáᴛɪᴄᴀ ᴀᴛɪᴠᴀᴅᴀ: {status}'
+    intervalo: '&eɪɴᴛᴇʀᴠᴀʟᴏ: &f{time} ѕᴇɢᴜɴᴅᴏѕ'
+    status-yes: '&fѕɪᴍ'
+    status-no: '&cɴãᴏ'
+    interval: '&eInterval: &a{time} seconds'
+  
+  killcriaturas:
+    success: '&f{count} ᴄʀɪᴀᴛᴜʀᴀѕ ᴅᴏ ᴛɪᴘᴏ {type} ꜰᴏʀᴀᴍ ᴇʟɪᴍɪɴᴀᴅᴀѕ.'
+  
+  nextclear:
+    disabled: '&cᴀ ʟɪᴍᴘᴇᴢᴀ ᴀᴜᴛᴏᴍáᴛɪᴄᴀ ᴇѕᴛá ᴅᴇѕᴀᴛɪᴠᴀᴅᴀ.'
+    in-progress: '&eᴜᴍᴀ ʟɪᴍᴘᴇᴢᴀ ᴀᴜᴛᴏᴍáᴛɪᴄᴀ ᴇѕᴛá ᴀᴄonᴛᴇᴄᴇɴᴅᴏ ᴏᴜ ᴀᴄᴀʙᴏᴜ ᴅᴇ ᴏᴄᴏʀʀᴇʀ.'
+    time-until: '&eᴘʀóxɪᴍᴀ ʟɪᴍᴘᴇᴢᴀ ᴀᴜᴛᴏᴍáᴛɪᴄᴀ ᴇᴍ &f{time}'
+  
+  topworld:
+    header: '&6--- ᴍᴜɴᴅᴏѕ ᴄᴏᴍ ᴍᴀɪѕ ᴇɴᴛɪᴅᴀᴅᴇѕ ---'
+    line: '&e{rank}. {world}: &f{count} ᴇɴᴛɪᴅᴀᴅᴇѕ'
+  
+  cpu:
+    header: '&6--- ᴜѕᴏ ᴅᴀ CPU (ѕɪѕᴛᴇᴍᴀ ɪɴᴛᴇɪʀᴏ) ---'
+    no-data: '&cᴏ ʜɪѕᴛóʀɪᴄᴏ ᴅᴀ CPU ᴀɪɴᴅᴀ ɴãᴏ ᴇѕᴛá ᴅɪѕᴘoníᴠᴇʟ. ᴀɢᴜᴀʀᴅᴇ ᴜᴍ ᴍᴏᴍᴇɴᴛᴏ.'
+    line: '&eÚʟᴛɪᴍᴏ ʀᴇɢɪѕᴛʀᴏ ({time}): &f{value}%'
+  
+  ram:
+    header: '&6--- ᴜѕᴏ ᴅᴀ RAM (JVM) ---'
+    no-data: '&cᴏ ʜɪѕᴛóʀɪᴄᴏ ᴅᴀ RAM ᴀɪɴᴅᴀ ɴãᴏ ᴇѕᴛá ᴅɪѕᴘoníᴠᴇʟ. ᴀɢᴜᴀʀᴅᴇ ᴜᴍ ᴍᴏᴍᴇɴᴛᴏ.'
+    total: '&eᴍᴇᴍóʀɪᴀ ᴛᴏᴛᴀʟ: &f{total} ᴍʙ'
+    line: '&eÚʟᴛɪᴍᴏ ʀᴇɢɪѕᴛʀᴏ ({time}): &f{value} ᴍʙ'
+  
+  specs:
+    header: '&6--- ʀᴇѕᴜᴍᴏ ᴅᴇ ᴅᴇѕᴇᴍᴘᴇɴʜᴏ ᴅᴏ ѕᴇʀᴠɪᴅᴏʀ ---'
+    tps: '&fTPS: &e{tps}'
+    cpu: '&eCPU (1ᴍ ᴀᴠɢ): &f{value}'
+    ram: '&eRAM (1ᴍ ᴀᴠɢ): &f{value}'
+    uptime: '&eᴛᴇᴍᴘᴏ ʟɪɢᴀᴅᴏ: &f{value}'
+    no-data: ɴ/D
+  
+  togglemessages:
+    enabled: '&fᴀѕ ᴍᴇɴѕᴀɢᴇɴѕ ᴅᴀ ᴄonᴛᴀɢᴇᴍ ʀᴇɢʀᴇѕѕɪᴠᴀ ᴀɢᴏʀᴀ ᴇѕᴛãᴏ &lᴀᴛɪᴠᴀᴅᴏ&f ᴘᴀʀᴀ ᴠᴏᴄê.'
+    disabled: '&fᴀѕ ᴍᴇɴѕᴀɢᴇɴѕ ᴅᴀ ᴄonᴛᴀɢᴇᴍ ʀᴇɢʀᴇѕѕɪᴠᴀ ᴀɢᴏʀᴀ ᴇѕᴛãᴏ &lᴅᴇѕᴀᴛɪᴠᴀᴅᴏ&f ᴘᴀʀᴀ
+      ᴠᴏᴄê.'
+  
+  togglesound:
+    enabled: '&fᴏѕ ѕonѕ ᴅᴀ ᴄonᴛᴀɢᴇᴍ ʀᴇɢʀᴇѕѕɪᴠᴀ ᴀɢᴏʀᴀ ᴇѕᴛãᴏ &lᴀᴛɪᴠᴀᴅᴏ&f ᴘᴀʀᴀ ᴠᴏᴄê.'
+    disabled: '&fᴏѕ ѕonѕ ᴅᴀ ᴄonᴛᴀɢᴇᴍ ʀᴇɢʀᴇѕѕɪᴠᴀ ᴀɢᴏʀᴀ ᴇѕᴛãᴏ &lᴅᴇѕᴀᴛɪᴠᴀᴅᴏ&f ᴘᴀʀᴀ ᴠᴏᴄê.'
+  
+  togglemessage:
+    changed: '&fʟᴏᴄᴀʟ ᴅᴀѕ ᴍᴇɴѕᴀɢᴇɴѕ ᴅᴀ ᴄonᴛᴀɢᴇᴍ ʀᴇɢʀᴇѕѕɪᴠᴀ ᴀʟᴛᴇʀᴀᴅᴏ ᴘᴀʀᴀ: &e{location}'
+    no-permission: '&cᴠᴏᴄê ɴãᴏ ᴛᴇᴍ ᴘᴇʀᴍɪѕѕãᴏ ᴘᴀʀᴀ ᴀʟᴛᴇʀᴀʀ ᴏ ʟᴏᴄᴀʟ ᴅᴀѕ ᴍᴇɴѕᴀɢᴇɴѕ.'
+  
+  chunkfinder:
+    header: '&6--- {count} ᴄʜᴜɴᴋѕ ᴄᴏᴍ ᴍᴀɪѕ ʟᴀɢ (ᴘᴏʀ ǫᴜᴀɴᴛɪᴅᴀᴅᴇ ᴅᴇ ᴇɴᴛɪᴅᴀᴅᴇѕ) ---'
+    no-chunks: '&7ɴᴇɴʜᴜᴍ ᴄʜᴜɴᴋ ᴄᴀʀʀᴇɢᴀᴅᴏ ꜰᴏɪ ᴇɴᴄonᴛʀᴀᴅᴏ.'
+    scanning: '&7ᴀɴᴀʟɪѕᴀɴᴅᴏ ᴄʜᴜɴᴋѕ... (ᴀ ᴀɴáʟɪѕᴇ ᴏᴄᴏʀʀᴇ ᴀᴏ ʟonɢᴏ ᴅᴏѕ ᴛɪᴄᴋѕ; ᴏѕ ʀᴇѕᴜʟᴛᴀᴅᴏѕ
+      ѕᴀɪʀãᴏ ᴇᴍ ʙʀᴇᴠᴇ)'
+    busy: '&cᴍᴜɪᴛᴀѕ ᴀɴáʟɪѕᴇѕ ᴅᴇ ᴄʜᴜɴᴋѕ ᴊá ᴇѕᴛãᴏ ᴇᴍ ᴀɴᴅᴀᴍᴇɴᴛᴏ. ᴛᴇɴᴛᴇ ɴᴏᴠᴀᴍᴇɴᴛᴇ ᴅᴀǫᴜɪ
+      ᴀ ᴘᴏᴜᴄᴏ.'
+    line: '&e{rank}. ᴍᴜɴᴅᴏ: &f{world}&e, ᴄʜᴜɴᴋ: [&f{x}, {z}&e] - ᴇɴᴛɪᴅᴀᴅᴇѕ: &c{count}
+      &7(ɪᴛᴇɴѕ: {items}, ᴄʀɪᴀᴛᴜʀᴀѕ: {mobs})'
+  
+  unloadchunk:
+    already-unloaded: '&eᴄʜᴜɴᴋ ᴀᴛ [&f{x}, {z}&e] ɪɴ {world} ᴊá ᴇѕᴛá ᴅᴇѕᴄᴀʀʀᴇɢᴀᴅᴏ.'
+    success: '&fᴄʜᴜɴᴋ ᴅᴇѕᴄᴀʀʀᴇɢᴀᴅᴏ ᴄᴏᴍ ѕᴜᴄᴇѕѕᴏ ᴇᴍ [&f{x}, {z}&e] ɪɴ {world}.'
+    fail: '&cꜰᴀʟʜᴀ ᴀᴏ ᴅᴇѕᴄᴀʀʀᴇɢᴀʀ ᴏ ᴄʜᴜɴᴋ. ᴇʟᴇ ᴘᴏᴅᴇ ᴇѕᴛᴀʀ ᴇᴍ ᴜѕᴏ ᴏᴜ ѕᴇʀ ᴜᴍ ᴄʜᴜɴᴋ ᴅᴇ
+      ɴᴀѕᴄɪᴍᴇɴᴛᴏ.'
+  
+  nuke:
+    success: '&c&lɴᴜᴋᴇ! &f{count} ᴇɴᴛɪᴅᴀᴅᴇѕ ʀᴇᴍᴏᴠɪᴅᴀѕ ᴇᴍ ᴜᴍ ʀᴀɪᴏ ᴅᴇ {radius} ʙʟᴏᴄᴏѕ.'
+    too-large: '&cᴀ ʀᴀᴅɪᴜѕ ᴅᴇ {radius} ᴇѕᴛá ᴀᴄɪᴍᴀ ᴅᴏ ʟɪᴍɪᴛᴇ ᴅᴇ {max} ʙʟᴏᴄᴋѕ (ɴᴜᴋᴇ.ᴍᴀx-ʀᴀᴅɪᴜѕ
+      ɪɴ config.yml).'
+    confirm: '&eᴜᴍᴀ ʟɪᴍᴘᴇᴢᴀ ᴄᴏᴍ ʀᴀɪᴏ {radius} ʀᴇᴍᴏᴠᴇ ᴍᴜɪᴛᴀѕ ᴇɴᴛɪᴅᴀᴅᴇѕ. ᴇxᴇᴄᴜᴛᴇ &c{command}
+      &eᴘᴀʀᴀ ᴄonᴛɪɴᴜᴀʀ.'
+  
+  bossbar:
+    enabled: '&fᴍᴇᴅɪᴅᴏʀ ᴅᴇ ᴅᴇѕᴇᴍᴘᴇɴʜᴏ BossBar &lᴀᴛɪᴠᴀᴅᴏ&f.'
+    disabled: '&fᴍᴇᴅɪᴅᴏʀ ᴅᴇ ᴅᴇѕᴇᴍᴘᴇɴʜᴏ BossBar &lᴅᴇѕᴀᴛɪᴠᴀᴅᴏ&f.'
+    feature-disabled: '&cᴛʜᴇ ᴍᴇᴅɪᴅᴏʀ ᴅᴇ ᴅᴇѕᴇᴍᴘᴇɴʜᴏ BossBar ᴇѕᴛá ᴅᴇѕᴀᴛɪᴠᴀᴅᴏ ᴇᴍ config.yml
+      (ʙᴏѕѕʙᴀʀ-ᴘᴇʀꜰᴏʀᴍᴀɴᴄᴇ-ᴍᴇᴛᴇʀ.ᴇɴᴀʙʟᴇᴅ).'
+  
+  timerules:
+    status: '&eʀᴇɢʀᴀѕ ᴅᴇ ʜᴏʀáʀɪᴏ: {state}&e, ᴇᴠᴇɴᴛ ᴍᴏᴅᴇ: {event}'
+    rules: '&7ᴅɪᴀ: ɪᴛᴇᴍѕ {dia_items}&7, ᴇɴᴛɪᴅᴀᴅᴇѕ {dia_entidades}&7 | ɴãᴏɪᴛᴇ: ɪᴛᴇᴍѕ
+      {night_items}&7, ᴇɴᴛɪᴅᴀᴅᴇѕ {night_entidades}&7 | ᴇᴠᴇɴᴛᴏ: ɪᴛᴇᴍѕ {event_items}&7,
+      ᴇɴᴛɪᴅᴀᴅᴇѕ {event_entidades}'
+    set: '&fᴀѕ ʀᴇɢʀᴀѕ ᴅᴇ ʜᴏʀáʀɪᴏ ᴀɢᴏʀᴀ ᴇѕᴛãᴏ {state}&f.'
+    event-set: '&fᴏ ᴍᴏᴅᴏ ᴅᴇ ᴇᴠᴇɴᴛᴏ ᴅᴀѕ ʀᴇɢʀᴀѕ ᴅᴇ ʜᴏʀáʀɪᴏ ᴀɢᴏʀᴀ ᴇѕᴛá {state}&f.'
+  
+  worldprdeiles:
+    status: '&eᴘᴇʀꜰɪѕ ᴘᴏʀ ᴍᴜɴᴅᴏ: {state}'
+    usage: '&7ᴜѕᴏ: /clearlag ᴡᴏʀʟᴅᴘʀᴅᴇɪʟᴇѕ <on|ᴅᴇꜰ|status> | /clearlag ᴡᴏʀʟᴅᴘʀᴅᴇɪʟᴇѕ
+      ᴡᴏʀʟᴅ <ᴡᴏʀʟᴅ> <on|ᴅᴇꜰ|status>'
+    set: '&fᴏѕ ᴘᴇʀꜰɪѕ ᴘᴏʀ ᴍᴜɴᴅᴏ ᴀɢᴏʀᴀ ᴇѕᴛãᴏ {state}&f.'
+    world-none: '&eᴍᴜɴᴅᴏ &6{world} &eᴀɪɴᴅᴀ ɴãᴏ ᴘᴏѕѕᴜɪ ᴜᴍ ᴘᴇʀꜰɪʟ. &7/clearlag ᴡᴏʀʟᴅᴘʀᴅᴇɪʟᴇѕ
+      ᴡᴏʀʟᴅ {world} on &eᴄʀɪᴀ ᴜᴍ.'
+    world-status: '&eᴘᴇʀꜰɪʟ &6{world}&e: {state}&e, ɪɴᴛᴇʀᴠᴀʟᴏ {intervalo}ѕ'
+    world-set: '&fᴏ ᴘᴇʀꜰɪʟ ᴅᴏ ᴍᴜɴᴅᴏ &6{world} &fɪѕ now {state}&f.'
+    bad-name: '&cᴛʜᴇ ᴡᴏʀʟᴅ ɴᴀᴍᴇ ''{world}'' ᴄonᴛéᴍ ᴜᴍ ᴘonᴛᴏ ᴇ ɴãᴏ ᴘᴏᴅᴇ ѕᴇʀ ѕᴀʟᴠᴏ ᴄᴏᴍᴏ
+      ᴄʜᴀᴠᴇ ᴅᴇ ᴘᴇʀꜰɪʟ. ᴀᴅɪᴄɪonᴇ-ᴏ ᴍᴀɴᴜᴀʟᴍᴇɴᴛᴇ ᴇᴍ config.yml.'
+  
+  snapshot:
+    success: '&fʀᴇɢɪѕᴛʀᴏ ᴅᴇ ᴅᴇѕᴇᴍᴘᴇɴʜᴏ ᴄʀɪᴀᴅᴏ ᴇ ѕᴀʟᴠᴏ!'
+  
+  validate:
+    ok: '&fᴀ ᴠᴀʟɪᴅᴀçãᴏ ᴅᴀ ᴄonꜰɪɢᴜʀᴀçãᴏ ꜰᴏɪ ᴄonᴄʟᴜíᴅᴀ. ɴᴇɴʜᴜᴍ ᴘʀᴏʙʟᴇᴍᴀ ᴇɴᴄonᴛʀᴀᴅᴏ.'
+    found: '&eᴀ ᴠᴀʟɪᴅᴀçãᴏ ᴅᴀ ᴄonꜰɪɢᴜʀᴀçãᴏ ᴇɴᴄonᴛʀᴏᴜ &c{count} &eᴘʀᴏʙʟᴇᴍᴀ(ѕ).'
+    console: '&7ᴏѕ ᴅᴇᴛᴀʟʜᴇѕ ᴄᴏᴍᴘʟᴇᴛᴏѕ ᴛᴀᴍʙéᴍ ꜰᴏʀᴀᴍ ᴇɴᴠɪᴀᴅᴏѕ ᴀᴏ ᴄonѕᴏʟᴇ/log ᴅᴏ ѕᴇʀᴠɪᴅᴏʀ.'
+  killmobs:
+    success: '&aKilled {count} mobs of type {type}.'
+  worldprofiles:
+    status: '&ePer-world profiles: {state}'
+    usage: '&7Usage: /clearlag worldprofiles <on|off|status> | /clearlag worldprofiles
+      world <world> <on|off|status>'
+    set: '&aPer-world profiles are now {state}&a.'
+    world-none: '&eWorld &6{world} &ehas no profile yet. &7/clearlag worldprofiles
+      world {world} on &ecreates one.'
+    world-status: '&eProfile &6{world}&e: {state}&e, interval {interval}s'
+    world-set: '&aWorld profile for &6{world} &ais now {state}&a.'
+    bad-name: '&cThe world name ''{world}'' contains a dot and cannot be stored as
+      a profile key. Add it by hand in config.yml.'
+
+
+autoclear:
+  countdown: '&6ɪᴛᴇɴѕ ᴇ ᴇɴᴛɪᴅᴀᴅᴇѕ ѕᴇʀãᴏ ʀᴇᴍᴏᴠɪᴅᴏѕ ᴇᴍ &c{time}&6!'
+  success: '&f{count} ᴇɴᴛɪᴅᴀᴅᴇѕ ꜰᴏʀᴀᴍ ʀᴇᴍᴏᴠɪᴅᴀѕ!'
+
+warnings:
+  tps: '&c&#67D20B&l[&#5EC90C&lʟ&#55C00C&lɪ&#4CB70D&lx&#44AE0D&lᴇ&#3BA50E&lɪ&#329C0E&lʀ&#29930F&lᴏ&#208A0F&l]
+    ᴏ TPS ᴅᴏ ѕᴇʀᴠɪᴅᴏʀ ᴄᴀɪᴜ ᴘᴀʀᴀ &e{tps}&c! ᴏ ᴅᴇѕᴇᴍᴘᴇɴʜᴏ ᴇѕᴛá ᴄʀíᴛɪᴄᴏ!'
+  fast-clock: '&cᴜᴍ ᴄɪʀᴄᴜɪᴛᴏ ʀáᴘɪᴅᴏ ᴅᴇ ʀᴇᴅѕᴛonᴇ ꜰᴏɪ ᴅᴇᴛᴇᴄᴛᴀᴅᴏ ɴᴏ ѕᴇᴜ ᴄʜᴜɴᴋ ({x}, {z})
+    ᴇ ꜰᴏɪ ᴅᴇѕᴀᴛɪᴠᴀᴅᴏ ᴛᴇᴍᴘᴏʀᴀʀɪᴀᴍᴇɴᴛᴇ ᴘᴀʀᴀ ᴇᴠɪᴛᴀʀ ʟᴀɢ.'
+
+update:
+  header: '&6========================================'
+  outdated: '&eᴏ ClearLag ᴇѕᴛá ᴅᴇѕᴀᴛᴜᴀʟɪᴢᴀᴅᴏ!'
+  current-version: '&eѕᴜᴀ ᴠᴇʀѕãᴏ: &c{current}'
+  new-version: '&eᴠᴇʀѕãᴏ ᴍᴀɪѕ ʀᴇᴄᴇɴᴛᴇ: &f{new}'
+  download: '&eʙᴀɪxᴇ ᴀ ɴᴏᴠᴀ ᴠᴇʀѕãᴏ ᴀǫᴜɪ: &b{url}'
+
+papi:
+  disabled: ᴅᴇѕᴀᴛɪᴠᴀᴅᴏ
+  active: ᴀᴛɪᴠᴏ
+
+# --- Spark Perfilr (/clearlag prdeile) ---
+prdeiler:
+  disabled: '&cᴏ ᴘʀᴅᴇɪʟᴇʀ ᴇѕᴛá ᴅᴇѕᴀᴛɪᴠᴀᴅᴏ ᴇᴍ config.yml.'
+  spark-missing: '&cᴏ ᴘʟᴜɢɪɴ Spark ɴãᴏ ꜰᴏɪ ᴇɴᴄonᴛʀᴀᴅᴏ! ɪɴѕᴛᴀʟᴇ ᴏ Spark ᴘᴀʀᴀ ᴜѕᴀʀ ᴇѕᴛᴇ
+    ʀᴇᴄᴜʀѕᴏ.'
+  already-running: '&eᴜᴍᴀ ᴀɴáʟɪѕᴇ ᴅᴏ ᴘʀᴅᴇɪʟᴇʀ ᴊá ᴇѕᴛá ᴇᴍ ᴀɴᴅᴀᴍᴇɴᴛᴏ. ᴀɢᴜᴀʀᴅᴇ ᴛᴇʀᴍɪɴᴀʀ.'
+  started: '&fᴘᴇʀꜰɪʟʀ ɪɴɪᴄɪᴀᴅᴏ! ᴏ ʟɪɴᴋ ᴅᴏ ʀᴇѕᴜʟᴛᴀᴅᴏ ѕᴇʀá ᴇɴᴠɪᴀᴅᴏ ᴀǫᴜɪ ᴇᴍ ᴄᴇʀᴄᴀ ᴅᴇ
+    60 ѕᴇɢᴜɴᴅᴏѕ...'
+  finished: '&fᴘᴇʀꜰɪʟʀ ᴄonᴄʟᴜíᴅᴏ! ᴠᴇᴊᴀ ᴏ ʀᴇʟᴀᴛóʀɪᴏ ᴀǫᴜɪ: &b{url}'
+
+# Limiter Messages
+tile-entity-limit-reached: '&cᴏ ʟɪᴍɪᴛᴇ ᴅᴇ ᴇɴᴛɪᴅᴀᴅᴇѕ ᴅᴇ ʙʟᴏᴄᴏ ᴅᴇѕᴛᴇ ᴄʜᴜɴᴋ ꜰᴏɪ ᴀᴛɪɴɢɪᴅᴏ!'
+tile-entity-global-limit-reached: '&cᴏ ʟɪᴍɪᴛᴇ ɢʟᴏʙᴀʟ ᴅᴇ ᴇɴᴛɪᴅᴀᴅᴇѕ ᴅᴇ ʙʟᴏᴄᴏ ꜰᴏɪ ᴀᴛɪɴɢɪᴅᴏ!'
+breeding-limit-reached: '&cᴏ ʟɪᴍɪᴛᴇ ᴅᴇ ʀᴇᴘʀᴏᴅᴜçãᴏ ᴅᴇѕᴛᴇ ᴄʜᴜɴᴋ ꜰᴏɪ ᴀᴛɪɴɢɪᴅᴏ! (ʟɪᴍɪᴛᴇ:
+  {limit})'
+breeding-global-limit-reached: '&cᴏ ʟɪᴍɪᴛᴇ ɢʟᴏʙᴀʟ ᴅᴇ ʀᴇᴘʀᴏᴅᴜçãᴏ ꜰᴏɪ ᴀᴛɪɴɢɪᴅᴏ! (ʟɪᴍɪᴛᴇ:
+  {limit})'
+piston-limit-reached: '&c&#67D20B&l[&#5EC90C&lʟ&#55C00C&lɪ&#4CB70D&lx&#44AE0D&lᴇ&#3BA50E&lɪ&#329C0E&lʀ&#29930F&lᴏ&#208A0F&l]
+  ᴀ ᴀᴛɪᴠɪᴅᴀᴅᴇ ᴅᴇ ᴘɪѕᴛõᴇѕ ɴᴇѕᴛᴇ ᴄʜᴜɴᴋ ꜰᴏɪ ʙʟᴏǫᴜᴇᴀᴅᴀ ᴘᴏʀ {time} ѕᴇɢᴜɴᴅᴏѕ ᴅᴇᴠɪᴅᴏ ᴀᴏ ᴇxᴄᴇѕѕᴏ
+  ᴅᴇ ᴀᴛɪᴠɪᴅᴀᴅᴇ!'
+item-frame-limit-reached: '&cᴏ ʟɪᴍɪᴛᴇ ᴅᴇ ᴍᴏʟᴅᴜʀᴀѕ ᴅᴇѕᴛᴇ ᴄʜᴜɴᴋ ꜰᴏɪ ᴀᴛɪɴɢɪᴅᴏ!'
+
+# Dispenser/Dropper Spam-Limiter Messages
+dispenser-limiter:
+  blocked: '&c&#67D20B&l[&#5EC90C&lʟ&#55C00C&lɪ&#4CB70D&lx&#44AE0D&lᴇ&#3BA50E&lɪ&#329C0E&lʀ&#29930F&lᴏ&#208A0F&l]
+    ᴜᴍ ᴇᴊᴇᴛᴏʀ/soltador ᴇᴍ {x}, {y}, {z} ꜰᴏɪ ʙʟᴏǫᴜᴇᴀᴅᴏ ᴘᴏʀ {time}ѕ (ʟɪᴍɪᴛᴇ ᴅᴇ ѕᴘᴀᴍ
+    ᴇxᴄᴇᴅɪᴅᴏ).'
+
+# Packet Rate Limiter Messages
+anti-crash:
+  alert: '&7ᴀɴᴛɪ-ᴄʀᴀѕʜ: &f{count}&7 ɪᴛᴇᴍ(ɴѕ) ᴀᴄɪᴍᴀ ᴅᴏ ᴛᴀᴍᴀɴʜᴏ ᴘᴇʀᴍɪᴛɪᴅᴏ; úʟᴛɪᴍᴏ: &f{type}&7
+    ({reasons})'
+
+packet-limiter:
+  admin-warn: '&c&#67D20B&l[&#5EC90C&lʟ&#55C00C&lɪ&#4CB70D&lx&#44AE0D&lᴇ&#3BA50E&lɪ&#329C0E&lʀ&#29930F&lᴏ&#208A0F&l]
+    &e{player} &7ɪѕ ѕᴇɴᴅɪɴɢ ᴛᴏᴏ ᴍᴀɴʏ ᴘᴀᴄᴋᴇᴛѕ! (&e{packets}&7/&e{max}&7 ᴘᴘѕ, ᴠɪᴏʟᴀᴛɪonѕ:
+    &e{violations}&7)'
+  player-warn: '&c&#67D20B&l[&#5EC90C&lʟ&#55C00C&lɪ&#4CB70D&lx&#44AE0D&lᴇ&#3BA50E&lɪ&#329C0E&lʀ&#29930F&lᴏ&#208A0F&l]
+    ᴠᴏᴄê ᴇѕᴛá ᴇɴᴠɪᴀɴᴅᴏ ᴘᴀᴄᴏᴛᴇѕ ᴅᴇᴍᴀɪѕ! ᴅɪᴍɪɴᴜᴀ ᴀ ᴠᴇʟᴏᴄɪᴅᴀᴅᴇ.'
+  player-block: '&c&#67D20B&l[&#5EC90C&lʟ&#55C00C&lɪ&#4CB70D&lx&#44AE0D&lᴇ&#3BA50E&lɪ&#329C0E&lʀ&#29930F&lᴏ&#208A0F&l]
+    ѕᴇᴜѕ ᴘᴀᴄᴏᴛᴇѕ ᴇѕᴛãᴏ ѕᴇɴᴅᴏ ʙʟᴏǫᴜᴇᴀᴅᴏѕ ᴘᴏʀ {time} ѕᴇɢᴜɴᴅᴏѕ ᴅᴇᴠɪᴅᴏ à ᴛᴀxᴀ ᴇxᴄᴇѕѕɪᴠᴀ
+    ᴅᴇ ᴘᴀᴄᴏᴛᴇѕ!'
+  player-kick: '&cʏᴏᴜ ᴀʀᴇ ѕᴇɴᴅɪɴɢ ᴛᴏᴏ ᴍᴀɴʏ ᴘᴀᴄᴋᴇᴛѕ!\n&7ᴅᴇѕᴀᴛɪᴠᴇ ᴄʟɪᴇɴᴛᴇѕ ᴅᴇ ᴛʀᴀᴘᴀçᴀ
+    ᴏᴜ ᴍáǫᴜɪɴᴀѕ ᴅᴇ ʟᴀɢ.'
+  admin-kick: '&c&#67D20B&l[&#5EC90C&lʟ&#55C00C&lɪ&#4CB70D&lx&#44AE0D&lᴇ&#3BA50E&lɪ&#329C0E&lʀ&#29930F&lᴏ&#208A0F&l]
+    &e{player} &cꜰᴏɪ ᴇxᴘᴜʟѕᴏ ᴘᴏʀ ѕᴘᴀᴍ ᴅᴇ ᴘᴀᴄᴏᴛᴇѕ!'
+
+# --- /clearlag gui ---
+# Item texts are lists: the first line is the item name, the rest is the lore.
+gui:
+  title-main: '&8ClearLag++ ᴘᴀɪɴᴇʟ'
+  title-worlds: '&8ClearLag++ ᴍᴜɴᴅᴏѕ'
+  title-chunks: '&8ClearLag++ ᴄʜᴜɴᴋѕ ᴄᴏᴍ ᴍᴀɪѕ ʟᴀɢ'
+  title-modules: '&8ClearLag++ ᴍóᴅᴜʟᴏѕ'
+  close:
+  - '&cꜰᴇᴄʜᴀʀ'
+  back:
+  - '&eᴠᴏʟᴛᴀʀ'
+  refresh:
+  - '&eᴀᴛᴜᴀʟɪᴢᴀʀ'
+  - '&7ᴀɴᴀʟɪѕᴀʀ ᴏѕ ᴄʜᴜɴᴋѕ ɴᴏᴠᴀᴍᴇɴᴛᴇ.'
+  merge-xp-done: '&fᴍᴇѕᴄʟᴀᴅᴀѕ &e{count} &fᴏʀʙᴇѕ ᴅᴇ ᴇxᴘᴇʀɪêɴᴄɪᴀ.'
+  main:
+    tps:
+    - '{color}TPS: {value}'
+    - '&7ᴛɪᴄᴋѕ ᴘᴏʀ ѕᴇɢᴜɴᴅᴏ (ᴀʟᴠᴏ: 20).'
+    mspt:
+    - '{color}MSPT: {value} ᴍѕ'
+    - '&7ᴛᴇᴍᴘᴏ ᴇѕᴛɪᴍᴀᴅᴏ ᴘᴏʀ ᴛɪᴄᴋ (ʟɪᴍɪᴛᴇ: 50 ᴍѕ).'
+    cpu:
+    - '{color}CPU: {value}'
+    - '&7ᴜѕᴏ ᴅᴀ CPU ᴘᴇʟᴏ ᴘʀᴏᴄᴇѕѕᴏ.'
+    ram:
+    - '{color}RAM: {used} / {max} ᴍʙ'
+    - '&7{percent}% ᴅᴏ ʜᴇᴀᴘ ᴍáxɪᴍᴏ ᴇѕᴛá ᴇᴍ ᴜѕᴏ.'
+    players:
+    - '&bᴊᴏɢᴀᴅᴏʀᴇѕ: {value}/{max}'
+    chunks:
+    - '&bᴄʜᴜɴᴋѕ ᴄᴀʀʀᴇɢᴀᴅᴏѕ: {value}'
+    next-clear:
+    - '&eᴘʀóxɪᴍᴀ ʟɪᴍᴘᴇᴢᴀ ᴀᴜᴛᴏᴍáᴛɪᴄᴀ: &f{value}'
+    - '&7ᴄʟɪǫᴜᴇ ᴘᴀʀᴀ ᴇɴᴠɪᴀʀ ɴᴏ ᴄʜᴀᴛ.'
+    next-clear-def: '&cᴅᴇꜰ'
+    entidades:
+    - '&bᴇɴᴛɪᴅᴀᴅᴇѕ: {value}'
+    - '&7ᴛᴜᴅᴏ, ᴇxᴄᴇᴛᴏ ᴊᴏɢᴀᴅᴏʀᴇѕ.'
+    itens:
+    - '&bɪᴛᴇɴѕ ᴅʀᴏᴘᴀᴅᴏѕ: {value}'
+    criaturas:
+    - '&bᴄʀɪᴀᴛᴜʀᴀѕ: {value}'
+    xp-orbs:
+    - '&bᴏʀʙᴇѕ ᴅᴇ XP: {value}'
+    worlds:
+    - '&dᴍᴜɴᴅᴏѕ ({value})'
+    - '&7ᴇɴᴛɪᴅᴀᴅᴇѕ, ɪᴛᴇɴѕ ᴇ ᴄʜᴜɴᴋѕ ᴘᴏʀ ᴍᴜɴᴅᴏ.'
+    top-chunks:
+    - '&dʟᴀɢɢɪᴇѕᴛ ᴄʜᴜɴᴋѕ'
+    - '&7ᴄʜᴜɴᴋѕ ᴄᴏᴍ ᴍᴀɪѕ ᴇɴᴛɪᴅᴀᴅᴇѕ.'
+    - '&7ᴄʟɪǫᴜᴇ ᴇᴍ ᴜᴍ ᴄʜᴜɴᴋ ᴘᴀʀᴀ ѕᴇ ᴛᴇʟᴇᴘᴏʀᴛᴀʀ ᴀᴛé ᴇʟᴇ.'
+    clear-itens:
+    - '&6ʟɪᴍᴘᴀʀ ɪᴛᴇɴѕ'
+    - '&7ᴄʟɪǫᴜᴇ ᴇѕǫᴜᴇʀᴅᴏ: ʀᴇᴍᴏᴠᴇ ɪᴛᴇɴѕ ᴅʀᴏᴘᴀᴅᴏѕ.'
+    - '&7ᴄʟɪǫᴜᴇ ᴅɪʀᴇɪᴛᴏ: ᴀᴘᴇɴᴀѕ ᴘʀéᴠɪᴀ.'
+    clear-entidades:
+    - '&6ʟɪᴍᴘᴀʀ ᴇɴᴛɪᴅᴀᴅᴇѕ'
+    - '&7ᴄʟɪǫᴜᴇ ᴇѕǫᴜᴇʀᴅᴏ: ʀᴇᴍᴏᴠᴇ ᴇɴᴛɪᴅᴀᴅᴇѕ.'
+    - '&7ᴄʟɪǫᴜᴇ ᴅɪʀᴇɪᴛᴏ: ᴀᴘᴇɴᴀѕ ᴘʀéᴠɪᴀ.'
+    clear-all:
+    - '&cʟɪᴍᴘᴀʀ ᴛᴜᴅᴏ'
+    - '&7ᴄʟɪǫᴜᴇ ᴇѕǫᴜᴇʀᴅᴏ: ʀᴇᴍᴏᴠᴇ ɪᴛᴇɴѕ ᴇ ᴇɴᴛɪᴅᴀᴅᴇѕ.'
+    - '&7ᴄʟɪǫᴜᴇ ᴅɪʀᴇɪᴛᴏ: ᴀᴘᴇɴᴀѕ ᴘʀéᴠɪᴀ.'
+    kill-hostile:
+    - '&cᴇʟɪᴍɪɴᴀʀ ᴄʀɪᴀᴛᴜʀᴀѕ ʜᴏѕᴛɪѕ'
+    - '&7ɪɢᴜᴀʟ ᴀ /clearlag ᴋɪʟʟᴍᴏʙѕ ᴇᴠɪʟ.'
+    merge-xp:
+    - '&fᴊᴜɴᴛᴀʀ ᴏʀʙᴇѕ ᴅᴇ XP ᴀɢᴏʀᴀ'
+    - '&7ᴊᴜɴᴛᴀ ᴏʀʙᴇѕ ᴅᴇ ᴇxᴘᴇʀɪêɴᴄɪᴀ ᴘʀóxɪᴍᴏѕ.'
+    - '&7ʀᴇǫᴜᴇʀ optimizations.xp-orb-merge.'
+    snapshot:
+    - '&eʀᴇɢɪѕᴛʀᴏ ᴅᴇ ʟᴀɢ'
+    - '&7ѕᴀʟᴠᴀ ᴏ ᴇѕᴛᴀᴅᴏ ᴀᴛᴜᴀʟ ᴇᴍ ᴜᴍ ᴀʀǫᴜɪᴠᴏ.'
+    bossbar:
+    - '&eᴘᴇʀꜰᴏʀᴍᴀɴᴄᴇ ʙᴏѕѕ ʙᴀʀ'
+    - '&7ᴀᴛɪᴠᴇ ᴏᴜ ᴅᴇѕᴀᴛɪᴠᴇ ᴘᴀʀᴀ ᴠᴏᴄê.'
+    modules:
+    - '&fᴍóᴅᴜʟᴏѕ'
+    - '&7ᴀᴛɪᴠᴀ ᴇ ᴅᴇѕᴀᴛɪᴠᴀ ʀᴇᴄᴜʀѕᴏѕ.'
+    - '&7ᴀѕ ᴀʟᴛᴇʀᴀçõᴇѕ ѕãᴏ ѕᴀʟᴠᴀѕ ᴇᴍ config.yml.'
+    history:
+    - '&eʜɪѕᴛóʀɪᴄᴏ ᴅᴇ ᴅᴇѕᴇᴍᴘᴇɴʜᴏ'
+    - '&7ᴍᴏѕᴛʀᴀ ᴀѕ úʟᴛɪᴍᴀѕ 24 ʜᴏʀᴀѕ ɴᴏ ᴄʜᴀᴛ.'
+    web:
+    - '&bᴘᴀɪɴᴇʟ ᴡᴇʙ'
+    - '&7ᴏʙᴛᴇɴʜᴀ ᴏ ʟɪɴᴋ ᴅᴏ ᴘᴀɪɴᴇʟ ɴᴏ ɴᴀᴠᴇɢᴀᴅᴏʀ.'
+    reload:
+    - '&eʀᴇᴄᴀʀʀᴇɢᴀʀ ᴄonꜰɪɢᴜʀᴀçãᴏ'
+    next-clear-off: '&coff'
+    entities:
+    - '&bEntities: {value}'
+    - '&7Everything except players.'
+    items:
+    - '&bDropped items: {value}'
+    mobs:
+    - '&bMobs: {value}'
+    clear-items:
+    - '&6Clear items'
+    - '&7Left-click: remove dropped items.'
+    - '&7Right-click: preview only.'
+    clear-entities:
+    - '&6Clear entities'
+    - '&7Left-click: remove entities.'
+    - '&7Right-click: preview only.'
+  worlds:
+    entry:
+    - '&f{world} &7({environment})'
+    - '&7ᴇɴᴛɪᴅᴀᴅᴇѕ: &f{entidades}'
+    - '&7ɪᴛᴇᴍѕ: &f{items}'
+    - '&7ᴄʀɪᴀᴛᴜʀᴀѕ: &f{mobs}'
+    - '&7ᴏʀʙᴇѕ ᴅᴇ XP: &f{orbs}'
+    - '&7ᴄʜᴜɴᴋѕ ᴄᴀʀʀᴇɢᴀᴅᴏѕ: &f{chunks}'
+    - '&7ᴊᴏɢᴀᴅᴏʀᴇѕ: &f{players}'
+  chunks:
+    entry:
+    - '&e#{rank} &f{world} &7[{x}, {z}]'
+    - '&7ᴇɴᴛɪᴅᴀᴅᴇѕ: &f{entidades}'
+    - '&7ɪᴛᴇᴍѕ: &f{items}'
+    - '&7ᴄʀɪᴀᴛᴜʀᴀѕ: &f{mobs}'
+    - ''
+    - '&eᴄʟɪǫᴜᴇ ᴘᴀʀᴀ ѕᴇ ᴛᴇʟᴇᴘᴏʀᴛᴀʀ.'
+    empty:
+    - '&fɴãᴏ ʜá ᴇɴᴛɪᴅᴀᴅᴇѕ ᴇᴍ ɴᴇɴʜᴜᴍ ᴄʜᴜɴᴋ ᴄᴀʀʀᴇɢᴀᴅᴏ.'
+    world-gone: '&cᴍᴜɴᴅᴏ {world} ɴãᴏ ᴇѕᴛá ᴍᴀɪѕ ᴄᴀʀʀᴇɢᴀᴅᴏ.'
+    teleported: '&fᴛᴇʟᴇᴘᴏʀᴛᴀᴅᴏ ᴘᴀʀᴀ ᴏ ᴄʜᴜɴᴋ &e{x}, {z} &fɪɴ &e{world}&f.'
+    no-safe-spot: '&cɴᴇɴʜᴜᴍ ʟᴏᴄᴀʟ ѕᴇɢᴜʀᴏ ᴘᴀʀᴀ ꜰɪᴄᴀʀ ꜰᴏɪ ᴇɴᴄonᴛʀᴀᴅᴏ ɴᴏ ᴄʜᴜɴᴋ &e{x},
+      {z} &cᴅᴇ &e{world}&c (ᴀᴘᴇɴᴀѕ ʟᴀᴠᴀ ᴏᴜ ᴇѕᴘᴀçᴏ ᴀʙᴇʀᴛᴏ).'
+  modules:
+    entry-on:
+    - '&f{module}: ᴏɴ'
+    - '&8{path}'
+    - ''
+    - '&7ᴄʟɪǫᴜᴇ ᴘᴀʀᴀ ᴅᴇѕᴀᴛɪᴠᴀʀ.'
+    entry-def:
+    - '&c{module}: ᴏꜰꜰ'
+    - '&8{path}'
+    - ''
+    - '&7ᴄʟɪǫᴜᴇ ᴘᴀʀᴀ ᴀᴛɪᴠᴀʀ.'
+    enabled: '&f{module} ᴀᴛɪᴠᴀᴅᴏ.'
+    disabled: '&c{module} ᴅᴇѕᴀᴛɪᴠᴀᴅᴏ.'
+    entry-off:
+    - '&c{module}: OFF'
+    - '&8{path}'
+    - ''
+    - '&7Click to switch on.'
+  module-names:
+    auto-clear: ʟɪᴍᴘᴇᴢᴀ ᴀᴜᴛᴏᴍáᴛɪᴄᴀ
+    skip-if-empty: ᴘᴜʟᴀʀ ѕᴇ ᴠᴀᴢɪᴏ
+    item-merge: ᴊᴜɴçãᴏ ᴅᴇ ɪᴛᴇɴѕ
+    xp-orb-merge: ᴊᴜɴçãᴏ ᴅᴇ ᴏʀʙᴇѕ ᴅᴇ XP
+    mob-stacking: ᴀɢʀᴜᴘᴀᴍᴇɴᴛᴏ ᴅᴇ ᴄʀɪᴀᴛᴜʀᴀѕ
+    ai-optimization: ᴏᴛɪᴍɪᴢᴀçãᴏ ᴅᴇ ɪᴀ
+    villager-optimization: ʟɪᴍɪᴛᴀçãᴏ ᴅᴀ ɪᴀ ᴅᴏѕ ᴀʟᴅᴇõᴇѕ
+    mob-spawn-limiter: ʟɪᴍɪᴛᴇ ᴅᴇ ѕᴜʀɢɪᴍᴇɴᴛᴏ ᴅᴇ ᴄʀɪᴀᴛᴜʀᴀѕ
+    projectile-limiter: ʟɪᴍɪᴛᴇ ᴅᴇ ᴘʀᴏᴊéᴛᴇɪѕ
+    fast-clock-detector: ᴅᴇᴛᴇᴄᴛᴏʀ ᴅᴇ ᴄɪʀᴄᴜɪᴛᴏѕ ʀáᴘɪᴅᴏѕ
+    hopper-optimization: ᴏᴛɪᴍɪᴢᴀçãᴏ ᴅᴇ ꜰᴜɴɪѕ
+    farm-limiter: ʟɪᴍɪᴛᴇ ᴅᴇ ꜰᴀʀᴍѕ
+    auto-unload: ᴅᴇѕᴄᴀʀʀᴇɢᴀᴍᴇɴᴛᴏ ᴀᴜᴛᴏᴍáᴛɪᴄᴏ ᴅᴇ ᴄʜᴜɴᴋѕ
+    anti-crash-itens: ɪᴛᴇɴѕ ᴀɴᴛɪ-ᴄʀᴀѕʜ
+    lag-snapshots: ʀᴇɢɪѕᴛʀᴏѕ ᴅᴇ ʟᴀɢ
+    metrics-history: ʜɪѕᴛóʀɪᴄᴏ ᴅᴇ ᴍéᴛʀɪᴄᴀѕ
+    web-dashboard: ᴘᴀɪɴᴇʟ ᴡᴇʙ
+    anti-crash-items: Anti-Crash Items
+
+restart:
+  usage: '&cᴜѕᴏ: &e/clearlag ʀᴇѕᴛᴀʀᴛ <10ᴍ|1ʜ30ᴍ|04:30|now> [ʀᴇᴀѕon] &cᴏʀ &e/clearlag
+    ʀᴇѕᴛᴀʀᴛ <cancel|status>'
+  invalid-time: '&c''{value}'' ɪѕ ɴᴏᴛ ᴀ ᴛɪᴍᴇ. ᴇxᴀᴍᴘʟᴇѕ: &e90ѕ&c, &e10ᴍ&c, &e1ʜ30ᴍ&c,
+    &e04:30&c, &enow'
+  scheduled: '&c&lʀᴇɪɴíᴄɪᴏ ᴅᴏ ѕᴇʀᴠɪᴅᴏʀ &7ɪɴ &e{time}{reason}&7. &8(ʙʏ {player})'
+  countdown: '&c&lʀᴇɪɴíᴄɪᴏ ᴅᴏ ѕᴇʀᴠɪᴅᴏʀ &7ɪɴ &e{time}{reason}'
+  cancelled: '&fᴏ ʀᴇɪɴíᴄɪᴏ ᴅᴏ ѕᴇʀᴠɪᴅᴏʀ ꜰᴏɪ cancelᴀᴅᴏ. &8(ʙʏ {player})'
+  nothing-to-cancel: '&7ɴãᴏ ʜá ʀᴇɪɴíᴄɪᴏ ᴘᴇɴᴅᴇɴᴛᴇ.'
+  reason-format: ' &7- &f{reason}'
+  title: '&c&lʀᴇѕᴛᴀʀᴛ'
+  subtitle: '&7ɪɴ &e{time}'
+  actionbar: '&cʀᴇɪɴíᴄɪᴏ ᴅᴏ ѕᴇʀᴠɪᴅᴏʀ ɪɴ &e{time}'
+  bossbar: '&cʀᴇɪɴíᴄɪᴏ ᴅᴏ ѕᴇʀᴠɪᴅᴏʀ ɪɴ &e{time}'
+  kick: '&cᴛʜᴇ ѕᴇʀᴠᴇʀ ɪѕ ʀᴇѕᴛᴀʀᴛɪɴɢ.\n&7ᴇɴᴛʀᴇ ɴᴏᴠᴀᴍᴇɴᴛᴇ ᴇᴍ ᴜᴍ ᴍɪɴᴜᴛᴏ.\n&f{reason}'
+  status: '&eᴘʀóxɪᴍᴏ ʀᴇɪɴíᴄɪᴏ: &f{at} &7(ɪɴ {time}, {kind}){reason}'
+  status-none: '&7ɴᴇɴʜᴜᴍ ʀᴇɪɴíᴄɪᴏ ᴇѕᴛá ᴘʟᴀɴᴇᴊᴀᴅᴏ.'
+  status-next-auto: '&7ᴘʀóxɪᴍᴏ ʀᴇɪɴíᴄɪᴏ ᴀᴜᴛᴏᴍáᴛɪᴄᴏ ᴅᴇᴘᴏɪѕ ᴅᴇѕѕᴇ: &f{at}'
+  status-method: '&7ᴍéᴛᴏᴅᴏ: &f{method}'
+  kind-manual: ᴍᴀɴᴜᴀʟ
+  kind-auto: ᴀᴜᴛᴏᴍáᴛɪᴄᴏ
+  todia: ʜᴏᴊᴇ {time}
+  tomorrow: ᴀᴍᴀɴʜã {time}
+  today: today {time}
+profiler:
+  disabled: '&cThe profiler is disabled in config.yml.'
+  spark-missing: '&cThe Spark plugin is missing! Install Spark to use this feature.'
+  already-running: '&eA profiler run is already in progress. Please wait for it to
+    finish.'
+  started: '&aProfiler started! The result link will be posted here in about 60 seconds...'
+  finished: '&aProfiler finished! View the report here: &b{url}'

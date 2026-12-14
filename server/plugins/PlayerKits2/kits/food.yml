@@ -1,0 +1,75 @@
+cooldown: 3600
+display:
+  default:
+    id: GOLDEN_SHOVEL
+    name: '&x&f&8&f&c&0&0ᴋ&x&f&8&f&7&0&3ɪ&x&f&8&f&2&0&6ᴛ &x&f&7&e&9&0&cᴄ&x&f&7&e&4&0&eʟ&x&f&7&d&f&1&1ᴀ&x&f&6&d&a&1&4ɪ&x&f&6&d&5&1&7ᴍ'
+    amount: 1
+  cooldown:
+    id: COOKED_BEEF
+    name: '&c&lFood &cKit'
+    amount: 1
+    lore:
+    - '&fThis kit includes:'
+    - '&8- &7x5 Cooked Beef'
+    - '&8- &7x5 Cooked Chicken'
+    - ' '
+    - '&cYou need to wait &7%time%'
+    - '&cto claim this kit again.'
+one_time: false
+auto_armor: false
+permission_required: false
+clear_inventory: false
+save_original_items: false
+allow_placeholders_on_original_items: false
+items:
+  '1':
+    id: GOLDEN_SHOVEL
+    name: '&x&f&8&f&c&0&0ᴘ&x&f&8&f&6&0&3ᴀ &x&f&7&e&b&0&aᴄ&x&f&7&e&6&0&dʟ&x&f&7&e&0&1&0ᴀ&x&f&6&d&b&1&4ɪ&x&f&6&d&5&1&7ᴍ'
+    amount: 1
+    lore:
+    - '&fUtilize este item para criar e/ou'
+    - '&fajustar uma proteção no local.'
+    - ''
+    - '&x&3&b&8&2&f&6Como utilizar:'
+    - '&f✦ Clique em 2 pontos diagonais'
+    - '&fdistintos para selecionar a área.'
+    - ''
+    - '&x&3&b&8&2&f&6Exemplo:'
+    - '&x&f&f&f&f&0&0■ &7■ ■ ■ ■ ■ ■ ■'
+    - '&7■ ■ ■ ■ ■ ■ ■ ■'
+    - '&7■ ■ ■ ■ ■ ■ ■ ■'
+    - '&7■ ■ ■ ■ ■ ■ ■ ■'
+    - '&7■ ■ ■ ■ ■ ■ ■ ■'
+    - '&7■ ■ ■ ■ ■ ■ ■ ■'
+    - '&7■ ■ ■ ■ ■ ■ ■ &x&f&f&f&f&0&0■'
+    - ''
+    - '&x&f&f&f&f&0&0Clique em um bloco para utilizar.'
+    preview_slot: 0
+  '2':
+    id: STICK
+    name: '&x&f&8&f&c&0&0ᴠ&x&f&8&f&9&0&2ᴇ&x&f&8&f&6&0&3ʀ&x&f&8&f&4&0&5ɪ&x&f&7&f&1&0&7ꜰ&x&f&7&e&e&0&8ɪ&x&f&7&e&b&0&aᴄ&x&f&7&e&9&0&cᴀ&x&f&7&e&6&0&dʀ
+      &x&f&7&e&0&1&0ᴄ&x&f&6&d&d&1&2ʟ&x&f&6&d&b&1&4ᴀ&x&f&6&d&8&1&5ɪ&x&f&6&d&5&1&7ᴍ'
+    amount: 1
+    lore:
+    - '&fUtilize este item para consultar'
+    - '&finformações sobre um terreno.'
+    - ''
+    - '&x&3&b&8&2&f&6Como utilizar:'
+    - '&f✦ Segure o item na mão.'
+    - '&f✦ Clique no terreno desejado.'
+    - '&f✦ Confira as informações do claim,'
+    - '&fincluindo seu proprietário.'
+    - ''
+    - '&x&f&f&f&f&0&0Clique em um bloco para verificar.'
+    preview_slot: 1
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false
