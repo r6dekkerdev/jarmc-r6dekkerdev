@@ -5,7 +5,7 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-15T22:30:41.420Z",
- "uptimeSeconds": 2193,
+ "uptimeSeconds": 3097,
  "runId": "49663770454",
  "runner": "GitHub Actions 1000000183",
  "log": [
@@ -35,5 +35,5 @@
   "[22:32:04] [Folia Async Scheduler Thread #2/INFO]: Oraxen | Resourcepack uploaded to https://atlas.oraxen.com/pack.zip?id=e2fbf3defe349815be6a65fec275b6c0b0618482 in 1709ms.",
   "[22:32:05] [Craft Scheduler Thread - 7 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
  ],
- "updatedAt": "2026-12-15T23:07:14.471Z"
+ "updatedAt": "2026-12-15T23:22:18.805Z"
 }
