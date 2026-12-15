@@ -3,17 +3,12 @@
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
- "players": [
-  "PlayitProbe"
- ],
+ "players": [],
  "startedAt": "2026-12-15T00:28:25.484Z",
- "uptimeSeconds": 3714,
+ "uptimeSeconds": 4018,
  "runId": "49429301511",
  "runner": "GitHub Actions 1000000168",
  "log": [
-  "[00:29:42] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 20.62.207.2:27666, a different port than udp/19132",
-  "[00:29:43] [Thread-23/INFO]: --------------------",
-  "[00:29:43] [Thread-23/INFO]: [CoreProtect] Version 25.0 is now available.",
   "[00:29:43] [Thread-23/INFO]: [CoreProtect] Download: www.coreprotect.net/download/",
   "[00:29:43] [Thread-23/INFO]: --------------------",
   "[00:29:44] [Oraxen-PackWorker/INFO]: Oraxen | No broken models or textures were found in the resourcepack",
@@ -35,7 +30,10 @@
   "[01:30:11] [User Authenticator #1/INFO]: UUID of player PlayitProbe is 1d651340-3f9a-3ce8-b055-56be6a133443",
   "[01:30:12] [TAB Processing Thread/INFO]: [TAB] [WARN] Player PlayitProbe's group (none) is not in sorting list! Sorting list: owner,admin,mod,helper,builder,vip,default. Player will be sorted on the bottom.",
   "[01:30:12] [Server thread/INFO]: PlayitProbe joined the game",
-  "[01:30:12] [Server thread/INFO]: PlayitProbe[/127.43.136.195:56189] logged in with entity id 513 at ([lobby]0.0, 101.0, 0.0)"
+  "[01:30:12] [Server thread/INFO]: PlayitProbe[/127.43.136.195:56189] logged in with entity id 513 at ([lobby]0.0, 101.0, 0.0)",
+  "[01:30:32] [Server thread/INFO]: PlayitProbe lost connection: Disconnected",
+  "[01:30:32] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
+  "[01:30:32] [Server thread/INFO]: PlayitProbe left the game"
  ],
- "updatedAt": "2026-12-15T01:30:19.076Z"
+ "updatedAt": "2026-12-15T01:35:23.237Z"
 }
