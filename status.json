@@ -5,12 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-15T17:00:05.247Z",
- "uptimeSeconds": 96,
+ "uptimeSeconds": 400,
  "runId": "49596503367",
  "runner": "GitHub Actions 1000000179",
  "log": [
-  "[17:01:37] [Server thread/INFO]: [QuickShop-Hikari] Selected economy bridge: BuiltIn-VaultUnlocked",
-  "[17:01:37] [Server thread/INFO]: Done (84.834s)! For help, type \"help\"",
   "[17:01:37] [Server thread/INFO]: *************************************************************************************",
   "[17:01:37] [Server thread/INFO]: This is the first time you're starting this server.",
   "[17:01:37] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.",
@@ -33,7 +31,9 @@
   "[17:01:38] [Thread-23/INFO]: [CoreProtect] Download: www.coreprotect.net/download/",
   "[17:01:38] [Thread-23/INFO]: --------------------",
   "[17:01:39] [Oraxen-PackWorker/INFO]: Oraxen | No broken models or textures were found in the resourcepack",
-  "[17:01:39] [Folia Async Scheduler Thread #3/INFO]: Oraxen | Automatic upload of the resource pack is enabled, uploading..."
+  "[17:01:39] [Folia Async Scheduler Thread #3/INFO]: Oraxen | Automatic upload of the resource pack is enabled, uploading...",
+  "[17:01:41] [Folia Async Scheduler Thread #3/INFO]: Oraxen | Resourcepack uploaded to https://atlas.oraxen.com/pack.zip?id=43ba85937e36db20ea1ccbffd86ed0732d5556ea in 1576ms.",
+  "[17:01:42] [Craft Scheduler Thread - 6 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
  ],
- "updatedAt": "2026-12-15T17:01:41.305Z"
+ "updatedAt": "2026-12-15T17:06:45.588Z"
 }
