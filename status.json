@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-15T00:28:25.484Z",
- "uptimeSeconds": 6731,
+ "uptimeSeconds": 7283,
  "runId": "49429301511",
  "runner": "GitHub Actions 1000000168",
  "log": [
-  "[00:29:43] [Thread-23/INFO]: [CoreProtect] Download: www.coreprotect.net/download/",
   "[00:29:43] [Thread-23/INFO]: --------------------",
   "[00:29:44] [Oraxen-PackWorker/INFO]: Oraxen | No broken models or textures were found in the resourcepack",
   "[00:29:44] [Folia Async Scheduler Thread #2/INFO]: Oraxen | Automatic upload of the resource pack is enabled, uploading...",
@@ -33,7 +32,8 @@
   "[01:30:12] [Server thread/INFO]: PlayitProbe[/127.43.136.195:56189] logged in with entity id 513 at ([lobby]0.0, 101.0, 0.0)",
   "[01:30:32] [Server thread/INFO]: PlayitProbe lost connection: Disconnected",
   "[01:30:32] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
-  "[01:30:32] [Server thread/INFO]: PlayitProbe left the game"
+  "[01:30:32] [Server thread/INFO]: PlayitProbe left the game",
+  "[02:29:43] [Craft Scheduler Thread - 196 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-15T02:20:36.364Z"
+ "updatedAt": "2026-12-15T02:29:48.609Z"
 }
