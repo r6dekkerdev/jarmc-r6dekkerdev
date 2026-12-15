@@ -3,17 +3,12 @@
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
- "players": [
-  "PlayitProbe"
- ],
+ "players": [],
  "startedAt": "2026-12-15T11:29:32.190Z",
- "uptimeSeconds": 7939,
+ "uptimeSeconds": 8243,
  "runId": "49529687711",
  "runner": "GitHub Actions 1000000175",
  "log": [
-  "[11:30:52] [Server thread/INFO]: 0 placeholder hook(s) registered!",
-  "[11:30:52] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454",
-  "[11:30:52] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.13.0, you're on: 5.12.3",
   "[11:30:52] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 cannot reach [2606:4700:49::]:3478 from here, asking 162.159.207.0:3478 only",
   "[11:30:52] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 cannot reach [2001:4860:4864:5:8000::1]:19302 from here, asking 74.125.250.129:19302 only",
   "[11:30:52] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 128.85.147.186:56834, a different port than udp/19132",
@@ -35,7 +30,10 @@
   "[13:41:45] [Server thread/INFO]: PlayitProbe joined the game",
   "[13:41:45] [Server thread/INFO]: PlayitProbe[/127.43.136.195:48991] logged in with entity id 235 at ([world]0.0, 101.0, 0.0)",
   "[13:41:46] [Server thread/WARN]: [QuickShop-Hikari] Failed to load shop: 2;-53;67;-8;world: com.ghostchu.quickshop.shop.ContainerShop: Inventory is null",
-  "[13:41:46] [Server thread/WARN]: [QuickShop-Hikari] Unloading shops from memory, set `debug.delete-corrupt-shops` to true to delete corrupted shops."
+  "[13:41:46] [Server thread/WARN]: [QuickShop-Hikari] Unloading shops from memory, set `debug.delete-corrupt-shops` to true to delete corrupted shops.",
+  "[13:42:05] [Server thread/INFO]: PlayitProbe lost connection: Disconnected",
+  "[13:42:05] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
+  "[13:42:05] [Server thread/INFO]: PlayitProbe left the game"
  ],
- "updatedAt": "2026-12-15T13:41:51.508Z"
+ "updatedAt": "2026-12-15T13:46:55.615Z"
 }
