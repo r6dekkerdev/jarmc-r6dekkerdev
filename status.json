@@ -3,16 +3,14 @@
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
- "players": [],
+ "players": [
+  "PlayitProbe"
+ ],
  "startedAt": "2026-12-15T00:28:25.484Z",
- "uptimeSeconds": 3401,
+ "uptimeSeconds": 3714,
  "runId": "49429301511",
  "runner": "GitHub Actions 1000000168",
  "log": [
-  "[00:29:42] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.13.0, you're on: 5.12.3",
-  "[00:29:42] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 cannot reach [2606:4700:49::]:3478 from here, asking 162.159.207.0:3478 only",
-  "[00:29:42] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 cannot reach [2001:4860:4864:5:8000::1]:19302 from here, asking 74.125.250.129:19302 only",
-  "[00:29:42] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 20.62.207.2:27666, a different port than udp/19132",
   "[00:29:42] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 20.62.207.2:27666, a different port than udp/19132",
   "[00:29:43] [Thread-23/INFO]: --------------------",
   "[00:29:43] [Thread-23/INFO]: [CoreProtect] Version 25.0 is now available.",
@@ -33,7 +31,11 @@
   "[01:05:58] [Server thread/WARN]: [QuickShop-Hikari] Unloading shops from memory, set `debug.delete-corrupt-shops` to true to delete corrupted shops.",
   "[01:06:18] [Server thread/INFO]: PlayitProbe lost connection: Disconnected",
   "[01:06:18] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
-  "[01:06:18] [Server thread/INFO]: PlayitProbe left the game"
+  "[01:06:18] [Server thread/INFO]: PlayitProbe left the game",
+  "[01:30:11] [User Authenticator #1/INFO]: UUID of player PlayitProbe is 1d651340-3f9a-3ce8-b055-56be6a133443",
+  "[01:30:12] [TAB Processing Thread/INFO]: [TAB] [WARN] Player PlayitProbe's group (none) is not in sorting list! Sorting list: owner,admin,mod,helper,builder,vip,default. Player will be sorted on the bottom.",
+  "[01:30:12] [Server thread/INFO]: PlayitProbe joined the game",
+  "[01:30:12] [Server thread/INFO]: PlayitProbe[/127.43.136.195:56189] logged in with entity id 513 at ([lobby]0.0, 101.0, 0.0)"
  ],
- "updatedAt": "2026-12-15T01:25:06.956Z"
+ "updatedAt": "2026-12-15T01:30:19.076Z"
 }
