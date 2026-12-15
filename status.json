@@ -1,11 +1,11 @@
 {
- "state": "online",
+ "state": "offline",
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-15T00:28:25.484Z",
- "uptimeSeconds": 19000,
+ "uptimeSeconds": 19804,
  "runId": "49429301511",
  "runner": "GitHub Actions 1000000168",
  "log": [
@@ -35,5 +35,5 @@
   "[02:29:43] [Craft Scheduler Thread - 196 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
   "[04:29:43] [Craft Scheduler Thread - 387 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-15T05:45:05.605Z"
+ "updatedAt": "2026-12-15T05:58:29.125Z"
 }
