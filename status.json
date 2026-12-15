@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-15T11:29:32.190Z",
- "uptimeSeconds": 13670,
+ "uptimeSeconds": 14486,
  "runId": "49529687711",
  "runner": "GitHub Actions 1000000175",
  "log": [
-  "[11:30:52] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 cannot reach [2606:4700:49::]:3478 from here, asking 162.159.207.0:3478 only",
   "[11:30:52] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 cannot reach [2001:4860:4864:5:8000::1]:19302 from here, asking 74.125.250.129:19302 only",
   "[11:30:52] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 128.85.147.186:56834, a different port than udp/19132",
   "[11:30:52] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 128.85.147.186:56834, a different port than udp/19132",
@@ -33,7 +32,8 @@
   "[13:41:46] [Server thread/WARN]: [QuickShop-Hikari] Unloading shops from memory, set `debug.delete-corrupt-shops` to true to delete corrupted shops.",
   "[13:42:05] [Server thread/INFO]: PlayitProbe lost connection: Disconnected",
   "[13:42:05] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe",
-  "[13:42:05] [Server thread/INFO]: PlayitProbe left the game"
+  "[13:42:05] [Server thread/INFO]: PlayitProbe left the game",
+  "[15:30:53] [Craft Scheduler Thread - 623 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-15T15:17:21.904Z"
+ "updatedAt": "2026-12-15T15:30:58.241Z"
 }
