@@ -3,21 +3,14 @@
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
- "players": [],
+ "players": [
+  "PlayitProbe"
+ ],
  "startedAt": "2026-12-15T11:29:32.190Z",
- "uptimeSeconds": 7283,
+ "uptimeSeconds": 7939,
  "runId": "49529687711",
  "runner": "GitHub Actions 1000000175",
  "log": [
-  "[11:30:52] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.",
-  "[11:30:52] [Server thread/INFO]: View this and more helpful information here: https://docs.papermc.io/paper/next-steps",
-  "[11:30:52] [Server thread/INFO]: *************************************************************************************",
-  "[11:30:52] [Craft Scheduler Thread - 5 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
-  "[11:30:52] [Server thread/INFO]: [voicechat] Loading plugins",
-  "[11:30:52] [Server thread/INFO]: [voicechat] Loaded 0 plugin(s)",
-  "[11:30:52] [Server thread/INFO]: [voicechat] Initializing plugins",
-  "[11:30:52] [Server thread/INFO]: [voicechat] Initialized 0 plugin(s)",
-  "[11:30:52] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!",
   "[11:30:52] [Server thread/INFO]: 0 placeholder hook(s) registered!",
   "[11:30:52] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454",
   "[11:30:52] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.13.0, you're on: 5.12.3",
@@ -33,7 +26,16 @@
   "[11:30:54] [Folia Async Scheduler Thread #2/INFO]: Oraxen | Automatic upload of the resource pack is enabled, uploading...",
   "[11:30:55] [Folia Async Scheduler Thread #2/INFO]: Oraxen | Resourcepack uploaded to https://atlas.oraxen.com/pack.zip?id=514d368a16813967538efe2e19662b9300caa57b in 1532ms.",
   "[11:30:57] [Craft Scheduler Thread - 1 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
-  "[13:30:52] [Craft Scheduler Thread - 213 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
+  "[13:30:52] [Craft Scheduler Thread - 213 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
+  "[13:41:44] [User Authenticator #0/INFO]: UUID of player PlayitProbe is 1d651340-3f9a-3ce8-b055-56be6a133443",
+  "[13:41:44] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [GriefPrevention]",
+  "[13:41:45] [Server thread/WARN]: [QuickShop-Hikari] Failed to load shop: 2;-37;68;17;world: com.ghostchu.quickshop.shop.ContainerShop: Inventory is null",
+  "[13:41:45] [Server thread/WARN]: [QuickShop-Hikari] Unloading shops from memory, set `debug.delete-corrupt-shops` to true to delete corrupted shops.",
+  "[13:41:45] [TAB Processing Thread/INFO]: [TAB] [WARN] Player PlayitProbe's group (none) is not in sorting list! Sorting list: owner,admin,mod,helper,builder,vip,default. Player will be sorted on the bottom.",
+  "[13:41:45] [Server thread/INFO]: PlayitProbe joined the game",
+  "[13:41:45] [Server thread/INFO]: PlayitProbe[/127.43.136.195:48991] logged in with entity id 235 at ([world]0.0, 101.0, 0.0)",
+  "[13:41:46] [Server thread/WARN]: [QuickShop-Hikari] Failed to load shop: 2;-53;67;-8;world: com.ghostchu.quickshop.shop.ContainerShop: Inventory is null",
+  "[13:41:46] [Server thread/WARN]: [QuickShop-Hikari] Unloading shops from memory, set `debug.delete-corrupt-shops` to true to delete corrupted shops."
  ],
- "updatedAt": "2026-12-15T13:30:55.262Z"
+ "updatedAt": "2026-12-15T13:41:51.508Z"
 }
