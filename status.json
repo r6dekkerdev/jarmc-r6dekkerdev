@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-15T11:29:32.190Z",
- "uptimeSeconds": 6715,
+ "uptimeSeconds": 7283,
  "runId": "49529687711",
  "runner": "GitHub Actions 1000000175",
  "log": [
-  "[11:30:52] [Server thread/INFO]: This is the first time you're starting this server.",
   "[11:30:52] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.",
   "[11:30:52] [Server thread/INFO]: View this and more helpful information here: https://docs.papermc.io/paper/next-steps",
   "[11:30:52] [Server thread/INFO]: *************************************************************************************",
@@ -33,7 +32,8 @@
   "[11:30:54] [Oraxen-PackWorker/INFO]: Oraxen | No broken models or textures were found in the resourcepack",
   "[11:30:54] [Folia Async Scheduler Thread #2/INFO]: Oraxen | Automatic upload of the resource pack is enabled, uploading...",
   "[11:30:55] [Folia Async Scheduler Thread #2/INFO]: Oraxen | Resourcepack uploaded to https://atlas.oraxen.com/pack.zip?id=514d368a16813967538efe2e19662b9300caa57b in 1532ms.",
-  "[11:30:57] [Craft Scheduler Thread - 1 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
+  "[11:30:57] [Craft Scheduler Thread - 1 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
+  "[13:30:52] [Craft Scheduler Thread - 213 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-15T13:21:27.045Z"
+ "updatedAt": "2026-12-15T13:30:55.262Z"
 }
