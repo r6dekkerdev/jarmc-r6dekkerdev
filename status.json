@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-16T04:01:14.699Z",
- "uptimeSeconds": 13614,
+ "uptimeSeconds": 14486,
  "runId": "49714707915",
  "runner": "GitHub Actions 1000000187",
  "log": [
-  "[04:02:37] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.",
   "[04:02:37] [Server thread/INFO]: View this and more helpful information here: https://docs.papermc.io/paper/next-steps",
   "[04:02:37] [Server thread/INFO]: *************************************************************************************",
   "[04:02:37] [Craft Scheduler Thread - 8 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
@@ -33,7 +32,8 @@
   "[04:02:40] [Folia Async Scheduler Thread #2/INFO]: Oraxen | Automatic upload of the resource pack is enabled, uploading...",
   "[04:02:41] [Folia Async Scheduler Thread #2/INFO]: Oraxen | Resourcepack uploaded to https://atlas.oraxen.com/pack.zip?id=60683011f509c79d7acbccfe86f66ac0e6380ed3 in 1610ms.",
   "[04:02:42] [Craft Scheduler Thread - 5 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks",
-  "[06:02:37] [Craft Scheduler Thread - 199 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
+  "[06:02:37] [Craft Scheduler Thread - 199 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)",
+  "[08:02:37] [Craft Scheduler Thread - 389 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-16T07:48:08.534Z"
+ "updatedAt": "2026-12-16T08:02:40.879Z"
 }
