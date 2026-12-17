@@ -1,11 +1,11 @@
 {
- "state": "online",
+ "state": "offline",
  "version": "1.21.9",
  "resolvedVersion": "1.21.9",
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-17T02:04:15.219Z",
- "uptimeSeconds": 19001,
+ "uptimeSeconds": 19804,
  "runId": "49955995617",
  "runner": "GitHub Actions 1000000202",
  "log": [
@@ -35,5 +35,5 @@
   " If this message is repeated a lot, please see https://skinsrestorer.net/firewall",
   "[06:05:29] [Craft Scheduler Thread - 406 - ClearLag/INFO]: [ClearLag] You are running the latest version (2.0.3)"
  ],
- "updatedAt": "2026-12-17T07:20:55.968Z"
+ "updatedAt": "2026-12-17T07:34:19.514Z"
 }
