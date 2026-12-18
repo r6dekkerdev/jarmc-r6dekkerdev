@@ -5,11 +5,10 @@
  "address": "lr-yodel.tun.ply.gg",
  "players": [],
  "startedAt": "2026-12-18T16:38:49.039Z",
- "uptimeSeconds": 80,
+ "uptimeSeconds": 384,
  "runId": "50340236050",
  "runner": "GitHub Actions 1000000229",
  "log": [
-  "[16:40:04] [Server thread/INFO]: Done (68.775s)! For help, type \"help\"",
   "[16:40:04] [Server thread/INFO]: *************************************************************************************",
   "[16:40:04] [Server thread/INFO]: This is the first time you're starting this server.",
   "[16:40:04] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.",
@@ -33,7 +32,8 @@
   "[16:40:05] [Thread-23/INFO]: --------------------",
   "[16:40:06] [Oraxen-PackWorker/INFO]: Oraxen | No broken models or textures were found in the resourcepack",
   "[16:40:06] [Folia Async Scheduler Thread #2/INFO]: Oraxen | Automatic upload of the resource pack is enabled, uploading...",
-  "[16:40:08] [Folia Async Scheduler Thread #2/INFO]: Oraxen | Resourcepack uploaded to https://atlas.oraxen.com/pack.zip?id=1bb48506df7f880119f67d408dacdf80450c6761 in 1396ms."
+  "[16:40:08] [Folia Async Scheduler Thread #2/INFO]: Oraxen | Resourcepack uploaded to https://atlas.oraxen.com/pack.zip?id=1bb48506df7f880119f67d408dacdf80450c6761 in 1396ms.",
+  "[16:40:09] [Craft Scheduler Thread - 5 - HuskHomes/INFO]: [HuskHomes] Registered 'after_load' hooks"
  ],
- "updatedAt": "2026-12-18T16:40:09.083Z"
+ "updatedAt": "2026-12-18T16:45:13.375Z"
 }
